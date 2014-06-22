@@ -1,4 +1,4 @@
-- download latest [blender-xray plugin release](../../releases/)
+- download latest [blender-xray plugin release](/igelbox/blender-xray/releases)
 - download, install and launch [[Blender|http://www.blender.org/download/]]
 - open user preferences window (`File` / `User Preferences...` menu item)
 - in `Addons` tab click `Install from File...` button
