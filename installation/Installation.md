@@ -7,7 +7,7 @@
 
 - select previously downloaded *blender-xray-XX.zip* file
 - enable XRay-plugin
-- select *gamedata* folder
+- select *textures* folder
 - click `Save User Settings` button
 
 [[enable_plugin.png]]
