@@ -1,13 +1,15 @@
-- download latest [blender-xray plugin release](/igelbox/blender-xray/releases)
-- download, install and launch [[Blender|http://www.blender.org/download/]]
-- open user preferences window (`File` / `User Preferences...` menu item)
-- in `Addons` tab click `Install from File...` button
-
+1. скачиваем [последнюю версию плагина](/igelbox/blender-xray/releases) (файл: *blender-xray-X.X.X.zip*)
+- скачиваем, устанавливаем и запускаем [[свежую версию Blender|https://www.blender.org/download/]]
+- открываем окно настроек `Blender User Preferences` (через меню: `File` / `User Preferences...`)
+- переходим на вкладку `Add-ons`
+- нажимаем кнопку `Install from File...` (внизу окна)
 [[install_from_file.png]]
-
-- select previously downloaded *blender-xray-XX.zip* file
-- enable XRay-plugin
-- select *textures* folder
-- click `Save User Settings` button
-
+- и выбираем, ранее скачанный, файл *blender-xray-X.X.X.zip*
+- в строке поиска (в левой верхней части окна) вводим текст *xray*
+- в правой части окна находим плагин и ставим у него галочку (после этого его название перестанет быть серым)
+- раскрываем настройки плагина
+- задаём каталог с текстурами (это может быть каталог *textures* из SDK или из распакованной игры)
+- нажимаем кнопку `Save User Settings` (внизу окна)
 [[enable_plugin.png]]
+
+Установка завершена. Пункты меню для импорта объектов и анимаций находятся в меню: `File` / `Import`.
