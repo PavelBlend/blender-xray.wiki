@@ -1,4 +1,4 @@
-1. скачиваем [последнюю версию плагина](/igelbox/blender-xray/releases) (файл: *blender-xray-X.X.X.zip*)
+1. скачиваем [последнюю версию плагина](/PavelBlend/blender-xray/releases) (файл: *blender-xray-X.X.X.zip*)
 - скачиваем, устанавливаем и запускаем [[свежую версию Blender|https://www.blender.org/download/]]
 - открываем окно настроек `Blender User Preferences` (через меню: `File` / `User Preferences...`)
 - переходим на вкладку `Add-ons`
