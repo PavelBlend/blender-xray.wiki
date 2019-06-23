@@ -1,1 +1,1 @@
-Welcome to the blender-xray wiki!
+Данная вики содержит документаци к аддону blender-xray, который предназначен для работы с файлами 3D моделей и анимаций из игры STALKER (X-Ray Engine).
