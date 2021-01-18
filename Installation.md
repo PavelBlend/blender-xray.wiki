@@ -46,10 +46,10 @@
 
 1. Скачиваем исходный код из последнего коммита ветки `develop`. См. [Download](https://github.com/PavelBlend/blender-xray/wiki#download).
 
-2. Скачиваем и устанавливаем blender. Более подробно описано выше, в разделе [Complete guide](https://github.com/PavelBlend/blender-xray/wiki#complete-guide). После установки blender, нужно его запустить, чтобы создались дирректории для файлов blender (в windows дирректории будут находится здесь: `C:\Users\<USER_NAME>\AppData\Roaming\Blender Foundation\Blender\<BLENDER-VERSION>\`).
+2. Скачиваем и устанавливаем blender. Более подробно описано выше, в разделе [Complete guide](https://github.com/PavelBlend/blender-xray/Installation#complete-guide). После установки blender, нужно его запустить, чтобы создались дирректории для файлов blender (в windows дирректории будут находится здесь: `C:\Users\<USER_NAME>\AppData\Roaming\Blender Foundation\Blender\<BLENDER-VERSION>\`).
 
 2. Распаковываем архив с исходным кодом аддона.
 
 3. Копируем папку `io_scene_xray` в папку аддонов blender. На windows путь к аддонам выглядит примерно так: `C:\Users\Admin\AppData\Roaming\Blender Foundation\Blender\2.XX\scripts\addons\`, где `XX` является версией blender (например, `2.83`). В итоге путь к аддону будет таким (если имя пользователя `Admin`, а версия blender 2.83): `C:\Users\Admin\AppData\Roaming\Blender Foundation\Blender\2.83\scripts\addons\io_scene_xray\`.
 
-4. Далее выполняем с 3 по 9 пункты раздела [Complete guide](https://github.com/PavelBlend/blender-xray/wiki#complete-guide)
+4. Далее выполняем с 3 по 9 пункты раздела [Complete guide](https://github.com/PavelBlend/blender-xray/Installation#complete-guide)
