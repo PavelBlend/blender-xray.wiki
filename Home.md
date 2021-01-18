@@ -1,15 +1,12 @@
-### What is the blender-xray?
-***
+## What is the blender-xray?
 Что такое аддон blender-xray? Blender-xray - это аддон для 3D пакета Blender ([blender.org](https://www.blender.org/)), который предназначен для импорта/экспорта 3D моделей и анимаций из игры S.T.A.L.K.E.R. (движок - X-Ray Engine).
 
 
-### About wiki
-***
+## About wiki
 О wiki: данная wiki описывает аддон последней версии (1.4.x). Документация предназначена для 1.4.0, 1.4.1, 1.4.2.
 
 
-### Download
-***
+## Download
 **Скачать**
 
 | Описание                                     | Ссылка                                                                                | Замечания |
@@ -20,8 +17,7 @@
 
 
 
-### Supported formats
-***
+## Supported formats
 **Поддерживаемые форматы**
 
 | Расширение | Описание                            | Импорт | Экспорт | Замечания |
@@ -39,8 +35,7 @@
 | .omf       | Скомпилированные скелетные анимации | Есть   | Есть    | |
 
 
-### Supported blender versions
-***
+## Supported blender versions
 **Поддерживаемые версии Blender**
 
 | Версия      | Замечания                                    |
@@ -57,15 +52,13 @@
 | 2.92 (beta) | Полная поддержка                             |
 
 
-### License
-***
+## License
 **Лицензия**
 
 Почти весь код публикуется по **BSD 2-Clause "Simplified" License** (см. файл _LICENSE_). Единственное исключение - модуль **LZHUF** (см. авторские права в файле _lzhuf.py_).
 
 
-### Documantation
-***
+## Documantation
 **Документация**
 
 * Установка
