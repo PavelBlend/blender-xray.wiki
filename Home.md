@@ -67,7 +67,7 @@
 ## Documantation
 **Документация**
 
-* Установка
+* [Установка](https://github.com/PavelBlend/blender-xray/wiki/Installation)
 
 * Настройки
 
