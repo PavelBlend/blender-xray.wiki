@@ -86,6 +86,13 @@
 
 <br><br>
 
+## Version history
+История версий аддона blender-xray
+
+Все версии аддона, а так же список изменений для каждой версии находятся в здесь: [releases](https://github.com/PavelBlend/blender-xray/releases)
+
+<br><br>
+
 ## Documantation
 **Документация**
 
