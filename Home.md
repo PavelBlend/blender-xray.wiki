@@ -9,13 +9,35 @@
 <br><br>
 
 ## Download
-**Скачать**
+Ссылки для скачивания аддона blender-xray
 
-| Описание                                     | Ссылка                                                                                | Замечания |
-|----------------------------------------------|---------------------------------------------------------------------------------------|-----------|
-|Последняя версия                              | [releases/latest](https://github.com/PavelBlend/blender-xray/releases/tag/v1.4.2) |Последняя версия аддона для пользователей. На данный момент, версия v1.4.2|
-|Список всех версий                            | [releases](https://github.com/PavelBlend/blender-xray/releases)                       |На этой странице доступны установочные файлы, исходники, а так же список изменений для всех версий аддона.|
-|Для разработчиков и тестеров | [archive/develop.zip](https://github.com/PavelBlend/blender-xray/archive/develop.zip) | Представлена в виде исходного кода. Является последней версией из ветки `develop`. Требуется специальная установка, которая описана на странице [Installation](https://github.com/PavelBlend/blender-xray/wiki/Installation#installation-for-testers)| 
+<br><br>
+
+#### Latest version
+Последняя версия
+
+Ссылка для скачивания: [releases/latest](https://github.com/PavelBlend/blender-xray/releases/tag/v1.4.2)
+
+Последняя версия аддона для пользователей. Если вы не тестируете аддон и не являетесь разработчиком, то скорее всего вам нужна именно эта версия. На данный момент, последняя версия - v1.4.2. Желательно скачивать именно последнюю версию, так как в новых версиях исправляются ошибки и добавляются новые возможности.
+
+<br><br>
+
+#### All versions
+Список всех версий
+
+Ссылка для скачивания: [releases](https://github.com/PavelBlend/blender-xray/releases)
+
+На этой странице доступны установочные файлы, исходники, а так же список изменений для всех версий аддона.
+
+<br><br>
+
+#### For testers
+
+Версия для разработчиков и тестеров
+
+Ссылка для скачивания: [archive/develop.zip](https://github.com/PavelBlend/blender-xray/archive/develop.zip)
+
+Представлена в виде исходного кода. Является последней версией из ветки `develop`. Требуется специальная установка, которая описана на странице [Installation](https://github.com/PavelBlend/blender-xray/wiki/Installation#installation-for-testers)
 
 <br><br>
 
