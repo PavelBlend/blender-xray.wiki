@@ -98,7 +98,7 @@
 
 * [Установка](https://github.com/PavelBlend/blender-xray/wiki/Installation)
 
-* Настройки
+* [Настройки](https://github.com/PavelBlend/blender-xray/wiki/Preferences)
 
 * Плагины
 
