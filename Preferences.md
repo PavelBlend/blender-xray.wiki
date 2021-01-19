@@ -61,7 +61,21 @@
 ## fs.ltx File
 **Описание**
 
-Путь к `fs.ltx` файлу. Данный файл находится в X-Ray SDK и хранит пути к директориям. Аддон использует `fs.ltx` файл только для того, чтобы автоматически установить следующие пути: `Gamedata Folder`, `Textures Folder`, `GameMtl File`, `EShader File`, `CShader File`, `Objects Folder`. Используются только эти переменные из файла: `$game_data$`, `$game_textures$`, `$objects$`. Поиск файлов `gamemtl.xr`, `shaders.xr`, `shaders_xrlc.xr` производится в директории, которая указана в `$game_data$`. Если параметры `Gamedata Folder`, `Textures Folder`, `GameMtl File`, `EShader File`, `CShader File`, `Objects Folder` уже настроены, то указывать `fs.ltx File` не обязательно.
+Путь к `fs.ltx` файлу. Данный файл находится в X-Ray SDK и хранит пути к директориям. Аддон использует `fs.ltx` файл только для того, чтобы автоматически установить следующие пути:
+
+`Gamedata Folder`
+
+`Textures Folder`
+
+`GameMtl File`
+
+`EShader File`
+
+`CShader File`
+
+`Objects Folder`
+
+Используются только эти переменные из файла: `$game_data$`, `$game_textures$`, `$objects$`. Поиск файлов `gamemtl.xr`, `shaders.xr`, `shaders_xrlc.xr` производится в директории, которая указана в `$game_data$`. Если параметры `Gamedata Folder`, `Textures Folder`, `GameMtl File`, `EShader File`, `CShader File`, `Objects Folder` уже настроены, то указывать `fs.ltx File` не обязательно.
 
 <br><br>
 
