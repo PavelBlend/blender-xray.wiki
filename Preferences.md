@@ -26,19 +26,19 @@
 
 Данные настройки указывают пути к внешним файлам или директориям X-Ray Engine или X-Ray SDK. Доступны следующие параметры (описаны ниже):
 
-`fs.ltx File`
+[fs.ltx File](https://github.com/PavelBlend/blender-xray/wiki/Preferences#fsltx-file)
 
-`Gamedata Folder`
+[Gamedata Folder](https://github.com/PavelBlend/blender-xray/wiki/Preferences#gamedata-folder)
 
-`Textures Folder`
+[Textures Folder](https://github.com/PavelBlend/blender-xray/wiki/Preferences#textures-folder)
 
-`GameMtl File`
+[GameMtl File](https://github.com/PavelBlend/blender-xray/wiki/Preferences#gamemtl-file)
 
-`EShader File`
+[EShader File](https://github.com/PavelBlend/blender-xray/wiki/Preferences#eshader-file)
 
-`CShader File`
+[CShader File](https://github.com/PavelBlend/blender-xray/wiki/Preferences#cshader-file)
 
-`Objects Folder`
+[Objects Folder](https://github.com/PavelBlend/blender-xray/wiki/Preferences#objects-folder)
 
 Есть возможность установить пути автоматически, на основе одного параметра. К примеру, если указать папку `gamedata` в параметре `Gamedata Folder`, то пустые пути (кроме, `fs.ltx File`) будут заполнены автоматически. Автоматически заполненные пути имеют текст `(auto)` в конце названия. Чтобы изменить путь вручную, нужно нажать на кнопку с изображённым гаечным ключом. Если путь задан вручную, то его значение не будет изменяться аддоном автоматически. Для того, чтобы вернуть автоматическое указание пути, нужно очистить поле ввода пути. Автоматически аддон устанавливает такие значения:
 
