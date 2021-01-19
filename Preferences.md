@@ -75,7 +75,15 @@
 
 `Objects Folder`
 
-Используются только эти переменные из файла: `$game_data$`, `$game_textures$`, `$objects$`. Поиск файлов `gamemtl.xr`, `shaders.xr`, `shaders_xrlc.xr` производится в директории, которая указана в `$game_data$`. Если параметры `Gamedata Folder`, `Textures Folder`, `GameMtl File`, `EShader File`, `CShader File`, `Objects Folder` уже настроены, то указывать `fs.ltx File` не обязательно.
+Используются только эти переменные из файла:
+
+`$game_data$`
+
+`$game_textures$`
+
+`$objects$`
+
+Поиск файлов `gamemtl.xr`, `shaders.xr`, `shaders_xrlc.xr` производится в директории, которая указана в `$game_data$`. Если параметры `Gamedata Folder`, `Textures Folder`, `GameMtl File`, `EShader File`, `CShader File`, `Objects Folder` уже настроены, то указывать `fs.ltx File` не обязательно.
 
 <br><br>
 
