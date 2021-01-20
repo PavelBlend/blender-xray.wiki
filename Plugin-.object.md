@@ -18,6 +18,13 @@
 <br><br>
 
 # Import .object
+* [Вызов оператора](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#call-import-object-operator)
+* [Используемые настройки аддона](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#preferences-for-import-object-operator)
+* [Параметры](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#import-object-parameters)
+    * [Operator Presets](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#operator-presets-for-import-object)
+    * [Import Motions](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#import-motions-for-import-object)
+    * [Motion Prefix Name](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#motion-prefix-name-for-import-object)
+    * [Split Mesh By Materials](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#split-mesh-by-materials-for-import-object)
 
 <br><br>
 
@@ -70,6 +77,11 @@
 ## Import .object parameters
 Описание параметров оператора импорта `.object`
 
+* [Operator Presets](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#operator-presets-for-import-object)
+* [Import Motions](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#import-motions-for-import-object)
+* [Motion Prefix Name](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#motion-prefix-name-for-import-object)
+* [Split Mesh By Materials](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#split-mesh-by-materials-for-import-object)
+
 <br><br>
 
 ### Operator Presets for import .object
@@ -101,4 +113,4 @@
 
 <br><br>
 
-### Split Mesh by Materials for import .object
+### Split Mesh By Materials for import .object
