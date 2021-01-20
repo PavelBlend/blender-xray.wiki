@@ -57,3 +57,13 @@
 **Замечания:**
 
 Параметры [GameMtl File](https://github.com/PavelBlend/blender-xray/wiki/Preferences#gamemtl-file), [EShader File](https://github.com/PavelBlend/blender-xray/wiki/Preferences#eshader-file), [CShader File](https://github.com/PavelBlend/blender-xray/wiki/Preferences#cshader-file) не влияют на импорт `.object`.
+
+## Import .object parameters
+Описание параметров оператора импорта `.object`
+
+### Operator Presets for import .object
+Данный список позволяет добавлять предустановки для настроек оператора импорта `.object`. Файлы предустановок сохраняются в папку:
+
+`C:\Users\<USER_NAME>\AppData\Roaming\Blender Foundation\Blender\<BLENDER_VERSION>\scripts\presets\operator\xray_import.object\`
+
+Чтобы добавить новую предустановку, нужно настроить параметры оператора и нажать кнопку с изображённым плюсом, рядом со списком предустановок. Чтобы установить настройки из предустановки, нужно выбрать из списка `Operator Presets` имя нужной предустановки. Для сброса значений параметров оператора в значения по-умолчанию, нужно из списка выбрать пункт `Restore Operator Defaults`. Для удаления предустановки, нужно выбрать её из списка и нажать кнопку с изображённым с минусом.
