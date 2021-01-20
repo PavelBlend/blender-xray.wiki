@@ -32,3 +32,28 @@
 Подробнее о режимах меню см. [compact-import-and-export-menus](https://github.com/PavelBlend/blender-xray/wiki/Preferences#compact-import-and-export-menus)
 
 Или вызвать с помощью горячих клавиш. По умолчанию клавиша `F8`. Подробнее о горячих клавишах см. [keymap](https://github.com/PavelBlend/blender-xray/wiki/Preferences#keymap).
+
+## Preferences for import .object operator
+Какие настройки аддона использует оператор импорта `.object`
+
+Список используемых настроек аддона:
+
+[Textures Folder](https://github.com/PavelBlend/blender-xray/wiki/Preferences#textures-folder)
+
+[Objects Folder](https://github.com/PavelBlend/blender-xray/wiki/Preferences#objects-folder)
+
+Список значений по-умолчанию (см. [Defaults](https://github.com/PavelBlend/blender-xray/wiki/Preferences#defaults)):
+
+`Defaults` > `Common` > `SDK Version` (TODO: добавить ссылку)
+
+`Defaults` > `Common` > `Motion Prefix Name` (TODO: добавить ссылку)
+
+`Defaults` > `Source Object (.object)` > `Import` > `Import Motions` (TODO: добавить ссылку)
+
+`Defaults` > `Source Object (.object)` > `Import` > `Split Mesh By Materials` (TODO: добавить ссылку)
+
+`Defaults` > `Source Object (.object)` > `Import` > `Custom Shapes For Bones` (TODO: добавить ссылку)
+
+**Замечания:**
+
+Параметры [GameMtl File](https://github.com/PavelBlend/blender-xray/wiki/Preferences#gamemtl-file), [EShader File](https://github.com/PavelBlend/blender-xray/wiki/Preferences#eshader-file), [CShader File](https://github.com/PavelBlend/blender-xray/wiki/Preferences#cshader-file) не влияют на импорт `.object`.
