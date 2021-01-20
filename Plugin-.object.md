@@ -16,6 +16,9 @@
 <br><br>
 
 # Import .object
+
+<br><br>
+
 ## Call import .object operator
 Вызов оператора импорта `.object`
 
@@ -32,6 +35,8 @@
 Подробнее о режимах меню см. [compact-import-and-export-menus](https://github.com/PavelBlend/blender-xray/wiki/Preferences#compact-import-and-export-menus)
 
 Или вызвать с помощью горячих клавиш. По умолчанию клавиша `F8`. Подробнее о горячих клавишах см. [keymap](https://github.com/PavelBlend/blender-xray/wiki/Preferences#keymap).
+
+<br><br>
 
 ## Preferences for import .object operator
 Какие настройки аддона использует оператор импорта `.object`
@@ -58,8 +63,12 @@
 
 Параметры [GameMtl File](https://github.com/PavelBlend/blender-xray/wiki/Preferences#gamemtl-file), [EShader File](https://github.com/PavelBlend/blender-xray/wiki/Preferences#eshader-file), [CShader File](https://github.com/PavelBlend/blender-xray/wiki/Preferences#cshader-file) не влияют на импорт `.object`.
 
+<br><br>
+
 ## Import .object parameters
 Описание параметров оператора импорта `.object`
+
+<br><br>
 
 ### Operator Presets for import .object
 Список `Operator Presets` позволяет добавлять предустановки для настроек оператора импорта `.object`. Файлы предустановок сохраняются в папку:
@@ -67,6 +76,8 @@
 `C:\Users\<USER_NAME>\AppData\Roaming\Blender Foundation\Blender\<BLENDER_VERSION>\scripts\presets\operator\xray_import.object\`
 
 Чтобы добавить новую предустановку, нужно настроить параметры оператора и нажать кнопку с изображённым плюсом, рядом со списком предустановок. Чтобы установить настройки из предустановки, нужно выбрать из списка `Operator Presets` имя нужной предустановки. Для сброса значений параметров оператора в значения по-умолчанию, нужно из списка выбрать пункт `Restore Operator Defaults`. Для удаления предустановки, нужно выбрать её из списка и нажать кнопку с изображённым с минусом.
+
+<br><br>
 
 ### Import Motions for import .object
 Параметр `Import Motions` позволяет импортировать встроенные в `*.object` файл скелетные анимации. Если в `*.object` файле анимации отсутствуют, то данный параметр не имеет никакого влияния. Скелетные анимации могут отсутствовать в `.object` файле по следующим причинам:
@@ -77,9 +88,15 @@
 
 * Потому, что 3D объект не имеет скелета и является статичным.
 
+<br><br>
+
 ### Motion Prefix Name for import .object
 Параметр `Motion Prefix` предназначен для модифицирования имени импортируемых анимаций. Активен и вступает в силу только тогда, когда включён параметр [Import Motions](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#import-motions-for-import-object). Если отключён, то имя анимации импортируется без изменений. Если включён, то в начало имени анимации добавляется имя файла, содержащего данную анимацию. Так же устанавливается `Export Name` анимации (в списке `Motions`, см. TODO добавить ссылку), что позволит сохранить изначальное имя анимации при экспорте.
 
 **Примеры использования**
 
 Данный параметр позволит импортировать анимации, которые находятся в разных `.object` файлах, но имеют одинаковые имена. Например, в файлах `wpn_ak74_hud.object`, `wpn_ak74u_hud.object` и `wpn_abakan_hud.object` есть анимации `reload`. Если импортировать эти файлы с анимациями без включённой опции `Motion Prefix Name`, то в blender будут импортированы анимации с именами `reload`, `reload.001` и `reload.002`. В таком случае не понятно к какой арматуре относятся эти анимации, пока явно не открыть список `Motions` в панели `Properties` > `Object` > `X-Ray Engine: Object`. Если `Motion Prefix Name` при импорте включён, то имена анимаций будут такими: `wpn_ak74_hud_reload`, `wpn_ak74u_hud_reload`, `wpn_abakan_hud_reload`. Но при экспорте имена анимаций будут одинаковыми, так как в `Export Name` для всех этих анимаций будет установлено имя `reload`. Данный параметр облегчает поиск импортированных анимаций в blender сцене и позволяет иметь уникальные имена анимаций.
+
+<br><br>
+
+### Split Mesh by Materials for import .object
