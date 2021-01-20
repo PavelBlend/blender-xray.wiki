@@ -25,7 +25,7 @@
 
 `File` > `Import` > `X-Ray` > `Source Object (*.object)`
 
-Для стандартное режима меню:
+Для стандартного режима меню:
 
 `File` > `Import` > `X-Ray object (.object)`
 
