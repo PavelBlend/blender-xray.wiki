@@ -16,7 +16,7 @@
 <br><br>
 
 # Import .object
-## Call
+## Call import .object operator
 Вызов оператора импорта `.object'
 
 Импорт `*.object` файлов осуществляется с помощью оператора, который можно вызвать из меню:
