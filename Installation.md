@@ -42,7 +42,7 @@
 <br><br>
 
 ## Installation for testers
-Установка для разработчиков и тестеров. Тестерам желательно устанавливать не зарелизеную версию аддона. Для этого нужно скачать исходный код из самого последнего коммита ветки [develop](https://github.com/PavelBlend/blender-xray/tree/develop).
+Установка для тестеров. Тестерам желательно устанавливать не зарелизеную версию аддона. Для этого нужно скачать исходный код из самого последнего коммита ветки [develop](https://github.com/PavelBlend/blender-xray/tree/develop).
 
 1. Скачиваем исходный код из последнего коммита ветки `develop`. См. [Download](https://github.com/PavelBlend/blender-xray/wiki#download).
 
