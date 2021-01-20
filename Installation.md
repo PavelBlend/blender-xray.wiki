@@ -46,7 +46,7 @@
 
 1. Скачиваем исходный код из последнего коммита ветки `develop`. См. [Download](https://github.com/PavelBlend/blender-xray/wiki#download).
 
-2. Скачиваем и устанавливаем blender. Более подробно описано выше, в разделе [Complete guide](https://github.com/PavelBlend/blender-xray/wiki/Installation#complete-guide). После установки blender, нужно его запустить, чтобы создались дирректории для файлов blender (в windows дирректории будут находится здесь: `C:\Users\<USER_NAME>\AppData\Roaming\Blender Foundation\Blender\<BLENDER-VERSION>\`).
+2. Скачиваем и устанавливаем blender. Более подробно описано выше, в разделе [Complete guide](https://github.com/PavelBlend/blender-xray/wiki/Installation#complete-guide). После установки blender, нужно его запустить, чтобы создались директории для файлов blender (в windows директории будут находится здесь: `C:\Users\<USER_NAME>\AppData\Roaming\Blender Foundation\Blender\<BLENDER-VERSION>\`).
 
 2. Распаковываем архив с исходным кодом аддона.
 
