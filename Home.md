@@ -86,7 +86,7 @@ Blender-xray - это аддон для 3D пакета Blender ([blender.org](h
 ## License
 **Лицензия**
 
-Почти весь код публикуется по **BSD 2-Clause "Simplified" License** (см. файл `LICENSE`). Единственное исключение - модуль **LZHUF** (см. авторские права в файле `lzhuf.py`).
+Почти весь код публикуется по **BSD 2-Clause "Simplified" License** (см. файл [LICENSE](https://github.com/PavelBlend/blender-xray/blob/develop/LICENSE)). Единственное исключение - модуль **LZHUF** (см. авторские права в файле [io_scene_xray\lzhuf.py](https://github.com/PavelBlend/blender-xray/blob/develop/io_scene_xray/lzhuf.py)).
 
 <br><br>
 
