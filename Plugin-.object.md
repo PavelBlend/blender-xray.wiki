@@ -62,7 +62,7 @@
 Описание параметров оператора импорта `.object`
 
 ### Operator Presets for import .object
-Данный список позволяет добавлять предустановки для настроек оператора импорта `.object`. Файлы предустановок сохраняются в папку:
+Список `Operator Presets` позволяет добавлять предустановки для настроек оператора импорта `.object`. Файлы предустановок сохраняются в папку:
 
 `C:\Users\<USER_NAME>\AppData\Roaming\Blender Foundation\Blender\<BLENDER_VERSION>\scripts\presets\operator\xray_import.object\`
 
