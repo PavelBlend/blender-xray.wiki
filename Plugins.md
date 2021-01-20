@@ -3,7 +3,7 @@
 # Plugins list
 Список плагинов
 
-* [.object]()
+* [.object](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object)
 
 * [.skl/.skls]()
 
