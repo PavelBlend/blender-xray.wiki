@@ -12,3 +12,21 @@
 * Кости
 
 * Скелетные анимации
+
+<br><br>
+
+# Import .object
+
+Импорт `*.object` файлов осуществляется с помощью оператора, который можно вызвать из меню:
+
+Для компактного режима меню:
+
+`File` > `Import` > `X-Ray` > `Source Object (*.object)`
+
+Для стандартное режима меню:
+
+`File` > `Import` > `X-Ray object (.object)`
+
+Подробнее о режимах меню см. [compact-import-and-export-menus](https://github.com/PavelBlend/blender-xray/wiki/Preferences#compact-import-and-export-menus)
+
+Или вызвать с помощью горячих клавиш. По умолчанию клавиша `F8`. Подробнее о горячих клавишах см. [keymap](https://github.com/PavelBlend/blender-xray/wiki/Preferences#keymap).
