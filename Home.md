@@ -102,7 +102,7 @@
 
 * [Плагины](https://github.com/PavelBlend/blender-xray/wiki/Plugins)
 
-    * .object
+    * [.object](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object)
 
     * .skl/.skls
 
