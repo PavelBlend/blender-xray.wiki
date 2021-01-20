@@ -100,7 +100,7 @@
 
 * [Настройки](https://github.com/PavelBlend/blender-xray/wiki/Preferences)
 
-* Плагины
+* [Плагины](https://github.com/PavelBlend/blender-xray/wiki/Plugins)
 
     * .object
 
