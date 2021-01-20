@@ -33,7 +33,7 @@
 
 #### For testers
 
-Версия для разработчиков и тестеров
+Версия для тестеров
 
 Ссылка для скачивания: [archive/develop.zip](https://github.com/PavelBlend/blender-xray/archive/develop.zip)
 
