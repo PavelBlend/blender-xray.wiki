@@ -1,3 +1,18 @@
+**Оглавление**
+* [Что такое blender-xray?](https://github.com/PavelBlend/blender-xray/wiki#what-is-the-blender-xray)
+* [О вики](https://github.com/PavelBlend/blender-xray/wiki#about-wiki)
+* [Скачать](https://github.com/PavelBlend/blender-xray/wiki#download)
+  * [Последняя версия](https://github.com/PavelBlend/blender-xray/wiki#latest-version)
+  * [Список всех версий](https://github.com/PavelBlend/blender-xray/wiki#all-versions)
+  * [Версия для тестеров](https://github.com/PavelBlend/blender-xray/wiki#for-testers)
+* [Поддерживаемые форматы](https://github.com/PavelBlend/blender-xray/wiki#supported-formats)
+* [Поддерживаемые версии Blender](https://github.com/PavelBlend/blender-xray/wiki#supported-blender-versions)
+* [Лицензия](https://github.com/PavelBlend/blender-xray/wiki#license)
+* [История версий](https://github.com/PavelBlend/blender-xray/wiki#version-history)
+* [Документация](https://github.com/PavelBlend/blender-xray/wiki#documantation)
+<br><br>
+<br><br>
+<br><br>
 # What is the blender-xray?
 Что такое `blender-xray`? `blender-xray` - это аддон для 3D пакета `blender` ([blender.org](https://www.blender.org/)), который предназначен для импорта/экспорта 3D моделей и анимаций из игры `S.T.A.L.K.E.R.` (движок - `X-Ray Engine`).
 <br><br>
@@ -9,7 +24,7 @@
 <br><br>
 <br><br>
 # Download
-Ссылки для скачивания аддона `blender-xray`.
+Скачать. Ссылки для скачивания аддона `blender-xray`:
 <br><br>
 ## Latest version
 Последняя версия. Ссылка для скачивания: [releases/latest](https://github.com/PavelBlend/blender-xray/releases/tag/v1.4.2). Последняя версия аддона для пользователей. Если вы не тестируете аддон, то скорее всего вам нужна именно эта версия. На данный момент, последняя версия - `v1.4.2`. Желательно скачивать именно последнюю версию, так как в новых версиях исправляются ошибки и добавляются новые возможности.
@@ -65,7 +80,7 @@
 <br><br>
 <br><br>
 # Version history
-История версий аддона `blender-xray`. Все версии аддона, а так же список изменений для каждой версии находятся в здесь: [releases](https://github.com/PavelBlend/blender-xray/releases).
+История версий. Все версии аддона `blender-xray`, а так же список изменений для каждой версии находятся в здесь: [releases](https://github.com/PavelBlend/blender-xray/releases).
 <br><br>
 <br><br>
 <br><br>
