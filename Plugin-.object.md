@@ -122,6 +122,11 @@ TODO: добавить список предупреждений импорта
 
 <br><br>
 
+### No textures folder specified
+Не указана папка [Gamedata Folder](https://github.com/PavelBlend/blender-xray/wiki/Preferences#gamedata-folder) в настройках аддона. Из-за этого пути к `dds` файлам будут не корректными. Вместо загрузки `dds` файлов, будут созданы пустые изображения, которые имеют значение `File Name`, равным относительному пути к текстуре, который прописан в `.object` файле. Например, `File Name` может иметь примерно такое значение: `ston\ston_bordur.dds`.
+
+<br><br>
+
 ## Import .object parameters
 Описание параметров оператора импорта `.object`
 
