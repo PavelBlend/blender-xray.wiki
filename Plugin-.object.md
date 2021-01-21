@@ -1,5 +1,17 @@
 Данная страница описывает плагин для `*.object` формата.
 
+**Оглавление**
+* [О файлах *.object](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#about-object-files)
+* [Импорт *.object](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#import-object)
+  * [Вызов оператора](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#call-import-object-operator)
+  * [Используемые настройки аддона](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#preferences-for-import-object-operator)
+  * [Параметры](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#import-object-parameters)
+      * [Operator Presets](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#operator-presets-for-import-object)
+      * [Import Motions](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#import-motions-for-import-object)
+      * [Motion Prefix Name](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#motion-prefix-name-for-import-object)
+      * [Split Mesh By Materials](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#split-mesh-by-materials-for-import-object)
+      * [Custom Shapes For Bones](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#custom-shapes-for-bones-for-import-object)
+
 <br><br>
 
 # About .object files
@@ -40,14 +52,6 @@
 <br><br>
 
 # Import .object
-* [Вызов оператора](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#call-import-object-operator)
-* [Используемые настройки аддона](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#preferences-for-import-object-operator)
-* [Параметры](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#import-object-parameters)
-    * [Operator Presets](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#operator-presets-for-import-object)
-    * [Import Motions](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#import-motions-for-import-object)
-    * [Motion Prefix Name](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#motion-prefix-name-for-import-object)
-    * [Split Mesh By Materials](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#split-mesh-by-materials-for-import-object)
-    * [Custom Shapes For Bones](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#custom-shapes-for-bones-for-import-object)
 
 <br><br>
 
@@ -156,12 +160,6 @@ TODO: добавить список предупреждений импорта
 
 ## Import .object parameters
 Описание параметров оператора импорта `.object`
-
-* [Operator Presets](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#operator-presets-for-import-object)
-* [Import Motions](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#import-motions-for-import-object)
-* [Motion Prefix Name](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#motion-prefix-name-for-import-object)
-* [Split Mesh By Materials](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#split-mesh-by-materials-for-import-object)
-* [Custom Shapes For Bones](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#custom-shapes-for-bones-for-import-object)
 
 <br><br>
 
