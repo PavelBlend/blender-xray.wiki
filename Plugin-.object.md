@@ -75,6 +75,13 @@
 
 <br><br>
 
+## Properties for import .object operator
+Какие свойства аддона заполняет оператор импорта `.object`
+
+TODO: добавить список, после их описания в разделе Документация > Параметры > Object, Material, Mesh...
+
+<br><br>
+
 ## Import .object parameters
 Описание параметров оператора импорта `.object`
 
