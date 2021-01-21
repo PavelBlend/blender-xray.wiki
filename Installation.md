@@ -1,4 +1,12 @@
-Данная страница содержит инструкции по установке аддона `blender-xray`.  
+Данная страница содержит инструкции по установке аддона `blender-xray`.
+<br><br>
+<br><br>
+<br><br>
+**Оглавление**
+* [Установка для пользователей](https://github.com/PavelBlend/blender-xray/wiki/Installation#installation-for-users)
+  * [Краткое руководство](https://github.com/PavelBlend/blender-xray/wiki/Installation#short-guide)
+  * [Полное руководство](https://github.com/PavelBlend/blender-xray/wiki/Installation#complete-guide)
+* [Установка для тестеров](https://github.com/PavelBlend/blender-xray/wiki/Installation#installation-for-testers)
 <br><br>
 <br><br>
 <br><br>
