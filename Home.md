@@ -1,5 +1,5 @@
 **Оглавление**
-* [Что такое blender-xray?](https://github.com/PavelBlend/blender-xray/wiki#what-is-the-blender-xray)
+* [Что такое blender-xray?](#what-is-the-blender-xray)
 * [О вики](https://github.com/PavelBlend/blender-xray/wiki#about-wiki)
 * [Скачать](https://github.com/PavelBlend/blender-xray/wiki#download)
   * [Последняя версия](https://github.com/PavelBlend/blender-xray/wiki#latest-version)
@@ -13,8 +13,8 @@
 <br><br>
 <br><br>
 <br><br>
-# What is the blender-xray?
-Что такое `blender-xray`? `blender-xray` - это аддон для 3D пакета `blender` ([blender.org](https://www.blender.org/)), который предназначен для импорта/экспорта 3D моделей и анимаций из игры `S.T.A.L.K.E.R.` (движок - `X-Ray Engine`).
+<a name="what-is-the-blender-xray">**Что такое blender-xray?**<a>  
+`blender-xray` - это аддон для 3D пакета `blender` ([blender.org](https://www.blender.org/)), который предназначен для импорта/экспорта 3D моделей и анимаций из игры `S.T.A.L.K.E.R.` (движок - `X-Ray Engine`).
 <br><br>
 <br><br>
 <br><br>
