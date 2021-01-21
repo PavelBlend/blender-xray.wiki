@@ -81,15 +81,15 @@
 
 Список значений по-умолчанию (см. [Defaults](https://github.com/PavelBlend/blender-xray/wiki/Preferences#defaults)):
 
-`Defaults` > `Common` > `SDK Version` (TODO: добавить ссылку)
+`Defaults` > `Common` > `SDK Version` (указывает значение по-умолчанию для параметра [Format Version](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#format-version-for-import-object) при импорте)
 
-`Defaults` > `Common` > `Motion Prefix Name` (TODO: добавить ссылку)
+`Defaults` > `Common` > `Motion Prefix Name` (указывает значение по-умолчанию для параметра [Motion Prefix Name](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#motion-prefix-name-for-import-object) при импорте)
 
-`Defaults` > `Source Object (.object)` > `Import` > `Import Motions` (TODO: добавить ссылку)
+`Defaults` > `Source Object (.object)` > `Import` > `Import Motions` (указывает значение по-умолчанию для параметра [Import Motions](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#import-motions-for-import-object) при импорте)
 
-`Defaults` > `Source Object (.object)` > `Import` > `Split Mesh By Materials` (TODO: добавить ссылку)
+`Defaults` > `Source Object (.object)` > `Import` > `Split Mesh By Materials` (указывает значение по-умолчанию для параметра [Split Mesh By Materials](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#split-mesh-by-materials-for-import-object) при импорте)
 
-`Defaults` > `Source Object (.object)` > `Import` > `Custom Shapes For Bones` (TODO: добавить ссылку)
+`Defaults` > `Source Object (.object)` > `Import` > `Custom Shapes For Bones` (указывает значение по-умолчанию для параметра [Custom Shapes For Bones](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#custom-shapes-for-bones-for-import-object) при импорте)
 
 **Замечания:**
 
