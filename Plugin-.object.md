@@ -104,6 +104,20 @@ TODO: добавить список, после их описания в раз�
 
 <br><br>
 
+## Errors for import .object operator
+Возможные ошибки при импорте `.object`.
+
+TODO: добавить список ошибок импорта
+
+<br><br>
+
+## Warrnings for import .object operator
+Возможные предупреждения при импорте `.object`.
+
+TODO: добавить список предупреждений импорта
+
+<br><br>
+
 ## Import .object parameters
 Описание параметров оператора импорта `.object`
 
