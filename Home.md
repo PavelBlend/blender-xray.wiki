@@ -1,54 +1,29 @@
-## What is the blender-xray?
-Что такое blender-xray?
-
-Blender-xray - это аддон для 3D пакета Blender ([blender.org](https://www.blender.org/)), который предназначен для импорта/экспорта 3D моделей и анимаций из игры S.T.A.L.K.E.R. (движок - X-Ray Engine).
-
+# What is the blender-xray?
+Что такое `blender-xray`? `blender-xray` - это аддон для 3D пакета `blender` ([blender.org](https://www.blender.org/)), который предназначен для импорта/экспорта 3D моделей и анимаций из игры `S.T.A.L.K.E.R.` (движок - `X-Ray Engine`).
 <br><br>
-
-## About wiki
-О wiki
-
-Данная wiki описывает аддон последней версии (1.4.x). Документация предназначена для 1.4.0, 1.4.1, 1.4.2.
-
 <br><br>
-
-## Download
-Ссылки для скачивания аддона blender-xray
-
 <br><br>
-
-#### Latest version
-Последняя версия
-
-Ссылка для скачивания: [releases/latest](https://github.com/PavelBlend/blender-xray/releases/tag/v1.4.2)
-
-Последняя версия аддона для пользователей. Если вы не тестируете аддон, то скорее всего вам нужна именно эта версия. На данный момент, последняя версия - v1.4.2. Желательно скачивать именно последнюю версию, так как в новых версиях исправляются ошибки и добавляются новые возможности.
-
+# About wiki
+О вики. Данная вики описывает аддон последней версии (`1.4.x`). Документация предназначена для `1.4.0`, `1.4.1`, `1.4.2`.
 <br><br>
-
-#### All versions
-Список всех версий
-
-Ссылка для скачивания: [releases](https://github.com/PavelBlend/blender-xray/releases)
-
-На этой странице доступны установочные файлы, исходники, а так же список изменений для всех версий аддона. Для скачивания ранних версий понадобиться развернуть свиток `Assets` в разделе нужной версии и скачать файл `blender-xray-X.X.X.zip`.
-
 <br><br>
-
-#### For testers
-
-Версия для тестеров
-
-Ссылка для скачивания: [archive/develop.zip](https://github.com/PavelBlend/blender-xray/archive/develop.zip)
-
-Представлена в виде исходного кода. Является последней версией из ветки `develop`. Требуется специальная установка, которая описана на странице [Installation](https://github.com/PavelBlend/blender-xray/wiki/Installation#installation-for-testers)
-
 <br><br>
-
-
-## Supported formats
-**Поддерживаемые форматы**
-
+# Download
+Ссылки для скачивания аддона `blender-xray`.
+<br><br>
+## Latest version
+Последняя версия. Ссылка для скачивания: [releases/latest](https://github.com/PavelBlend/blender-xray/releases/tag/v1.4.2). Последняя версия аддона для пользователей. Если вы не тестируете аддон, то скорее всего вам нужна именно эта версия. На данный момент, последняя версия - `v1.4.2`. Желательно скачивать именно последнюю версию, так как в новых версиях исправляются ошибки и добавляются новые возможности.
+<br><br>
+## All versions
+Список всех версий. Ссылка для скачивания: [releases](https://github.com/PavelBlend/blender-xray/releases). На этой странице доступны установочные файлы, исходники, а так же список изменений для всех версий аддона. Для скачивания ранних версий понадобиться развернуть свиток `Assets` в разделе нужной версии и скачать файл `blender-xray-X.X.X.zip`.
+<br><br>
+## For testers
+Версия для тестеров. Ссылка для скачивания: [archive/develop.zip](https://github.com/PavelBlend/blender-xray/archive/develop.zip). Представлена в виде исходного кода. Является последней версией из ветки `develop`. Требуется специальная установка, которая описана на странице [Installation](https://github.com/PavelBlend/blender-xray/wiki/Installation#installation-for-testers)
+<br><br>
+<br><br>
+<br><br>
+# Supported formats
+Поддерживаемые форматы. В данной таблице указаны `X-Ray` форматы файлов, которые может импортировать/экспортировать аддон.
 | Расширение | Описание                            | Импорт | Экспорт | Замечания |
 |------------|-------------------------------------|:------:|:-------:|-----------|
 | .object    | Исходные объекты                    | Есть   | Есть    | |
@@ -64,10 +39,10 @@ Blender-xray - это аддон для 3D пакета Blender ([blender.org](h
 | .omf       | Скомпилированные скелетные анимации | Есть   | Есть    | |
 
 <br><br>
-
-## Supported blender versions
-**Поддерживаемые версии Blender**
-
+<br><br>
+<br><br>
+# Supported blender versions
+Поддерживаемые версии Blender. Ниже указаны версии `blender`, в которых поддерживается аддон. В других версиях `blender` аддон не тестируется.
 | Версия      | Замечания                                    |
 |-------------|----------------------------------------------|
 | 2.77        | Нет импорта/экспорта игровых уровней (level) |
@@ -82,80 +57,56 @@ Blender-xray - это аддон для 3D пакета Blender ([blender.org](h
 | 2.92 (beta) | Полная поддержка                             |
 
 <br><br>
-
-## License
-**Лицензия**
-
-Почти весь код публикуется по **BSD 2-Clause "Simplified" License** (см. файл [LICENSE](https://github.com/PavelBlend/blender-xray/blob/develop/LICENSE)). Единственное исключение - модуль **LZHUF** (см. авторские права в файле [io_scene_xray\lzhuf.py](https://github.com/PavelBlend/blender-xray/blob/develop/io_scene_xray/lzhuf.py)).
-
 <br><br>
-
-## Version history
-История версий аддона blender-xray
-
-Все версии аддона, а так же список изменений для каждой версии находятся в здесь: [releases](https://github.com/PavelBlend/blender-xray/releases)
-
 <br><br>
-
-## Documantation
-**Документация**
-
-* [Установка](https://github.com/PavelBlend/blender-xray/wiki/Installation)
-
-* [Настройки](https://github.com/PavelBlend/blender-xray/wiki/Preferences)
-
-* [Плагины](https://github.com/PavelBlend/blender-xray/wiki/Plugins)
-
-    * [.object](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object)
-
-    * .skl/.skls
-
-    * .anm
-
-    * .err
-
-    * .level
-
-    * .dm
-
-    * .details
-
-    * .ogf
-
-    * .omf
-
-    * level
-
-* Параметры
-
-    * Action
-
-    * Armature
-
-    * Bone
-
-    * Material
-
-    * Mesh
-
-    * Object
-
-    * Scene
-
-* Операторы
-
-* Лог
-
-* Интерфейс
-
-* Проблемы
-
-* Ошибки
-
-* Видео
-
-* Поддержка
-
-* Авторы
-
+# License
+Лицензия. Почти весь код в репозитории [blender-xray](https://github.com/PavelBlend/blender-xray) публикуется по `BSD 2-Clause "Simplified" License` (см. файл [LICENSE](https://github.com/PavelBlend/blender-xray/blob/develop/LICENSE)). Единственное исключение - модуль `LZHUF` (см. авторские права в файле [io_scene_xray\lzhuf.py](https://github.com/PavelBlend/blender-xray/blob/develop/io_scene_xray/lzhuf.py)).
+<br><br>
+<br><br>
+<br><br>
+# Version history
+История версий аддона `blender-xray`. Все версии аддона, а так же список изменений для каждой версии находятся в здесь: [releases](https://github.com/PavelBlend/blender-xray/releases).
+<br><br>
+<br><br>
+<br><br>
+# Documantation
+**Документация**  
+* [Установка](https://github.com/PavelBlend/blender-xray/wiki/Installation)  
+* [Настройки](https://github.com/PavelBlend/blender-xray/wiki/Preferences)  
+* [Плагины](https://github.com/PavelBlend/blender-xray/wiki/Plugins)  
+    * [.object](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object)  
+    * .skl/.skls  
+    * .anm  
+    * .err  
+    * .level  
+    * .dm  
+    * .details  
+    * .ogf  
+    * .omf  
+    * level  
+* Параметры  
+    * Action  
+    * Armature  
+    * Bone  
+    * Material  
+    * Mesh  
+    * Object  
+    * Scene  
+* Операторы  
+* Лог  
+* Интерфейс  
+* Проблемы  
+* Ошибки  
+* Видео  
+* Поддержка  
+* Авторы  
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
 <br><br>
