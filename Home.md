@@ -1,5 +1,5 @@
 ## What is the blender-xray?
-Что такое аддон blender-xray?
+Что такое blender-xray?
 
 Blender-xray - это аддон для 3D пакета Blender ([blender.org](https://www.blender.org/)), который предназначен для импорта/экспорта 3D моделей и анимаций из игры S.T.A.L.K.E.R. (движок - X-Ray Engine).
 
