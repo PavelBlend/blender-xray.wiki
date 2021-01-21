@@ -25,6 +25,7 @@
     * [Import Motions](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#import-motions-for-import-object)
     * [Motion Prefix Name](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#motion-prefix-name-for-import-object)
     * [Split Mesh By Materials](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#split-mesh-by-materials-for-import-object)
+    * [Custom Shapes For Bones](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#custom-shapes-for-bones-for-import-object)
 
 <br><br>
 
@@ -81,6 +82,7 @@
 * [Import Motions](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#import-motions-for-import-object)
 * [Motion Prefix Name](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#motion-prefix-name-for-import-object)
 * [Split Mesh By Materials](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#split-mesh-by-materials-for-import-object)
+* [Custom Shapes For Bones](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#custom-shapes-for-bones-for-import-object)
 
 <br><br>
 
