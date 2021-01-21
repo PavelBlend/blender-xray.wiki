@@ -13,6 +13,7 @@
 <br><br>
 <br><br>
 <br><br>
+
 <a name="what-is-the-blender-xray">**Что такое blender-xray?**<a>  
 `blender-xray` - это аддон для 3D пакета `blender` ([blender.org](https://www.blender.org/)), который предназначен для импорта/экспорта 3D моделей и анимаций из игры `S.T.A.L.K.E.R.` (движок - `X-Ray Engine`).
 <br><br>
