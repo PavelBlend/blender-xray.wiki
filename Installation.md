@@ -1,14 +1,18 @@
 Данная страница содержит инструкции по установке аддона `blender-xray`.
+
 <br><br>
+
 **Оглавление**
 * [Установка для пользователей](#installation-for-users)
   * [Краткое руководство](#short-guide)
   * [Полное руководство](#complete-guide)
 * [Установка для тестеров](#installation-for-testers)
+* [Удаление аддона](#remove-addon)
 
 <br><br>
 
 <a name="installation-for-users">**Установка для пользователей**</a>  
+В этом разделе описано, как пользователям установить аддон. Автоматическое обновление аддона на данный момент отсутствует. Чтобы вручную обновить аддон, нужно его удалить и установить новую версию, как описано здесь.
 
 * <a name="short-guide">**Краткое руководство**</a>   
 1. скачиваем последнюю версию аддона
@@ -54,6 +58,13 @@
 3. Копируем папку `io_scene_xray` в папку аддонов `blender`. В `windows` путь к аддонам выглядит примерно так: `C:\Users\<USER_NAME>\AppData\Roaming\Blender Foundation\Blender\<BLENDER_VERSION>\scripts\addons\`, где `<BLENDER_VERSION>` является версией `blender` (например, `2.83`), а `<USER_NAME>` - имя пользователя `windows` (например, `Admin`). В итоге путь к аддону будет таким (если имя пользователя `Admin`, а версия blender `2.83`): `C:\Users\Admin\AppData\Roaming\Blender Foundation\Blender\2.83\scripts\addons\io_scene_xray\`.
 
 4. Далее выполняем 3, 6, 7, 8, 9 пункты раздела [Complete guide](#complete-guide)
+
+<br><br>
+
+<a name="remove-addon">**Удаление аддона**</a>  
+TODO
+
+<br><br>
 <br><br>
 <br><br>
 <br><br>
