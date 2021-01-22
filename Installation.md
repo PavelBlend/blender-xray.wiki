@@ -5,6 +5,7 @@
   * [Краткое руководство](#short-guide)
   * [Полное руководство](#complete-guide)
 * [Установка для тестеров](#installation-for-testers)
+
 <br><br>
 
 <a name="installation-for-users">**Установка для пользователей**</a>  
@@ -39,6 +40,8 @@
 
 9. Сохраняем настройки. Для этого нужно нажать кнопку (слева внизу окна). В версии `2.7x` эта кнопка `Save User Settings`, а в `2.8x`-`2.9x` - `Save Preferences`.
 
+<br><br>
+
 <a name="installation-for-testers">**Установка для тестеров**</a>  
 Тестерам желательно устанавливать не зарелизеную версию аддона. Для этого нужно скачать исходный код из самого последнего коммита ветки [develop](https://github.com/PavelBlend/blender-xray/tree/develop).
 
@@ -51,3 +54,13 @@
 3. Копируем папку `io_scene_xray` в папку аддонов `blender`. В `windows` путь к аддонам выглядит примерно так: `C:\Users\<USER_NAME>\AppData\Roaming\Blender Foundation\Blender\<BLENDER_VERSION>\scripts\addons\`, где `<BLENDER_VERSION>` является версией `blender` (например, `2.83`), а `<USER_NAME>` - имя пользователя `windows` (например, `Admin`). В итоге путь к аддону будет таким (если имя пользователя `Admin`, а версия blender `2.83`): `C:\Users\Admin\AppData\Roaming\Blender Foundation\Blender\2.83\scripts\addons\io_scene_xray\`.
 
 4. Далее выполняем 3, 6, 7, 8, 9 пункты раздела [Complete guide](#complete-guide)
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
