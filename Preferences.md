@@ -86,8 +86,8 @@
 Устанавливает значения по-умолчанию для этих параметров операторов: [Split Mesh By Materials (для импорта *.object)](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#split-mesh-by-materials-for-import-object)
     * <a name="defaults-source-object-custom-shapes-for-bones">**Custom Shapes For Bones**</a>  
 Устанавливает значения по-умолчанию для этих параметров операторов: [Custom Shapes For Bones (для импорта *.object)](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#custom-shapes-for-bones-for-import-object)  
-  * **Export**
-TODO  
+  * **Export**  
+TODO
 <br><br>
 
 ## Skeletal Animation (.skl, .skls)
