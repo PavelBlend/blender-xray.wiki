@@ -1,5 +1,41 @@
 Данная страница описывает настройки аддона `blender-xray`.
 
+**Оглавление**  
+* [Введение](#introduction)  
+* [Общие настройки](#general-settings)  
+  * [Settings Presets](#settings-presets)  
+  * [Expert Mode](#expert-mode)  
+  * [Compact Import/Export Menus](#compact-import-export-menus)  
+* [Настройки путей](#paths-settings)  
+  * [fs.ltx File](#fs-ltx-file)  
+  * [Gamedata Folder](#gamedata-folder)  
+  * [Textures Folder](#textures-folder)  
+  * [GameMtl File](#gamemtl-file)  
+  * [EShader File](#eshader-file)  
+  * [CShader File](#cshader-file)  
+  * [Objects Folder](#objects-folder)  
+* [Defaults](#defaults)  
+  * [Common](#defaults-common)  
+    * [SDK Version](#defaults-common-sdk-version)  
+    * [Texture Names From Image Paths](#defaults-common-texture-names-from-image-paths)  
+    * [Motion Prefix Name](#defaults-common-motion-prefix-name)  
+  * [Source Object (.object)](#defaults-source-object)  
+    * [Import](#defaults-source-object-import)  
+      * [Import Motions](#defaults-source-object-import-motions)  
+      * [Split Mesh By Materials](#defaults-source-object-split-mesh-by-materials)  
+      * [Custom Shapes For Bones](#defaults-source-object-custom-shapes-for-bones)  
+    * [Export](#defaults-source-object-export)  
+  * [Skeletal Animation (.skl, .skls)](#defaults-skeletal-animation)  
+  * [Animation (.anm)](#defaults-animation)  
+  * [Details (.dm, .details)](#defaults-details)  
+  * [Game Motion (.omf)](#defaults-game-motion)  
+* [Keymap](#keymap)  
+  * [Import Object Key](#key-map-import-object-key)  
+  * [Export Object Key](#key-map-export-object-key)  
+  * [Import Object Shift](#key-map-import-object-shift)  
+  * [Export Object Shift](#key-map-xeport-object-shift)  
+* [Enable/Disable Plugins](#enable-disable-plugins)  
+
 <a name="introduction">**Введение**</a>  
 Для того, чтобы открыть настройки аддона, нужно зайти в меню `File` > `User Preferences` (для `blender` `2.7x`) или в меню `Edit` > `Preferences` (для `blender` `2.8x`-`2.9x`). Перейти во вкладку `Add-ons` и в поиске найти аддон `X-Ray Engine Tools`. Либо перейти в категорию `Import\Export` и в списке найти аддон. Настройки будут отображаться, если аддон активирован. Все настройки находятся ниже информации об аддоне, в рамке `Preferences`. Параметры настроек аддона описаны ниже на данной странице.
 <br><br>
