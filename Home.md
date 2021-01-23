@@ -1,6 +1,6 @@
 Главная страница вики аддона `blender-xray`.
 <br><br>
-<br><br>
+
 **Оглавление**
 * [Что такое blender-xray?](#what-is-the-blender-xray)
 * [О вики](#about-wiki)
