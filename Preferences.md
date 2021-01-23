@@ -77,26 +77,17 @@
   * <a name="defaults-common-motion-prefix-name">**Motion Prefix Name**</a>  
 Устанавливает значения по-умолчанию для этих параметров операторов: [Motion Prefix Name (для импорта *.object)](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#motion-prefix-name-for-import-object)
 <br><br>
-## Source Object (.object)
-Хранит параметры `*.object` плагина. Доступны следующие параметры:
-
-**Import**
-
-### Import Motions
-Устанавливает значения по-умолчанию для этих параметров операторов:
-
-[Import Motions (для импорта *.object)](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#import-motions-for-import-object)
-
-### Split Mesh By Materials
-Устанавливает значения по-умолчанию для этих параметров операторов:
-
-[Split Mesh By Materials (для импорта *.object)](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#split-mesh-by-materials-for-import-object)
-
-### Custom Shapes For Bones
-Устанавливает значения по-умолчанию для этих параметров операторов:
-
-[Custom Shapes For Bones (для импорта *.object)](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#custom-shapes-for-bones-for-import-object)
-
+* <a name="defaults-source-object">**Source Object (.object)**</a>  
+Хранит параметры `*.object` плагина. Доступны два раздела настроек: `Import` и `Export`.
+  * **Import**
+    * <a name="defaults-source-object-import-motions">**Import Motions**</a>  
+Устанавливает значения по-умолчанию для этих параметров операторов: [Import Motions (для импорта *.object)](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#import-motions-for-import-object)  
+    * <a name="defaults-source-object-split-mesh-by-materials">**Split Mesh By Materials**</a>  
+Устанавливает значения по-умолчанию для этих параметров операторов: [Split Mesh By Materials (для импорта *.object)](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#split-mesh-by-materials-for-import-object)
+    * <a name="defaults-source-object-custom-shapes-for-bones">**Custom Shapes For Bones**</a>  
+Устанавливает значения по-умолчанию для этих параметров операторов: [Custom Shapes For Bones (для импорта *.object)](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#custom-shapes-for-bones-for-import-object)  
+  * **Export**
+TODO  
 <br><br>
 
 ## Skeletal Animation (.skl, .skls)
