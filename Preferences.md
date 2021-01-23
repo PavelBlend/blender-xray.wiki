@@ -65,35 +65,18 @@
 Путь к папке с исходными 3D объектами и анимациями. Обычно находится в `X-Ray SD`K в папке `rawdata\objects`. Из этой папки аддон может считывать только `*.object` и `*.skls` файлы. Данную папку используют не все плагины. Её используют только `object` плагин для исходных объектов и `.level` плагин для списка объектов сцены. Так же этот параметр используют некоторые операторы, например, `Skls File Browser` (если его запускать из `Motion Refs` свитка, режим `Load Active Motion Refs`). В этой папке находятся исходные модели и анимации в форматах, которые хранят данные без потерь информации (без сжатия).
 <br><br>
 
-# Defaults
-Настройки плагинов по умолчанию
-
-**Описание**
-
+<a name="defaults">**Defaults**</a>  
 Данный свиток хранит значения по-умолчанию для плагинов. Для получения подробной информации по каждому параметру, перейдите в раздел документации, который посвящён конкретному плагину. На данной странице даётся общее описание. Некоторые свитки могут хранить два типа параметров: `Import` для импорта и `Export` для экспорта. При вызове операторов импорта/экспорта, их настройки всегда будут установлены в те значения, которые указаны в этом `Defaults` разделе настроек. Настройки из предыдущего вызова оператора не сохраняются в последующих вызовах.
-
 <br><br>
-
-## Common
-Хранит общие параметры, которые используются в нескольких плагинах. Доступны следующие параметры:
-
-### SDK Version
-Устанавливает значения по-умолчанию для этих параметров операторов:
-
-[Format Version (для импорта *.object)](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#format-version-for-import-object)
-
-### Texture Names From Image Paths
-Устанавливает значения по-умолчанию для этих параметров операторов:
-
-TODO
-
-### Motion Prefix Name
-Устанавливает значения по-умолчанию для этих параметров операторов:
-
-[Motion Prefix Name (для импорта *.object)](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#motion-prefix-name-for-import-object)
-
+* <a name="defaults-common">**Common**</a>  
+Хранит общие параметры, которые используются в нескольких плагинах.  
+  * <a name="defaults-common-sdk-version">**SDK Version**</a>  
+Устанавливает значения по-умолчанию для этих параметров операторов: [Format Version (для импорта *.object)](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#format-version-for-import-object)  
+  * <a name="defaults-common-texture-names-from-image-paths">**Texture Names From Image Paths**</a>  
+Устанавливает значения по-умолчанию для этих параметров операторов: TODO  
+  * <a name="defaults-common-motion-prefix-name">**Motion Prefix Name**</a>  
+Устанавливает значения по-умолчанию для этих параметров операторов: [Motion Prefix Name (для импорта *.object)](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#motion-prefix-name-for-import-object)
 <br><br>
-
 ## Source Object (.object)
 Хранит параметры `*.object` плагина. Доступны следующие параметры:
 
