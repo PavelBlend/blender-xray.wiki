@@ -89,21 +89,18 @@
   * **Export**  
 TODO
 <br><br>
-
-## Skeletal Animation (.skl, .skls)
-Параметры описаны здесь: TODO.
-
-## Animation (.anm)
-Параметры описаны здесь: TODO.
-
-## Details (.dm, .details)
-Параметры описаны здесь: TODO.
-
-## Game Motion (.omf)
-Параметры описаны здесь: TODO.
-
+* <a name="defaults-skeletal-animation">**Skeletal Animation (.skl, .skls)**</a>  
+TODO
 <br><br>
-
+* <a name="defaults-animation">**Animation (.anm)**</a>  
+TODO
+<br><br>
+* <a name="defaults-details">**Details (.dm, .details)**</a>  
+TODO
+<br><br>
+* <a name="defaults-game-motion">**Game Motion (.omf)**</a>  
+TODO
+<br><br>
 # Keymap
 Горячие клавиши
 
