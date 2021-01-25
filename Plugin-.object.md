@@ -66,6 +66,8 @@ TODO: добавить список ошибок импорта
 Возникает при импорте файлов `*.object`, которые хранят не поддерживаемую версию формата костей. На данный момент поддерживается только версия 2.  
   * <a name="import-object-errors-unknown-vmap-type">**unknown vmap type**</a>  
 Эта ошибка возникает, если меш хранит неизвестный тип вершинных карт. На данный момент поддерживаются только uv и weights карты.  
+  * <a name="import-object-errors-too-many-duplicated-polygons">**too many duplicated polygons**</a>  
+Эта ошибка возникает, если меш хранит слишком большое количество дубликатов треугольников (более 100). Подробнее см. [Split Mesh By Materials](import-object-parametrs-split-mesh-by-materials).
 
 * <a name="import-object-warrnings">**Возможные предупреждения при импорте .object**</a>  
 TODO: добавить список предупреждений импорта.  
