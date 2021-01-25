@@ -73,8 +73,12 @@ TODO: добавить список ошибок импорта
 Данная ошибка возникает, если при импорте в файловом проводнике `blender` не было выделено ни одного `*.object` файла.  
   * <a name="import-object-errors-format-not-recognised">**Format of "FILE" not recognised**</a>  
 Данная ошибка возникает, если расширение импортируемого файла отличается от `.object`. Может возникнуть, если отключить фильтрацию файлов по расширению и выбрать и импортировать файл с недопустимым расширением.  
-  * <a name="import-object-errors-unssuported-format-version">**unsupported OBJECT format version**</a>  
-Возникает при импорте формата `*.object` не поддерживаемой версии. На данный момент поддерживается только версия 16.
+  * <a name="import-object-errors-unssuported-object-format-version">**unsupported OBJECT format version**</a>  
+Возникает при импорте формата `*.object` не поддерживаемой версии. На данный момент поддерживается только версия 16.  
+  * <a name="import-object-errors-unssuported-mesh-format-version">**unsupported MESH format version**</a>  
+Возникает при импорте файлов `*.object`, которые хранят не поддерживаемую версию формата мешей. На данный момент поддерживается только версия 17.  
+  * <a name="import-object-errors-unknown-vmap-type">**unknown vmap type**</a>  
+Эта ошибка возникает, если меш хранит неизвестный тип вершинных карт. На данный момент поддерживаются только uv и weights карты.  
 
 * <a name="import-object-warrnings">**Возможные предупреждения при импорте .object**</a>  
 TODO: добавить список предупреждений импорта.  
