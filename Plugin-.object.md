@@ -2,22 +2,7 @@
 <br><br>
 
 **Оглавление**
-* [О файлах *.object](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#about-object-files)
-* [Импорт *.object](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#import-object)
-  * [Вызов оператора](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#call-import-object-operator)
-  * [Используемые настройки аддона](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#preferences-for-import-object-operator)
-  * [Используемые свойства](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#properties-for-import-object-operator)
-  * [Ошибки при импорте](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#errors-for-import-object-operator)
-    * [No files selected](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#no-files-selected)
-  * [Предупреждения при импорте](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#warrnings-for-import-object-operator)
-    * [Cannot read dds](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#error-cannot-read-file_pathdds-no-such-file-or-directory)
-    * [No textures folder specified](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#no-textures-folder-specified)
-  * [Параметры](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#import-object-parameters)
-      * [Operator Presets](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#operator-presets-for-import-object)
-      * [Import Motions](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#import-motions-for-import-object)
-      * [Motion Prefix Name](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#motion-prefix-name-for-import-object)
-      * [Split Mesh By Materials](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#split-mesh-by-materials-for-import-object)
-      * [Custom Shapes For Bones](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#custom-shapes-for-bones-for-import-object)
+TODO
 
 <br><br>
 
