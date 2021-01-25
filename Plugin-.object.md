@@ -57,7 +57,7 @@ TODO: добавить список ошибок импорта
   * <a name="import-object-errors-no-files-selected">**No files selected**</a>  
 Данная ошибка возникает, если при импорте в файловом проводнике `blender` не было выделено ни одного `*.object` файла.  
   * <a name="import-object-errors-format-not-recognised">**Format of "FILE" not recognised**</a>  
-Данная ошибка возникает, если расширение импортируемого файла отличается от `.object`. Может возникнуть, если отключить фильтрацию файлов по расширению и выбрать и импортировать файл с недопустимым расширением.  
+Данная ошибка возникает, если расширение импортируемого файла отличается от `.object`. Может возникнуть, если в проводнике `blender` отключить фильтрацию файлов по расширению, выбрать и импортировать файл с недопустимым расширением.  
   * <a name="import-object-errors-unssuported-object-format-version">**unsupported OBJECT format version**</a>  
 Возникает при импорте формата `*.object` не поддерживаемой версии. На данный момент поддерживается только версия 16.  
   * <a name="import-object-errors-unssuported-mesh-format-version">**unsupported MESH format version**</a>  
