@@ -62,37 +62,20 @@
   * `Defaults` > `Source Object (.object)` > `Import` > `Split Mesh By Materials` - указывает значение по-умолчанию для параметра [Split Mesh By Materials](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#split-mesh-by-materials-for-import-object) при импорте.  
   * `Defaults` > `Source Object (.object)` > `Import` > `Custom Shapes For Bones` - указывает значение по-умолчанию для параметра [Custom Shapes For Bones](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object#custom-shapes-for-bones-for-import-object) при импорте.  
 
-  **Замечания:** параметры [GameMtl File](https://github.com/PavelBlend/blender-xray/wiki/Preferences#gamemtl-file), [EShader File](https://github.com/PavelBlend/blender-xray/wiki/Preferences#eshader-file), [CShader File](https://github.com/PavelBlend/blender-xray/wiki/Preferences#cshader-file) не влияют на импорт `.object`.
+  **Замечания:** параметры [GameMtl File](https://github.com/PavelBlend/blender-xray/wiki/Preferences#gamemtl-file), [EShader File](https://github.com/PavelBlend/blender-xray/wiki/Preferences#eshader-file), [CShader File](https://github.com/PavelBlend/blender-xray/wiki/Preferences#cshader-file) не влияют на импорт `.object`.  
 
-<br><br>
+* <a name="import-object-used-properties">**Какие свойства аддона заполняет оператор импорта .object**</a>  
+TODO: добавить список, после их описания в разделе Документация > Параметры > Object, Material, Mesh...  
 
-## Properties for import .object operator
-Какие свойства аддона заполняет оператор импорта `.object`
+* <a name="import-object-errors">**Возможные ошибки при импорте .object**</a>  
+TODO: добавить список ошибок импорта  
+  * <a name="import-object-errors-no-files-selected">**No files selected**</a>  
+Данная ошибка возникает, если при импорте в файловом проводнике `blender` не было выделено ни одного `*.object` файла.  
 
-TODO: добавить список, после их описания в разделе Документация > Параметры > Object, Material, Mesh...
-
-<br><br>
-
-## Errors for import .object operator
-Возможные ошибки при импорте `.object`.
-
-TODO: добавить список ошибок импорта
-
-<br><br>
-
-### No files selected
-Данная ошибка возникает, если при импорте в файловом проводнике blender не было выделено ни одного `*.object` файла.
-
-<br><br>
-
-## Warrnings for import .object operator
-Возможные предупреждения при импорте `.object`.
-
-TODO: добавить список предупреждений импорта
-
-### Error: Cannot read '<FILE_PATH>.dds': No such file or directory
-
-Не найден используемый `*.object` файлом `dds` файл текстуры. Вместо `<FILE_PATH>`, может быть любой путь, к примеру: `c:\programs\xray_sdk\ston\ston_bordur`. Как исправить это предупреждение описано здесь: TODO. Если `dds` текстура не найдена, то аддон продолжит импорт и файл загрузится без ошибок, но изображение в blender загружено не будет. Вместо загрузки `dds` файла будет создано пустое изображение, которое ссылается на путь к не найденному `dds` файлу. Параметр `File Name` blender изображения будет, к примеру, иметь такое значение `c:\programs\xray_sdk\ston\ston_bordur.dds`. Это позволит позже добавить необходимую текстуру в этот путь, без необходимости заново импортировать `*.object` файл.
+* <a name="import-object-warrnings">**Возможные предупреждения при импорте .object**</a>  
+TODO: добавить список предупреждений импорта.  
+  * <a name="import-object-warrnings-no-such-file-or-directory">**Error: Cannot read '<FILE_PATH>.dds': No such file or directory**</a>  
+Не найден используемый `*.object` файлом `dds` файл текстуры. Вместо `<FILE_PATH>`, может быть любой путь, к примеру: `c:\programs\xray_sdk\ston\ston_bordur`. Как исправить это предупреждение описано здесь: TODO. Если `dds` текстура не найдена, то аддон продолжит импорт и файл загрузится без ошибок, но изображение в `blender` загружено не будет. Вместо загрузки `dds` файла будет создано пустое изображение, которое ссылается на путь к не найденному `dds` файлу. Параметр `File Name` изображения `blender` будет, к примеру, иметь такое значение `c:\programs\xray_sdk\ston\ston_bordur.dds`. Это позволит позже добавить необходимую текстуру в этот путь, без необходимости заново импортировать `*.object` файл.
 
 <br><br>
 
