@@ -62,6 +62,8 @@ TODO: добавить список ошибок импорта
 Возникает при импорте формата `*.object` не поддерживаемой версии. На данный момент поддерживается только версия 16.  
   * <a name="import-object-errors-unssuported-mesh-format-version">**unsupported MESH format version**</a>  
 Возникает при импорте файлов `*.object`, которые хранят не поддерживаемую версию формата мешей. На данный момент поддерживается только версия 17.  
+  * <a name="import-object-errors-unssuported-bone-format-version">**unsupported BONE format version**</a>  
+Возникает при импорте файлов `*.object`, которые хранят не поддерживаемую версию формата костей. На данный момент поддерживается только версия 2.  
   * <a name="import-object-errors-unknown-vmap-type">**unknown vmap type**</a>  
 Эта ошибка возникает, если меш хранит неизвестный тип вершинных карт. На данный момент поддерживаются только uv и weights карты.  
 
