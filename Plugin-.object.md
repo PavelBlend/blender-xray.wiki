@@ -83,6 +83,24 @@ TODO: добавить список, после их описания в раз�
 Данное предупреждение возникает, когда вершина имеет близкое к нулю значение веса для привязки к кости. Аддон установит значения веса на минимально допустимое значение, вместо импорта исходного значения. Это сделано для того, чтобы в `blender` меши не имели вершин, на которые практически не влияют движения костей. Если возникает данное предупреждение, меш всё равно будет импортирован, но с небольшими изменениями весов вершин.  
   * <a name="import-object-warrnings-invalid-face-found">**Invalid face found**</a>  
 Данное предупреждение возникает, если меш содержит неправильные треугольники, которые строятся на двух или одной вершинах (вместо трёх). Треугольник должен ссылаться на уникальные номера вершин, а не на повторяющиеся вершины. К, примеру, такие номера вершин для треугольника являются корректными: `7 9 14`, а эти номера являются некорректными: `7 9 9`, `7 14 14`, `7 7 7` и т. д. Неправильные треугольники не импортируются аддоном.  
+  * <a name="import-object-warrnings-face-has-already-been-instantiated-with-material">**Face has already been instantiated with material**</a>  
+TODO  
+  * <a name="import-object-warrnings-face-has-already-used-material">**Face has already used material**</a>  
+TODO  
+  * <a name="import-object-warrnings-duplicate-faces-found">**Duplicate faces found, ".xr-bad!" vertex groups created**</a>  
+TODO  
+  * <a name="import-object-warrnings-duplicate-faces-found-ty-to-use-option">**Duplicate faces found, ".xr-bad!" vertex groups created (try to use "Split Mesh By Materials" option)**</a>  
+TODO  
+  * <a name="import-object-warrnings-bone-vmap-will-be-renamed">**Bone VMap: will be renamed**</a>  
+TODO  
+  * <a name="import-object-warrnings-bone-vmap-is-already-renamed">**Bone VMap: is already renamed**</a>  
+TODO  
+  * <a name="import-object-warrnings-bone-parent-isnt-found">**Bone parent isn't found**</a>  
+TODO  
+  * <a name="import-object-warrnings-not-supported-yet">**Not supported yet! bone name != bone def2**</a>  
+TODO  
+  * <a name="import-object-warrnings-not-supported-yet">**Unsupported PROPERTY-NAME PROPERTY-DESCRIPTION, using default**</a>  
+TODO  
 
 * <a name="import-object-parametrs">**Параметры оператора импорта .object**</a>  
 В этом разделе описаны параметры оператора импорта `.object`.  
