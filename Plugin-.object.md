@@ -53,7 +53,7 @@ TODO
 TODO: добавить список, после их описания в разделе Документация > Параметры > Object, Material, Mesh...  
 
 * <a name="import-object-errors">**Возможные ошибки при импорте .object**</a>  
-TODO: добавить список ошибок импорта  
+Если возникает ошибка при импорте, то импорт был приостановлен и `*.object` файл не удаётся импортировать.  
   * <a name="import-object-errors-no-files-selected">**No files selected**</a>  
 Данная ошибка возникает, если при импорте в файловом проводнике `blender` не было выделено ни одного `*.object` файла.  
   * <a name="import-object-errors-format-not-recognised">**Format of "FILE" not recognised**</a>  
@@ -70,7 +70,7 @@ TODO: добавить список ошибок импорта
 Эта ошибка возникает, если меш хранит слишком большое количество дубликатов треугольников (более 100). Подробнее см. [Split Mesh By Materials](import-object-parametrs-split-mesh-by-materials).
 
 * <a name="import-object-warrnings">**Возможные предупреждения при импорте .object**</a>  
-TODO: добавить список предупреждений импорта.  
+Если возникает предупреждение, то аддон импортирует `*.object` файл либо без изменений, либо видоизменяя его данные для более корректной загрузки. Предупреждения не являются критичными и оповещают пользователя об изменении импортированных данных или о возможных проблемах.  
   * <a name="import-object-warrnings-no-such-file-or-directory">**Error: Cannot read '<FILE_PATH>.dds': No such file or directory**</a>  
 Не найден используемый `*.object` файлом `dds` файл текстуры. Вместо `<FILE_PATH>`, может быть любой путь, к примеру: `c:\programs\xray_sdk\ston\ston_bordur`. Как исправить это предупреждение описано здесь: TODO. Если `dds` текстура не найдена, то аддон продолжит импорт и файл загрузится без ошибок, но изображение в `blender` загружено не будет. Вместо загрузки `dds` файла будет создано пустое изображение, которое ссылается на путь к не найденному `dds` файлу. Параметр `File Name` изображения `blender` будет, к примеру, иметь такое значение `c:\programs\xray_sdk\ston\ston_bordur.dds`. Это позволит позже добавить необходимую текстуру в этот путь, без необходимости заново импортировать `*.object` файл.  
   * <a name="import-object-warrnings-no-textures-specified">**No textures folder specified**</a>  
