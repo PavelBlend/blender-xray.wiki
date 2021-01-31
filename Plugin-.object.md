@@ -92,7 +92,7 @@ TODO: добавить список, после их описания в раз�
   * <a name="import-object-warrnings-duplicate-faces-found-ty-to-use-option">**Duplicate faces found, ".xr-bad!" vertex groups created (try to use "Split Mesh By Materials" option)**</a>  
 Данное предупреждение возникает только тогда, когда отключён режим `Split Mesh By Materials` при импорте. Это предупреждение говорит о том, что импортируемый меш имеет дубликаты треугольников (треугольники, которые построены на одних и тех же вершинах). Дубликаты будут добавлены в группу вершин `.xr-bad!`. Такие меши желательно импортировать с опцией `Split Mesh By Materials`, чтобы меш импортировался корректно. Дубликаты треугольников являются недопустимыми для большинства 3D редакторов.  
   * <a name="import-object-warrnings-bone-vmap-will-be-renamed">**Bone VMap: will be renamed**</a>  
-TODO  
+Данное предупреждение возникает тогда, когда в `*.object` файле имя кости не совпадает с именем группы вершин, которая привязана к данной кости. Чтобы в `blender` корректно привязать группу вершин к кости, нужно чтобы имя кости совпадало с именем группы вершин. Но формат `*.object` позволяет иметь отдельно имя кости и имя группы вершин. Если имена отличаются, то аддон выводит данное предупреждение, которое оповещает, что были переименованы группы вершин так, чтобы их имена были идентичны именам костей.  
   * <a name="import-object-warrnings-bone-vmap-is-already-renamed">**Bone VMap: is already renamed**</a>  
 TODO  
   * <a name="import-object-warrnings-bone-parent-isnt-found">**Bone parent isn't found**</a>  
