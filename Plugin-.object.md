@@ -94,7 +94,7 @@ TODO: добавить список, после их описания в раз�
   * <a name="import-object-warrnings-bone-vmap-will-be-renamed">**Bone VMap: will be renamed**</a>  
 Данное предупреждение возникает тогда, когда в `*.object` файле имя кости не совпадает с именем группы вершин, которая привязана к данной кости. Чтобы в `blender` корректно привязать группу вершин к кости, нужно чтобы имя кости совпадало с именем группы вершин. Но формат `*.object` позволяет иметь отдельно имя кости и имя группы вершин. Если имена отличаются, то аддон выводит данное предупреждение, которое оповещает, что будут переименованы группы вершин так, чтобы их имена были идентичны именам костей.  
   * <a name="import-object-warrnings-bone-vmap-is-already-renamed">**Bone VMap: is already renamed**</a>  
-TODO  
+Данное предупреждение возникает, если аддон встретил имя группы вершин, отличающееся от имени кости, но не требует изменение имени, так как уже была переименована. См. предыдущее предупреждение `Bone VMap: will be renamed`.  
   * <a name="import-object-warrnings-bone-parent-isnt-found">**Bone parent isn't found**</a>  
 TODO  
   * <a name="import-object-warrnings-not-supported-yet">**Not supported yet! bone name != bone def2**</a>  
