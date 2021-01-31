@@ -96,7 +96,7 @@ TODO: добавить список, после их описания в раз�
   * <a name="import-object-warrnings-bone-vmap-is-already-renamed">**Bone VMap: is already renamed**</a>  
 Данное предупреждение возникает, если аддон встретил имя группы вершин, отличающееся от имени кости, но не требует изменение имени, так как уже была переименована. См. предыдущее предупреждение `Bone VMap: will be renamed`.  
   * <a name="import-object-warrnings-bone-parent-isnt-found">**Bone parent isn't found**</a>  
-TODO  
+Данное предупреждение возникает, если не найден родитель для кости. Кость должна иметь в качестве родителя существующую кость. Имя родителя должно совпадать с именем одной кости скелета.  
   * <a name="import-object-warrnings-not-supported-yet">**Not supported yet! bone name != bone def2**</a>  
 TODO  
   * <a name="import-object-warrnings-not-supported-yet">**Unsupported PROPERTY-NAME PROPERTY-DESCRIPTION, using default**</a>  
