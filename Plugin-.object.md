@@ -101,8 +101,8 @@ TODO: добавить список, после их описания в раз�
 TODO  
   * <a name="import-object-warrnings-unsupported-bone-shape-type">**Unsupported bone shape, using default**</a>  
 Данное предупреждение возникает, если кость имеет неподдерживаемый тип формы. Тип формы будет установлен в значение по-умолчанию. На данный момент поддерживаются следующие типы: `None`, `Box`, `Sphere`, `Cylinder`.  
-  * <a name="import-object-warrnings-">**Unsupported PROPERTY-NAME PROPERTY-DESCRIPTION, using default**</a>  
-TODO  
+  * <a name="import-object-warrnings-unsupported-bone-ikjoint-type">**Unsupported bone ikjoint type, using default**</a>  
+Данное предупреждение возникает, если кость имеет неподдерживаемый тип сустава. Тип сустава будет установлен в значение по-умолчанию. На данный момент поддерживаются следующие типы: `None`, `Rigid`, `Joint`, `Cloth`, `Wheel`, `Slider`.  
 
 * <a name="import-object-parametrs">**Параметры оператора импорта .object**</a>  
 В этом разделе описаны параметры оператора импорта `.object`.  
