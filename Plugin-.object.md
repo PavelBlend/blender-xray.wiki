@@ -90,7 +90,7 @@ TODO: добавить список, после их описания в раз�
   * <a name="import-object-warrnings-duplicate-faces-found">**Duplicate faces found, ".xr-bad!" vertex groups created**</a>  
 Данное предупреждение возникает только тогда, когда включён режим `Split Mesh By Materials` при импорте. В этом режиме треугольники разделяются по материалам. Некоторые треугольники могут опираться на одни и те же вершины, но иметь разный материал. В режиме `Split Mesh By Materials` корректно импортируются дубликаты треугольников, имеющие разные материалы. Но если меш имеет дубликаты треугольников с одинаковыми материалами, то аддон выдаст данное предупреждение и дубликаты с одинаковыми материалами будут вынесены в отдельную часть меша (будут созданы новые вершины для дубликатов) и назначены в группу вершин `.xr-bad!`.  
   * <a name="import-object-warrnings-duplicate-faces-found-ty-to-use-option">**Duplicate faces found, ".xr-bad!" vertex groups created (try to use "Split Mesh By Materials" option)**</a>  
-TODO  
+Данное предупреждение возникает только тогда, когда отключён режим `Split Mesh By Materials` при импорте. Это предупреждение говорит о том, что импортируемый меш имеет дубликаты треугольников (треугольники, которые построены на одних и тех же вершинах). Дубликаты будут добавлены в группу вершин `.xr-bad!`. Такие меши желательно импортировать с опцией `Split Mesh By Materials`, чтобы меш импортировался корректно. Дубликаты треугольников являются недопустимыми для большинства 3D редакторов.  
   * <a name="import-object-warrnings-bone-vmap-will-be-renamed">**Bone VMap: will be renamed**</a>  
 TODO  
   * <a name="import-object-warrnings-bone-vmap-is-already-renamed">**Bone VMap: is already renamed**</a>  
