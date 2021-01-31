@@ -84,7 +84,7 @@ TODO: добавить список, после их описания в раз�
   * <a name="import-object-warrnings-invalid-face-found">**Invalid face found**</a>  
 Данное предупреждение возникает, если меш содержит неправильные треугольники, которые строятся на двух или одной вершинах (вместо трёх). Треугольник должен ссылаться на уникальные номера вершин, а не на повторяющиеся вершины. К, примеру, такие номера вершин для треугольника являются корректными: `7 9 14`, а эти номера являются некорректными: `7 9 9`, `7 14 14`, `7 7 7` и т. д. Неправильные треугольники не импортируются аддоном.  
   * <a name="import-object-warrnings-face-has-already-been-instantiated-with-material">**Face has already been instantiated with material**</a>  
-TODO  
+Данное предупреждение возникает, если материалу назначены повторяющиеся треугольники, то есть, материал ссылается на одни и те же треугольники несколько раз. Может возникнуть только в том, случает, если активирован режим `Split Mesh By Materials` при импорте. Повторяющиеся треугольники не пересоздаются и не импортируются, учитывается только первый попавшийся треугольник и все повторяющиеся далее, будут пропущены.  
   * <a name="import-object-warrnings-face-has-already-used-material">**Face has already used material**</a>  
 TODO  
   * <a name="import-object-warrnings-duplicate-faces-found">**Duplicate faces found, ".xr-bad!" vertex groups created**</a>  
