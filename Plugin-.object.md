@@ -99,7 +99,9 @@ TODO: добавить список, после их описания в раз�
 Данное предупреждение возникает, если не найден родитель для кости. Кость должна иметь в качестве родителя существующую кость. Имя родителя должно совпадать с именем одной кости скелета.  
   * <a name="import-object-warrnings-not-supported-yet">**Not supported yet! bone name != bone def2**</a>  
 TODO  
-  * <a name="import-object-warrnings-not-supported-yet">**Unsupported PROPERTY-NAME PROPERTY-DESCRIPTION, using default**</a>  
+  * <a name="import-object-warrnings-unsupported-bone-shape-type">**Unsupported bone shape, using default**</a>  
+Данное предупреждение возникает, если кость имеет неподдерживаемый тип формы. Тип формы будет установлен в значение по-умолчанию. На данный момент поддерживаются следующие типы: `None`, `Box`, `Sphere`, `Cylinder`.  
+  * <a name="import-object-warrnings-">**Unsupported PROPERTY-NAME PROPERTY-DESCRIPTION, using default**</a>  
 TODO  
 
 * <a name="import-object-parametrs">**Параметры оператора импорта .object**</a>  
