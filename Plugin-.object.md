@@ -86,7 +86,7 @@ TODO: добавить список, после их описания в раз�
   * <a name="import-object-warrnings-face-has-already-been-instantiated-with-material">**Face has already been instantiated with material**</a>  
 Данное предупреждение возникает, если материалу назначены повторяющиеся треугольники, то есть, материал ссылается на одни и те же треугольники несколько раз. Может возникнуть только в том, случает, если активирован режим `Split Mesh By Materials` при импорте. Повторяющиеся треугольники не пересоздаются и не импортируются, учитывается только первый попавшийся треугольник и все повторяющиеся далее, будут пропущены.  
   * <a name="import-object-warrnings-face-has-already-used-material">**Face has already used material**</a>  
-Данное предупреждение возникает, если треугольнику назначено более одного материала. Если аддон встречает такие треугольники, то им будет назначен только первый материал, а остальные будут пропускаться и игнорироваться.  
+Данное предупреждение возникает, если треугольнику назначено более одного материала. Если аддон встречает такие треугольники, то им будет назначен только первый материал, а остальные будут пропускаться и игнорироваться. Может возникнуть только в том, случает, если выключена галочка `Split Mesh By Materials` при импорте.  
   * <a name="import-object-warrnings-duplicate-faces-found">**Duplicate faces found, ".xr-bad!" vertex groups created**</a>  
 TODO  
   * <a name="import-object-warrnings-duplicate-faces-found-ty-to-use-option">**Duplicate faces found, ".xr-bad!" vertex groups created (try to use "Split Mesh By Materials" option)**</a>  
