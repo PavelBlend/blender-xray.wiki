@@ -87,7 +87,7 @@
     * .ogf  
     * .omf  
     * level  
-* Параметры  
+* [Параметры](https://github.com/PavelBlend/blender-xray/wiki/Properties)  
     * Action  
     * Armature  
     * Bone  
