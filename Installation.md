@@ -47,7 +47,7 @@
 <a name="installation-for-testers">**Установка для тестеров**</a>  
 Тестерам желательно устанавливать не зарелизеную версию аддона. Для этого нужно скачать исходный код из самого последнего коммита ветки [develop](https://github.com/PavelBlend/blender-xray/tree/develop).
 
-1. Скачиваем исходный код из последнего коммита ветки `develop`. См. [Download](https://github.com/PavelBlend/blender-xray/wiki#download).
+1. Скачиваем исходный код из последнего коммита ветки `develop`. Более подробно описано на странице [Скачать](https://github.com/PavelBlend/blender-xray/wiki#download).
 
 2. Скачиваем и устанавливаем `blender`. Более подробно описано выше, в разделе [Complete guide](#complete-guide). После установки `blender`, нужно его запустить, чтобы создались директории для файлов `blender` (в `windows` директории будут находится здесь: `C:\Users\<USER_NAME>\AppData\Roaming\Blender Foundation\Blender\<BLENDER-VERSION>\`).
 
