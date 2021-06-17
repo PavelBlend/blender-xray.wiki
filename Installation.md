@@ -26,7 +26,7 @@
 * <a name="complete-guide">**Полное руководство**</a>   
 1. Скачиваем последнюю версию аддона со страницы релизов. Подробнее: [Скачать](https://github.com/PavelBlend/blender-xray/wiki#download). Аддон - это архив с именем `blender-xray-X.X.X.zip`. Ссылки `Source code (zip)` и `Source code (tar.gz)` дают возможность скачать исходники аддона, которые не предназначены для конечных пользователей. Для скачивания более ранних версий, понадобиться развернуть свиток `Assets` на странице релиза.
 
-2. Скачиваем, устанавливаем и запускаем `blender`. Список поддерживаемых версий находится здесь: [поддерживаемые версии blender](https://github.com/PavelBlend/blender-xray/wiki#supported-blender-versions). Скачать последнюю версию `blender` можно со страницы: [blender.org/download](https://www.blender.org/download/). Для скачивания более ранних версий воспользуйтесь этой ссылкой: [download.blender.org/release](https://download.blender.org/release/). Можно скачать как установщик, так и автономный zip-архив.
+2. Скачиваем, устанавливаем и запускаем `blender`. Список поддерживаемых версий находится здесь: [поддерживаемые версии blender](https://github.com/PavelBlend/blender-xray/wiki#supported-blender-versions). Скачать последнюю версию `blender` можно со страницы: [blender.org/download](https://www.blender.org/download/). Для скачивания более ранних версий воспользуйтесь этой ссылкой: [download.blender.org/release](https://download.blender.org/release/). Можно скачать как файл установки, так и автономный zip-архив.
 
 3. Открываем окно настроек `blender`. В версии `2.7x` настройки находятся в меню `File` > `User Preferences` (`Ctrl + Alt + U`), а в версии `2.80` и выше в меню `Edit` > `Preferences`.
 
