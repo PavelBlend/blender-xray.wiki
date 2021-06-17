@@ -34,7 +34,7 @@
 
 * <a name="for-testers">**Версия для тестеров**</a>  
 Ссылка для скачивания: [archive/develop.zip](https://github.com/PavelBlend/blender-xray/archive/develop.zip).  
-Представлена в виде исходного кода. Является последней версией из ветки `develop`. Требуется специальная установка, которая описана на странице [Installation](https://github.com/PavelBlend/blender-xray/wiki/Installation#installation-for-testers).
+Представлена в виде исходного кода. Является последней версией из ветки `develop`. Требуется специальная установка, которая описана на странице [Установка](https://github.com/PavelBlend/blender-xray/wiki/Installation#installation-for-testers).
 
 <a name="supported-formats">**Поддерживаемые форматы**</a>  
 В данной таблице указаны `X-Ray` форматы файлов, которые может импортировать/экспортировать аддон.
