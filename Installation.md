@@ -49,7 +49,7 @@
 
 1. Скачиваем исходный код из последнего коммита ветки `develop`. Более подробно описано на странице [Скачать](https://github.com/PavelBlend/blender-xray/wiki#for-testers).
 
-2. Скачиваем и устанавливаем `blender`. Более подробно описано выше, в разделе [Complete guide](#complete-guide). После установки `blender`, нужно его запустить, чтобы создались директории для файлов `blender` (в `windows` директории будут находится здесь: `C:\Users\<USER_NAME>\AppData\Roaming\Blender Foundation\Blender\<BLENDER-VERSION>\`).
+2. Скачиваем и устанавливаем `blender`. Более подробно описано выше, в разделе [Полное руководство](#complete-guide). После установки `blender`, нужно его запустить, чтобы создались директории для файлов `blender` (в `windows` директории будут находится здесь: `C:\Users\<USER_NAME>\AppData\Roaming\Blender Foundation\Blender\<BLENDER-VERSION>\`).
 
 2. Распаковываем архив с исходным кодом аддона.
 
