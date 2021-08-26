@@ -55,19 +55,19 @@
 
 <a name="supported-blender-versions">**Поддерживаемые версии Blender**</a>  
 Ниже указаны версии `blender`, в которых поддерживается аддон. В других версиях `blender` аддон не тестируется.
-| Версия      | Замечания                                    |
-|-------------|----------------------------------------------|
-| 2.77        | Нет импорта/экспорта игровых уровней (level) |
-| 2.78        | Нет импорта/экспорта игровых уровней (level) |
-| 2.79        | Нет импорта/экспорта игровых уровней (level) |
-| 2.80        | Полная поддержка                             |
-| 2.81        | Полная поддержка                             |
-| 2.82        | Полная поддержка                             |
-| 2.83        | Полная поддержка                             |
-| 2.90        | Полная поддержка                             |
-| 2.91        | Полная поддержка                             |
-| 2.92        | Полная поддержка                             |
-| 2.93        | Полная поддержка                             |
+| Версия      |
+|-------------|
+| [Скачать 2.77](https://download.blender.org/release/Blender2.77/) | 
+| [Скачать 2.78](https://download.blender.org/release/Blender2.78/) |
+| [Скачать 2.79](https://download.blender.org/release/Blender2.79/) |
+| [Скачать 2.80](https://download.blender.org/release/Blender2.80/) |
+| [Скачать 2.81](https://download.blender.org/release/Blender2.81/) |
+| [Скачать 2.82](https://download.blender.org/release/Blender2.82/) |
+| [Скачать 2.83](https://download.blender.org/release/Blender2.83/) |
+| [Скачать 2.90](https://download.blender.org/release/Blender2.90/) |
+| [Скачать 2.91](https://download.blender.org/release/Blender2.91/) |
+| [Скачать 2.92](https://download.blender.org/release/Blender2.92/) |
+| [Скачать 2.93](https://download.blender.org/release/Blender2.93/) |
 
 <a name="license">**Лицензия**</a>  
 Почти весь код в репозитории [blender-xray](https://github.com/PavelBlend/blender-xray) публикуется по `BSD 2-Clause "Simplified" License` (см. файл [LICENSE](https://github.com/PavelBlend/blender-xray/blob/develop/LICENSE)). Единственное исключение - модуль `LZHUF` (см. авторские права в файле [io_scene_xray\lzhuf.py](https://github.com/PavelBlend/blender-xray/blob/develop/io_scene_xray/lzhuf.py)).
