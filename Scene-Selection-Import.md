@@ -26,6 +26,8 @@
 
 ![scene_object_part_import](https://github.com/PavelBlend/blender-xray/assets/7983249/79d61979-d576-464b-a97c-3bc7369c2694)
 
+#### Настройка аддона
+
 Файлы `*.level` - это список объектов, а не сами объекты. Объекты хранятся в `*.object` файлах в папке `rawdata\objects`. Для того, чтобы корректно импортировать `*.level`, нужно обязательно указать папку `Objects Folder` в настройках аддона, чтобы импортёр знал, где искать объекты:
 
 ![scene_selection_objects_folder](https://github.com/PavelBlend/blender-xray/assets/7983249/2141f2b1-1884-479d-90b0-a041c538892a)
