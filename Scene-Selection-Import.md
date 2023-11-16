@@ -1,10 +1,14 @@
 ## Как импортировать `*.level` файлы?
 
+<br><br>
+
 #### Об импортёре `Scene Selection`
 
 Импортёр `Scene Selection` импортирует выделение из `X-Ray SDK`. Выделение - это список выделенных объектов, который сохранён в отдельный `*.level` файл. Поддерживается импорт объектов только из режима `Object`. Объекты из режимов `Light`, `Glow`, `Spawn Element` и т. д. не поддерживаются.
 
 ![scene_selection_modes](https://github.com/PavelBlend/blender-xray/assets/7983249/d951e516-ec4d-466a-85b8-24645186a6f5)
+
+<br><br>
 
 #### Чтобы создать файл `*.level`, нужно сделать следующее:
 
@@ -18,6 +22,8 @@
 
 ![01](https://github.com/PavelBlend/blender-xray/assets/7983249/fff21ffc-6248-4d69-8d09-d04da5aa12bd)
 
+<br><br>
+
 #### О форматах `*.level`
 
 В `X-Ray SDK` два формата `.level`:
@@ -27,6 +33,8 @@
 Аддон поддерживает только импорт выделенных объектов `Scene Selection`. Основные файлы локации из папки `rawdata\levels` или из `rawdata\maps` не хранят объекты. Объекты хранятся в `scene_objects.part` файлах. Чтобы импортировать `*.part` файлы, используйте `Scene Objects (.part)` импортёр:
 
 ![scene_object_part_import](https://github.com/PavelBlend/blender-xray/assets/7983249/79d61979-d576-464b-a97c-3bc7369c2694)
+
+<br><br>
 
 #### Настройка аддона
 
@@ -43,3 +51,14 @@
 Если имя объекта `trees_topol_1_01`, а `Export Path` равен `trees\new_trees\`, то в `*.level` файл при экспорте попадёт такой относительный путь: `trees\new_trees\trees_topol_1_01`:
 
 ![ref](https://github.com/PavelBlend/blender-xray/assets/7983249/de35930f-2629-4386-b7a7-8b61cd144526)
+
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
