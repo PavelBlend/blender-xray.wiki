@@ -133,20 +133,20 @@
 Список видеоуроков и обзоров:
 
 
-| Автор        | Видео                                   | Описание                                  | Аддон                                                                                   | Блендер                                                   |
-|--------------|-----------------------------------------|:-----------------------------------------:|:---------------------------------------------------------------------------------------:|:---------------------------------------------------------:|
-| Pavel_Blend  | [Youtube](https://youtu.be/B1L3M-a2quc) | Редактирование dm                         | [2.4.0](https://github.com/PavelBlend/blender-xray/releases/tag/v2.4.0)                 | [2.93](https://download.blender.org/release/Blender2.93/) |
-| Pavel_Blend  | [Youtube](https://youtu.be/LdMgmzHK5nM) | Редактирование bones                      | [2.4.0](https://github.com/PavelBlend/blender-xray/releases/tag/v2.4.0)                 | [2.93](https://download.blender.org/release/Blender2.93/) |
-| Pavel_Blend  | [Youtube](https://youtu.be/Ta4WgPIIUpw) | Редактирование anm                        | [2.4.0](https://github.com/PavelBlend/blender-xray/releases/tag/v2.4.0)                 | [2.93](https://download.blender.org/release/Blender2.93/) |
-| Pavel_Blend  | [Youtube](https://youtu.be/KG5r0vRfUtk) | Обзор аддона v1.11.1                      | [1.11.1](https://github.com/PavelBlend/blender-xray/releases/tag/v1.11.1)                | [2.93](https://download.blender.org/release/Blender2.93/) |
-| Pavel_Blend  | [Youtube](https://youtu.be/2qTRaSDzozQ) | Экспорт Scene Selection                   | [0.6.0](https://github.com/PavelBlend/blender-xray/releases/tag/v0.6.0)                 | [2.79](https://download.blender.org/release/Blender2.79/) |
-| Pavel_Blend  | [Youtube](https://youtu.be/qlmiTV7BRD0) | Работа с details в v0.5.0                 | [0.5.0](https://github.com/PavelBlend/blender-xray/releases/tag/v0.5.0)                 | [2.79](https://download.blender.org/release/Blender2.79/) |
-| Pavel_Blend  | [Youtube](https://youtu.be/O3WP-5htzrY) | Обзор версии v0.4.0                       | [0.4.0](https://github.com/PavelBlend/blender-xray/releases/tag/v0.4.0)                 | [2.79](https://download.blender.org/release/Blender2.79/) |
-| Pavel_Blend  | [Youtube](https://youtu.be/xZ12xVqXZzE) | Работа с аддоном версии v0.3.1            | [0.3.1](https://github.com/PavelBlend/blender-xray/releases/tag/v0.3.1)                 | [2.79](https://download.blender.org/release/Blender2.79/) |
-| Pavel_Blend  | [Youtube](https://youtu.be/SyFx-JAxa-Q) | Редактирование формы костей               | [0.3.1](https://github.com/PavelBlend/blender-xray/releases/tag/v0.3.1)                 | [2.79](https://download.blender.org/release/Blender2.79/) |
-| Pavel_Blend  | [Youtube](https://youtu.be/u7Vyr02LiNE) | Работа с details                          | [между 0.3.1 и 0.5.0](https://github.com/PavelBlend/blender-xray/releases/tag/v0.5.0)   | [2.79](https://download.blender.org/release/Blender2.79/) |
-| igelbox      | [Youtube](https://youtu.be/oSU4qqHgofw) | Настройка и экспорт анимации в anm        | [0.3.0](https://github.com/PavelBlend/blender-xray/releases/tag/v0.3.0)                 | [2.78](https://download.blender.org/release/Blender2.78/) |
-| igelbox      | [Youtube](https://youtu.be/dXaG51wC9Ts) | Настройка и экспорт объекта в ogf         | [0.2.1](https://github.com/PavelBlend/blender-xray/releases/tag/v0.2.1)                 | [2.77](https://download.blender.org/release/Blender2.77/) |
+| Автор        |  Видео                                                             | Аддон                                                                                   | Блендер                                                   |
+|--------------|:------------------------------------------------------------------:|:---------------------------------------------------------------------------------------:|:---------------------------------------------------------:|
+| Pavel_Blend  | [Редактирование dm](https://youtu.be/B1L3M-a2quc)                  | [2.4.0](https://github.com/PavelBlend/blender-xray/releases/tag/v2.4.0)                 | [2.93](https://download.blender.org/release/Blender2.93/) |
+| Pavel_Blend  | [Редактирование bones](https://youtu.be/LdMgmzHK5nM)               | [2.4.0](https://github.com/PavelBlend/blender-xray/releases/tag/v2.4.0)                 | [2.93](https://download.blender.org/release/Blender2.93/) |
+| Pavel_Blend  | [Редактирование anm](https://youtu.be/Ta4WgPIIUpw)                 | [2.4.0](https://github.com/PavelBlend/blender-xray/releases/tag/v2.4.0)                 | [2.93](https://download.blender.org/release/Blender2.93/) |
+| Pavel_Blend  | [Обзор аддона v1.11.1](https://youtu.be/KG5r0vRfUtk)               | [1.11.1](https://github.com/PavelBlend/blender-xray/releases/tag/v1.11.1)               | [2.93](https://download.blender.org/release/Blender2.93/) |
+| Pavel_Blend  | [Экспорт Scene Selection](https://youtu.be/2qTRaSDzozQ)            | [0.6.0](https://github.com/PavelBlend/blender-xray/releases/tag/v0.6.0)                 | [2.79](https://download.blender.org/release/Blender2.79/) |
+| Pavel_Blend  | [Работа с details в v0.5.0](https://youtu.be/qlmiTV7BRD0)          | [0.5.0](https://github.com/PavelBlend/blender-xray/releases/tag/v0.5.0)                 | [2.79](https://download.blender.org/release/Blender2.79/) |
+| Pavel_Blend  | [Обзор версии v0.4.0](https://youtu.be/O3WP-5htzrY)                | [0.4.0](https://github.com/PavelBlend/blender-xray/releases/tag/v0.4.0)                 | [2.79](https://download.blender.org/release/Blender2.79/) |
+| Pavel_Blend  | [Работа с аддоном версии v0.3.1](https://youtu.be/xZ12xVqXZzE)     | [0.3.1](https://github.com/PavelBlend/blender-xray/releases/tag/v0.3.1)                 | [2.79](https://download.blender.org/release/Blender2.79/) |
+| Pavel_Blend  | [Редактирование формы костей](https://youtu.be/SyFx-JAxa-Q)        | [0.3.1](https://github.com/PavelBlend/blender-xray/releases/tag/v0.3.1)                 | [2.79](https://download.blender.org/release/Blender2.79/) |
+| Pavel_Blend  | [Работа с details](https://youtu.be/u7Vyr02LiNE)                   | [между 0.3.1 и 0.5.0](https://github.com/PavelBlend/blender-xray/releases/tag/v0.5.0)   | [2.79](https://download.blender.org/release/Blender2.79/) |
+| igelbox      | [Настройка и экспорт анимации в anm](https://youtu.be/oSU4qqHgofw) | [0.3.0](https://github.com/PavelBlend/blender-xray/releases/tag/v0.3.0)                 | [2.78](https://download.blender.org/release/Blender2.78/) |
+| igelbox      | [Настройка и экспорт объекта в ogf](https://youtu.be/dXaG51wC9Ts)  | [0.2.1](https://github.com/PavelBlend/blender-xray/releases/tag/v0.2.1)                 | [2.77](https://download.blender.org/release/Blender2.77/) |
 
 <br><br>
 
