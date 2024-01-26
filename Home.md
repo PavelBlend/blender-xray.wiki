@@ -8,10 +8,13 @@
   * [Последняя версия](#latest-version)
   * [Список всех версий](#all-versions)
   * [Версия для тестеров](#for-testers)
+* [Версии аддона](#addon-versions)
 * [Поддерживаемые форматы](#supported-formats)
 * [Поддерживаемые версии Blender](#supported-blender-versions)
 * [Лицензия](#license)
 * [История версий](#version-history)
+* [Сообщество](#forums)
+* [Уроки и статьи](#tutorials)
 * [Документация](#documantation)
 <br><br>
 
@@ -40,6 +43,16 @@
 * <a name="for-testers">**Версия для тестеров**</a>  
 Ссылка для скачивания: [archive/develop.zip](https://github.com/PavelBlend/blender-xray/archive/develop.zip).  
 Представлена в виде исходного кода. Является последней версией из ветки `develop`. Требуется специальная установка, которая описана в разделе [установка для тестеров](https://github.com/PavelBlend/blender-xray/wiki/Installation#installation-for-testers).
+<br><br>
+
+<a name="addon-versions">**Версии аддона**</a>  
+Версия аддона состоит из трёх цифр:
+
+- Первая цифра указывает основной номер версии и увеличивается при потери обратной совместимости, а так же при добавлении большого количества нового функционала в аддоне.
+
+- Вторая цифра указывает дополнительный номер версии и увеличивается при добавлении нового функционала в аддон.
+
+- Третья цифра указывает номер исправления и увеличивается при исправлении ошибок без внесения нового функционала.
 <br><br>
 
 <a name="supported-formats">**Поддерживаемые форматы**</a>  
@@ -94,6 +107,20 @@
 
 <a name="version-history">**История версий**</a>  
 Все версии аддона `blender-xray`, а так же список изменений для каждой версии находятся в здесь: [releases](https://github.com/PavelBlend/blender-xray/releases).
+<br><br>
+
+<a name="forums">**Сообщество**</a>  
+Аддон `blender-xray` обсуждается на различных форумах в этих темах:
+- [ap-pro.ru](https://ap-pro.ru/forums/topic/87-blender/)
+- [old.ap-pro.ru](http://old.ap-pro.ru/forum/106-89353-1)
+- [gameru.net](https://www.gameru.net/forum/index.php?showtopic=65003)
+- [amk-team.ru](https://www.amk-team.ru/forum/topic/14253-blender/)
+<br><br>
+
+<a name="tutorials">**Уроки и статьи**</a>  
+Список уроков и статей на разных сайтах:
+- [stalkerin.gameru.net](http://stalkerin.gameru.net/wiki/index.php?title=Blender_X-Ray_%D0%9F%D0%BB%D0%B0%D0%B3%D0%B8%D0%BD&ysclid=lruid6g28e66250535)
+- [xray-engine.org](https://xray-engine.org/index.php?title=Blender-XRay_%D0%9F%D0%BB%D0%B0%D0%B3%D0%B8%D0%BD)
 <br><br>
 
 <a name="documantation">**Документация**</a>  
