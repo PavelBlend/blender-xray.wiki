@@ -15,6 +15,7 @@
 * [История версий](#version-history)
 * [Список релизов](#releases)
 * [Лицензия](#license)
+* [Авторы](#authors)
 * [Сообщество](#forums)
 * [Уроки и статьи](#tutorials)
 * [Видео](#video)
@@ -239,6 +240,10 @@
 
 <a name="license">**Лицензия**</a>  
 Почти весь код в репозитории [blender-xray](https://github.com/PavelBlend/blender-xray) публикуется по `BSD 2-Clause "Simplified" License` (см. файл [LICENSE](https://github.com/PavelBlend/blender-xray/blob/develop/LICENSE)). Единственное исключение - модуль `LZHUF` (см. авторские права в файле [io_scene_xray\lzhuf.py](https://github.com/PavelBlend/blender-xray/blob/develop/io_scene_xray/lzhuf.py)).
+<br><br>
+
+<a name="authors">**Авторы**</a>  
+Список участников в разработке: [contributors](https://github.com/PavelBlend/blender-xray/graphs/contributors)
 <br><br>
 
 <a name="forums">**Сообщество**</a>  
