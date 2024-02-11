@@ -295,6 +295,7 @@
     * .ogf  
     * .omf  
     * level  
+* [Форматы](https://github.com/PavelBlend/blender-xray/wiki/Formats)
 * [Параметры](https://github.com/PavelBlend/blender-xray/wiki/Properties)  
     * Action  
     * Armature  
