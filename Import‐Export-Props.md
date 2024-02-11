@@ -23,11 +23,6 @@
     * [Export Bone Parts](#export-bone-parts)
     * [Export Bone Properties](#export-bone-properties)
     * [Export Mode](#export-mode)
-    * [](#)
-    * [](#)
-    * [](#)
-    * [](#)
-    * [](#)
 
 <br><br/>
 
