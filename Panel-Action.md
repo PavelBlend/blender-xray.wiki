@@ -14,7 +14,7 @@
 
 Количество параметров зависит от типа объекта.
 
-Если тип объекта `Armature`, то будут доступны все параметры, кроме режима запекания `Bake Mode (Auto, On, Off)`.
+Если тип объекта `Armature`, то будут доступны все параметры, кроме режима запекания [Bake Mode (Auto, On, Off)](https://github.com/PavelBlend/blender-xray/wiki/Panel-Action/_edit#bake-mode-auto-on-off).
 
 Если объект не является `Armature`, то будут доступны параметры `FPS`, `Bake Mode (Auto, On, Off)`, `Use Custom Thresholds`, `Location Threshold`, `Rotation Threshold`.
 
@@ -60,6 +60,8 @@
 
 #### Rotation Threshold
 
+<br><br/>
+
 ## Операторы
 
 #### Copy
@@ -67,3 +69,21 @@
 #### Paste
 
 #### Export .skl
+
+<br><br/>
+<br><br/>
+<br><br/>
+<br><br/>
+<br><br/>
+<br><br/>
+<br><br/>
+<br><br/>
+<br><br/>
+<br><br/>
+<br><br/>
+<br><br/>
+<br><br/>
+<br><br/>
+<br><br/>
+<br><br/>
+<br><br/>
