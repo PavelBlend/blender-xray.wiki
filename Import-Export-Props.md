@@ -64,7 +64,7 @@
 <br><br/>
 
 #### <a name="export-motions">**Export Motions**</a>  
-Экспортировать анимации. Анимаций указываются в списке `Motions` у `root`-объекта.
+Экспортировать анимации. Анимации указываются в списке `Motions` у `root`-объекта.
 <br><br/>
 #### <a name="smoothing">**Smoothing**</a>  
 <br><br/>
