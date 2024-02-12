@@ -3,7 +3,7 @@
 
 <a name="plugins-list">**Список импортёров/экспортёров**</a>  
 * [.object](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object)  
-* [.skl/.skls]()  
+* [.skl/.skls](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.skl,-.skls)  
 * [.anm]()  
 * [.err]()  
 * [.level]()  
