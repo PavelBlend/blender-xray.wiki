@@ -9,7 +9,6 @@
   * [Версия для тестеров](#for-testers)
 * [О вики](#about-wiki)
 * [Версии аддона](#addon-versions)
-* [Поддерживаемые форматы](#supported-formats)
 * [Поддерживаемые версии Blender](#supported-blender-versions)
 * [Сообщить об ошибке](#bug-tracker)
 * [История версий](#version-history)
