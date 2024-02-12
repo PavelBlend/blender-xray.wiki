@@ -34,7 +34,7 @@
 * [Скачать](https://github.com/PavelBlend/blender-xray/wiki/Download)
 * [Установка](https://github.com/PavelBlend/blender-xray/wiki/Installation)  
 * [Настройки](https://github.com/PavelBlend/blender-xray/wiki/Preferences)  
-* [Импортёры/Экспортёры](https://github.com/PavelBlend/blender-xray/wiki/Plugins)  
+* [Импортёры/Экспортёры](https://github.com/PavelBlend/blender-xray/wiki/Import-Export-Operators)  
     * [.object](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object)  
     * [.skl/.skls](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.skl,-.skls) 
     * .anm  
