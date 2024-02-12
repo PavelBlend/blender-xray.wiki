@@ -10,6 +10,16 @@
 
 <br><br/>
 
+## Контекст
+
+Количество параметров зависит от типа объекта.
+
+Если тип объекта `Armature`, то будут доступны все параметры, кроме режима запекания `Bake Mode (Auto, On, Off)`.
+
+Если объект не является `Armature`, то будут доступны параметры `FPS`, `Bake Mode (Auto, On, Off)`, `Use Custom Thresholds`, `Location Threshold`, `Rotation Threshold`.
+
+<br><br/>
+
 ## Параметры
 
 #### FPS
