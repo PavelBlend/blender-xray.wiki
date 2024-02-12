@@ -35,25 +35,9 @@
 * [Установка](https://github.com/PavelBlend/blender-xray/wiki/Installation)  
 * [Настройки](https://github.com/PavelBlend/blender-xray/wiki/Preferences)  
 * [Импортёры/Экспортёры](https://github.com/PavelBlend/blender-xray/wiki/Import-Export-Operators)  
-    * [.object](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object)  
-    * [.skl/.skls](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.skl,-.skls) 
-    * .anm  
-    * .err  
-    * .level  
-    * .dm  
-    * .details  
-    * .ogf  
-    * .omf  
-    * level  
 * [Форматы](https://github.com/PavelBlend/blender-xray/wiki/Formats)
 * [Параметры импорта/экспорта](https://github.com/PavelBlend/blender-xray/wiki/Import-Export-Props)
 * [Панели](https://github.com/PavelBlend/blender-xray/wiki/Panels)  
-    * [Action](https://github.com/PavelBlend/blender-xray/wiki/Panel-Action)  
-    * Armature  
-    * Bone  
-    * Material  
-    * Mesh  
-    * Object  
 * [Параметры импорта/экспорта](https://github.com/PavelBlend/blender-xray/wiki/Import-Export-Props)  
 * Операторы  
 * Лог  
