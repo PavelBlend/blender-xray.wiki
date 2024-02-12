@@ -78,8 +78,10 @@
 #### <a name="high-quality-motions">**High Quality Motions**</a>  
 <br><br/>
 #### <a name="export-bone-parts">**Export Bone Parts**</a>  
+Экспортировать `Bone Parts`.
 <br><br/>
 #### <a name="export-bone-properties">**Export Bone Properties**</a>  
+Экспортировать настройки костей (шейпы, тип, центр масс, флаги и т. д.).
 <br><br/>
 #### <a name="export-mode">**Export Mode**</a>  
 
