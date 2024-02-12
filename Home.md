@@ -303,7 +303,6 @@
     * Material  
     * Mesh  
     * Object  
-    * Scene  
 * [Параметры импорта/экспорта](https://github.com/PavelBlend/blender-xray/wiki/Import-Export-Props)  
 * Операторы  
 * Лог  
