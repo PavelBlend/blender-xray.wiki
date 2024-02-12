@@ -1,3 +1,21 @@
+**Оглавление**
+* [Поддерживаемые форматы](#supported-formats)
+* [*.object](#object)
+* [*.skl / *.skls](#skls)
+* [*.ogf](#ogf)
+* [*.omf](#omf)
+* [*.anm](#anm)
+* [*.bones](#bones)
+* [*.dm](#dm)
+* [*.details](#details)
+* [*.level](#level)
+* [level](#game-level)
+* [*.part](#part)
+* [*.group](#group)
+* [*.err](#err)
+
+<br><br>
+
 <a name="supported-formats">**Поддерживаемые форматы**</a>  
 В данной таблице указаны `X-Ray` форматы файлов, которые может импортировать/экспортировать аддон.
 | Расширение | Описание                            | Импорт | Экспорт |
@@ -18,24 +36,6 @@
 | .err       | Ошибки геометрии                    | Да     | Нет     |
 
 <br><br>
-
-**Оглавление**
-* [*.object](#object)
-* [*.skl / *.skls](#skls)
-* [*.ogf](#ogf)
-* [*.omf](#omf)
-* [*.anm](#anm)
-* [*.bones](#bones)
-* [*.dm](#dm)
-* [*.details](#details)
-* [*.level](#level)
-* [level](#game-level)
-* [*.part](#part)
-* [*.group](#group)
-* [*.err](#err)
-
-
-<br><br/>
 
 #### <a name="object">***.object**</a>  
 - ##### Описание
