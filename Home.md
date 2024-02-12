@@ -16,9 +16,6 @@
 * [Список релизов](#releases)
 * [Лицензия](#license)
 * [Авторы](#authors)
-* [Сообщество](#forums)
-* [Уроки и статьи](#tutorials)
-* [Видео](#video)
 * [Документация](#documantation)
 <br><br>
 
