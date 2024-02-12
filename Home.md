@@ -6,7 +6,7 @@
 <br><br>
 
 ### **О вики**
-Данная вики описывает аддон версии [`2.37.0`](https://github.com/PavelBlend/blender-xray/releases/tag/v2.37.0).
+Данная вики описывает аддон версии [2.37.0](https://github.com/PavelBlend/blender-xray/releases/tag/v2.37.0).
 <br><br>
 
 ### **Сообщить об ошибке**  
