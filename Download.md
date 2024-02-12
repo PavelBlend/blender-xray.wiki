@@ -15,6 +15,8 @@
 * <a name="for-testers">**Версия для тестеров**</a>  
 Ссылка для скачивания: [archive/develop.zip](https://github.com/PavelBlend/blender-xray/archive/develop.zip).  
 Представлена в виде исходного кода. Является последней версией из ветки `develop`. Требуется специальная установка, которая описана в разделе [установка для тестеров](https://github.com/PavelBlend/blender-xray/wiki/Installation#installation-for-testers).
+
+<br><br>
 <br><br>
 
 <a name="supported-blender-versions">**Поддерживаемые версии Blender**</a>  
