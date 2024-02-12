@@ -2,7 +2,7 @@
 
 <br><br>
 
-<a name="forums">**Форумы**</a>  
+### **Форумы**
 Аддон `blender-xray` обсуждается на различных форумах в этих темах:
 - [ap-pro.ru](https://ap-pro.ru/forums/topic/87-blender/)
 - [old.ap-pro.ru](http://old.ap-pro.ru/forum/106-89353-1)
@@ -11,14 +11,14 @@
 
 <br><br>
 
-<a name="tutorials">**Уроки и статьи**</a>  
+### **Уроки и статьи**
 Список уроков и статей на разных сайтах:
 - [stalkerin.gameru.net](http://stalkerin.gameru.net/wiki/index.php?title=Blender_X-Ray_%D0%9F%D0%BB%D0%B0%D0%B3%D0%B8%D0%BD&ysclid=lruid6g28e66250535)
 - [xray-engine.org](https://xray-engine.org/index.php?title=Blender-XRay_%D0%9F%D0%BB%D0%B0%D0%B3%D0%B8%D0%BD)
 
 <br><br>
 
-<a name="video">**Видео**</a>  
+### **Видео**
 Список видеоуроков и обзоров:
 
 
