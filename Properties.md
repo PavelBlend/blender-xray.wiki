@@ -2,7 +2,7 @@
 <br><br>
 
 <a name="plugins-list">**Список панелей**</a>  
-* [Action]()  
+* [Action](https://github.com/PavelBlend/blender-xray/wiki/Panel-Action)  
 * [Armature]()  
 * [Bone]()  
 * [Material]()  
