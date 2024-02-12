@@ -6,7 +6,7 @@
 
 ## Расположение
 
-Окно `Dope Sheet` (в `blender` версии `2.77` и `2.78` в окне `Graph Editor`), в `N`-панели, вкладка `X-Ray`.
+Окно `Dope Sheet` (в `blender` версий `2.77` и `2.78` в окне `Graph Editor`), в `N`-панели, вкладка `X-Ray`.
 
 <br><br/>
 
