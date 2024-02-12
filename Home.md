@@ -31,11 +31,12 @@
 <br><br>
 
 <a name="documantation">**Документация**</a>  
+* [Скачать](https://github.com/PavelBlend/blender-xray/wiki/Download)
 * [Установка](https://github.com/PavelBlend/blender-xray/wiki/Installation)  
 * [Настройки](https://github.com/PavelBlend/blender-xray/wiki/Preferences)  
-* [Плагины](https://github.com/PavelBlend/blender-xray/wiki/Plugins)  
+* [Импортёры/Экспортёры](https://github.com/PavelBlend/blender-xray/wiki/Plugins)  
     * [.object](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object)  
-    * .skl/.skls  
+    * [.skl/.skls](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.skl,-.skls) 
     * .anm  
     * .err  
     * .level  
@@ -45,6 +46,7 @@
     * .omf  
     * level  
 * [Форматы](https://github.com/PavelBlend/blender-xray/wiki/Formats)
+* [Параметры импорта/экспорта](https://github.com/PavelBlend/blender-xray/wiki/Import-Export-Props)
 * [Панели](https://github.com/PavelBlend/blender-xray/wiki/Panels)  
     * [Action](https://github.com/PavelBlend/blender-xray/wiki/Panel-Action)  
     * Armature  
