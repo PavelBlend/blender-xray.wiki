@@ -65,6 +65,8 @@
 #### Rotation Threshold
 
 <br><br/>
+<br><br/>
+<br><br/>
 
 ## Операторы
 
