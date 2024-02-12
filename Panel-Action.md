@@ -26,6 +26,11 @@
 
 ## Параметры
 
+<br><br/>
+
+### X-Ray Параметры
+<br><br/>
+
 #### FPS
 
 #### Speed
@@ -55,6 +60,11 @@
 #### Idle
 
 #### Weapon Bone
+
+<br><br/>
+
+### Параметры аддона
+<br><br/>
 
 #### Bake Mode (Auto, On, Off)
 
