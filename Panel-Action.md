@@ -14,9 +14,9 @@
 
 Количество параметров зависит от типа объекта.
 
-Если тип объекта `Armature`, то будут доступны все параметры, кроме режима запекания [`Bake Mode (Auto, On, Off)`](https://github.com/PavelBlend/blender-xray/wiki/Panel-Action/_edit#bake-mode-auto-on-off).
+Если тип объекта `Armature`, то будут доступны все параметры, кроме режима запекания [`Bake Mode (Auto, On, Off)`](https://github.com/PavelBlend/blender-xray/wiki/Panel-Action/_edit#bake-mode-auto-on-off) и доступны все операторы.
 
-Если объект не является `Armature`, то будут доступны параметры [`FPS`](https://github.com/PavelBlend/blender-xray/wiki/Panel-Action/_edit#fps), [`Bake Mode (Auto, On, Off)`](https://github.com/PavelBlend/blender-xray/wiki/Panel-Action/_edit#bake-mode-auto-on-off), [`Use Custom Thresholds`](https://github.com/PavelBlend/blender-xray/wiki/Panel-Action/_edit#use-custom-thresholds), [`Location Threshold`](https://github.com/PavelBlend/blender-xray/wiki/Panel-Action/_edit#location-threshold), [`Rotation Threshold`](https://github.com/PavelBlend/blender-xray/wiki/Panel-Action/_edit#rotation-threshold).
+Если объект не является `Armature`, то будут доступны параметры [`FPS`](https://github.com/PavelBlend/blender-xray/wiki/Panel-Action/_edit#fps), [`Bake Mode (Auto, On, Off)`](https://github.com/PavelBlend/blender-xray/wiki/Panel-Action/_edit#bake-mode-auto-on-off), [`Use Custom Thresholds`](https://github.com/PavelBlend/blender-xray/wiki/Panel-Action/_edit#use-custom-thresholds), [`Location Threshold`](https://github.com/PavelBlend/blender-xray/wiki/Panel-Action/_edit#location-threshold), [`Rotation Threshold`](https://github.com/PavelBlend/blender-xray/wiki/Panel-Action/_edit#rotation-threshold), но не будут доступны операторы.
 
 <br><br/>
 
