@@ -2,8 +2,8 @@
 <br><br>
 
 <a name="plugins-list">**Список импортёров/экспортёров**</a>  
-* [.object](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.object)  
-* [.skl/.skls](https://github.com/PavelBlend/blender-xray/wiki/Plugin-.skl,-.skls)  
+* [.object](https://github.com/PavelBlend/blender-xray/wiki/Operator-.object)  
+* [.skl/.skls](https://github.com/PavelBlend/blender-xray/wiki/Operator-.skl,-.skls)  
 * [.anm]()  
 * [.err]()  
 * [.level]()  
