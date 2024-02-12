@@ -38,7 +38,6 @@
 * [Форматы](https://github.com/PavelBlend/blender-xray/wiki/Formats)
 * [Параметры импорта/экспорта](https://github.com/PavelBlend/blender-xray/wiki/Import-Export-Props)
 * [Панели](https://github.com/PavelBlend/blender-xray/wiki/Panels)  
-* [Параметры импорта/экспорта](https://github.com/PavelBlend/blender-xray/wiki/Import-Export-Props)  
 * Операторы  
 * Лог  
 * Интерфейс  
