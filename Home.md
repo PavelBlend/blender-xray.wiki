@@ -296,8 +296,8 @@
     * .omf  
     * level  
 * [Форматы](https://github.com/PavelBlend/blender-xray/wiki/Formats)
-* [Параметры](https://github.com/PavelBlend/blender-xray/wiki/Properties)  
-    * Action  
+* [Панели](https://github.com/PavelBlend/blender-xray/wiki/Properties)  
+    * [Action](https://github.com/PavelBlend/blender-xray/wiki/Panel-Action)  
     * Armature  
     * Bone  
     * Material  
