@@ -76,6 +76,7 @@
 #### <a name="texture-names-from-image-paths">**Texture Names from Image Paths**</a>  
 <br><br/>
 #### <a name="high-quality-motions">**High Quality Motions**</a>  
+Сохранять скелетные анимации в высоком качестве (позиции костей хранятся в 16 битах, вместо 8). Поддерживается только для форматов `ЧН`/`ЗП`.
 <br><br/>
 #### <a name="export-bone-parts">**Export Bone Parts**</a>  
 Экспортировать `Bone Parts`.
