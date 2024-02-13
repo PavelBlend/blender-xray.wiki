@@ -13,7 +13,7 @@
     * [Import Bone Properties](#import-bone-properties)
     * [Create Linked Camera](#create-linked-camera)
     * [Models in Row](#models-in-row)
-    * [Load Slots](#load-slots)
+    * [Import Slots](#import-slots)
 <br><br/>
 * [Параметры экспорта](#export-props)
     * [Format Version](#format-version)
@@ -58,8 +58,8 @@
 #### <a name="models-in-row">**Models in Row**</a>  
 Расположить модели травы в линию, чтобы объекты имели уникальные координаты в пространстве и не перекрывали друг друга. Если выключен, то все объекты травы будут находиться в одной точке, в начале координат.
 <br><br/>
-#### <a name="load-slots">**Load Slots**</a>  
-Загружать слоты для травы. Если выключен, то импортируются только модели травы.
+#### <a name="import-slots">**Import Slots**</a>  
+Импортировать слоты для травы. Если выключен, то импортируются только модели травы.
 <br><br/>
 <br><br/>
 
