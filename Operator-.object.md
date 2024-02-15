@@ -79,11 +79,6 @@ TODO (проверить, возможно никогда не возникае�
   * <a name="import-object-warrnings-unsupported-bone-ikjoint-type">**Unsupported bone ikjoint type, using default**</a>  
 Данное предупреждение возникает, если кость имеет неподдерживаемый тип сустава. Тип сустава будет установлен в значение по-умолчанию. На данный момент поддерживаются следующие типы: `None`, `Rigid`, `Joint`, `Cloth`, `Wheel`, `Slider`.  
 
-* <a name="import-object-parametrs">**Параметры оператора импорта .object**</a>  
-В этом разделе описаны параметры оператора импорта `.object`.  
-  * <a name="import-object-parametrs-operator-presets">**Operator Presets**</a>  
-Список `Operator Presets` позволяет добавлять предустановки для настроек оператора импорта `.object`. Файлы предустановок сохраняются в папку: `C:\Users\<USER_NAME>\AppData\Roaming\Blender Foundation\Blender\<BLENDER_VERSION>\scripts\presets\operator\xray_import.object\`. Чтобы добавить новую предустановку, нужно настроить параметры оператора и нажать кнопку с изображённым плюсом, рядом со списком предустановок. Чтобы установить настройки из предустановки, нужно выбрать из списка `Operator Presets` имя нужной предустановки. Для сброса значений параметров оператора в значения по-умолчанию, нужно из списка выбрать пункт `Restore Operator Defaults`. Для удаления предустановки, нужно выбрать её из списка и нажать кнопку с изображённым с минусом.  
-
 <br><br>
 <br><br>
 <br><br>
