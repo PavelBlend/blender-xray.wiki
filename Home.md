@@ -20,24 +20,6 @@
 ### **Авторы**
 Список участников в разработке: [contributors](https://github.com/PavelBlend/blender-xray/graphs/contributors)
 <br><br>
-
-### **Документация**
-* [Скачать](https://github.com/PavelBlend/blender-xray/wiki/Download)
-* [Установка](https://github.com/PavelBlend/blender-xray/wiki/Installation)  
-* [Настройки](https://github.com/PavelBlend/blender-xray/wiki/Preferences)  
-* [Импортёры/Экспортёры](https://github.com/PavelBlend/blender-xray/wiki/Import-Export-Operators)  
-* [Форматы](https://github.com/PavelBlend/blender-xray/wiki/Formats)
-* [Параметры импорта/экспорта](https://github.com/PavelBlend/blender-xray/wiki/Import-Export-Props)
-* [Панели](https://github.com/PavelBlend/blender-xray/wiki/Panels)  
-* Операторы  
-* Лог  
-* Интерфейс  
-* Проблемы  
-* Ошибки  
-* [Часто задаваемые вопросы](https://github.com/PavelBlend/blender-xray/wiki/FAQ)  
-* [История](https://github.com/PavelBlend/blender-xray/wiki/History)  
-* [Сообщество](https://github.com/PavelBlend/blender-xray/wiki/Community)
-* Поддержка  
 <br><br>
 <br><br>
 <br><br>
