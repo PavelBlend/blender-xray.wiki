@@ -56,17 +56,17 @@ TODO
 
 <br><br/>
 
-#### . Shader texture exported
+#### Material has more than one texture. Shader texture exported
 TODO
 
 <br><br/>
 
-#### . Active texture exported
+#### Material has more than one texture. Active texture exported
 TODO
 
 <br><br/>
 
-#### . Selected texture exported
+#### Material has more than one texture. Selected texture exported
 TODO
 
 <br><br/>
