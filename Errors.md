@@ -453,7 +453,7 @@ TODO
 
 <br><br/>
 
-#### Mesh-object has vertices that don\
+#### Mesh-object has vertices that don't have vertex groups
 TODO
 
 <br><br/>
