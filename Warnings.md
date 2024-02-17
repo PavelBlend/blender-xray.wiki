@@ -381,12 +381,12 @@ TODO
 
 <br><br/>
 
-#### Loading animations from .skls file: "{}"
+#### Loading animations from .skls file
 TODO
 
 <br><br/>
 
-#### Done: {} animation(s)
+#### Done: animation(s)
 TODO
 
 <br><br/>
@@ -426,7 +426,7 @@ TODO
 
 <br><br/>
 
-#### Found bones, edited with {} version of this addon
+#### Found bones, edited with version of this addon
 TODO
 
 <br><br/>
