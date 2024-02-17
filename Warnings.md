@@ -1,1 +1,449 @@
+<br><br/>
+<br><br/>
+
+#### The full log was stored in the Text Editor in a text file
 TODO
+
+<br><br/>
+
+#### Texture file not found
+TODO
+
+<br><br/>
+
+#### No textures folder specified in addon settings
+TODO
+
+<br><br/>
+
+#### No objects folder specified in addon settings
+TODO
+
+<br><br/>
+
+#### No meshes folder specified in addon settings
+TODO
+
+<br><br/>
+
+#### Material has incorrect image node type (Environment Texture)
+TODO
+
+<br><br/>
+
+#### Bone parent isn\
+TODO
+
+<br><br/>
+
+#### Image has an invalid path
+TODO
+
+<br><br/>
+
+#### No file selected
+TODO
+
+<br><br/>
+
+#### Image is not in the textures folder
+TODO
+
+<br><br/>
+
+#### Material has more than one texture
+TODO
+
+<br><br/>
+
+#### . Shader texture exported
+TODO
+
+<br><br/>
+
+#### . Active texture exported
+TODO
+
+<br><br/>
+
+#### . Selected texture exported
+TODO
+
+<br><br/>
+
+#### Info
+TODO
+
+<br><br/>
+
+#### Ready
+TODO
+
+<br><br/>
+
+#### Imported
+TODO
+
+<br><br/>
+
+#### Changed
+TODO
+
+<br><br/>
+
+#### File name contains more than one dot. The file has been renamed
+TODO
+
+<br><br/>
+
+#### Object has more than one UV-map. Active UV-map exported
+TODO
+
+<br><br/>
+
+#### More than one operator is assigned to
+TODO
+
+<br><br/>
+
+#### New update of blender-xray addon is available
+TODO
+
+<br><br/>
+
+#### No new updates for blender-xray addon
+TODO
+
+<br><br/>
+
+#### Object has rotation mode other than YXZ. Animation has been baked
+TODO
+
+<br><br/>
+
+#### Motion shapes converted to LINEAR
+TODO
+
+<br><br/>
+
+#### Unsupported shapes are found, and will be replaced
+TODO
+
+<br><br/>
+
+#### BONES file does not have boneparts
+TODO
+
+<br><br/>
+
+#### Partition contains missing bone
+TODO
+
+<br><br/>
+
+#### Armature object has no bone
+TODO
+
+<br><br/>
+
+#### Details has bad base coordinates
+TODO
+
+<br><br/>
+
+#### Details has bad top coordinates
+TODO
+
+<br><br/>
+
+#### File has no invalid faces
+TODO
+
+<br><br/>
+
+#### Bone name has been saved without uppercase characters
+TODO
+
+<br><br/>
+
+#### Bone edited with a different version of this addon
+TODO
+
+<br><br/>
+
+#### Mesh-objects have been merged
+TODO
+
+<br><br/>
+
+#### Cannot find action
+TODO
+
+<br><br/>
+
+#### Skipped motion references legacy data
+TODO
+
+<br><br/>
+
+#### Skeletal object has wrong type. Object type written as Dynamic
+TODO
+
+<br><br/>
+
+#### Armature modifier is disabled in viewport
+TODO
+
+<br><br/>
+
+#### No object specified in "Armature" modifier. Object from the hierarchy was used
+TODO
+
+<br><br/>
+
+#### Maya-SG incompatible: smooth edge adjacents has different smoothing group
+TODO
+
+<br><br/>
+
+#### Maya-SG incompatible: sharp edge adjacents has same smoothing group
+TODO
+
+<br><br/>
+
+#### Skipping geometry from vertex groups
+TODO
+
+<br><br/>
+
+#### Vertices have missing groups
+TODO
+
+<br><br/>
+
+#### Bone vertex map: will be renamed
+TODO
+
+<br><br/>
+
+#### Bone vertex map: is already renamed
+TODO
+
+<br><br/>
+
+####
+TODO
+
+<br><br/>
+
+#### Bad userdata
+TODO
+
+<br><br/>
+
+#### Texture vertex map has been renamed
+TODO
+
+<br><br/>
+
+#### Weight vertex map has values that are close to zero
+TODO
+
+<br><br/>
+
+#### Invalid face found
+TODO
+
+<br><br/>
+
+#### Face has already been instantiated with material
+TODO
+
+<br><br/>
+
+#### Face has already used material
+TODO
+
+<br><br/>
+
+#### Duplicate faces found
+TODO
+
+<br><br/>
+
+#### Try to use option
+TODO
+
+<br><br/>
+
+#### Vertex groups created
+TODO
+
+<br><br/>
+
+#### Unsupported bone shape type using Custom
+TODO
+
+<br><br/>
+
+#### Unsupported bone joint type using Custom
+TODO
+
+<br><br/>
+
+#### Description isn\
+TODO
+
+<br><br/>
+
+#### Object action not found
+TODO
+
+<br><br/>
+
+#### Bonepart names are not identical
+TODO
+
+<br><br/>
+
+#### Bonepart bones names are not identical
+TODO
+
+<br><br/>
+
+#### Animation was not saved because an animation with the same name already exists
+TODO
+
+<br><br/>
+
+#### "Levels Folder" parameter is not specified in the addon settings. Some textures may not be loaded
+TODO
+
+<br><br/>
+
+#### Cannot find file
+TODO
+
+<br><br/>
+
+#### Bone has non-zero flags
+TODO
+
+<br><br/>
+
+#### Bone has different behaviors
+TODO
+
+<br><br/>
+
+#### Bone is not found
+TODO
+
+<br><br/>
+
+#### Bone\
+TODO
+
+<br><br/>
+
+#### Bone has a rotation mode different from ZXY
+TODO
+
+<br><br/>
+
+#### Motion shape converted to STEPPED
+TODO
+
+<br><br/>
+
+#### Markers are not supported yet
+TODO
+
+<br><br/>
+
+#### Different behaviors, one will be replaced with another
+TODO
+
+<br><br/>
+
+#### Behavior isn\
+TODO
+
+<br><br/>
+
+#### Envelope: extrapolation is not supported, and will be replaced
+TODO
+
+<br><br/>
+
+#### Envelope: unsupported shapes will be replaced by
+TODO
+
+<br><br/>
+
+#### Loading animations from .skls file: "{}"
+TODO
+
+<br><br/>
+
+#### Done: {} animation(s)
+TODO
+
+<br><br/>
+
+#### Imported animation(s)
+TODO
+
+<br><br/>
+
+#### Active armature has no bones
+TODO
+
+<br><br/>
+
+#### No selected bones
+TODO
+
+<br><br/>
+
+#### All bone constraints and bones that have the "Exportable" parameter disabled will be deleted. Continue?
+TODO
+
+<br><br/>
+
+#### Selected objects with incorrect UV-maps
+TODO
+
+<br><br/>
+
+#### Selected objects with invalid faces
+TODO
+
+<br><br/>
+
+#### Added animations
+TODO
+
+<br><br/>
+
+#### Found bones, edited with {} version of this addon
+TODO
+
+<br><br/>
+<br><br/>
+<br><br/>
+<br><br/>
+<br><br/>
+<br><br/>
+<br><br/>
+<br><br/>
+<br><br/>
+<br><br/>
+<br><br/>
+<br><br/>
+<br><br/>
+<br><br/>
+<br><br/>
+<br><br/>
+<br><br/>
+<br><br/>
