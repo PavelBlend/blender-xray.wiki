@@ -31,7 +31,7 @@ TODO
 
 <br><br/>
 
-#### Bone parent isn\
+#### Bone parent isn't found
 TODO
 
 <br><br/>
@@ -291,7 +291,7 @@ TODO
 
 <br><br/>
 
-#### Description isn\
+#### Description isn't properly read
 TODO
 
 <br><br/>
@@ -341,7 +341,7 @@ TODO
 
 <br><br/>
 
-#### Bone\
+#### Bone's reference will be replaced
 TODO
 
 <br><br/>
@@ -366,7 +366,7 @@ TODO
 
 <br><br/>
 
-#### Behavior isn\
+#### Behavior isn't supported, and will be replaced
 TODO
 
 <br><br/>
