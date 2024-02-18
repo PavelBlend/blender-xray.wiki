@@ -62,12 +62,12 @@ TODO
 
 <br><br/>
 
-#### Convert IK Limits to XRay Limits
+#### Convert IK Limits to X-Ray Limits
 TODO
 
 <br><br/>
 
-#### Convert XRay Limits to IK Limits
+#### Convert X-Ray Limits to IK Limits
 TODO
 
 <br><br/>
