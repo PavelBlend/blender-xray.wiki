@@ -1,6 +1,8 @@
 # Операторы
 
 <br><br/>
+<br><br/>
+<br><br/>
 
 ## Resize Bones
 Изменяет размер костей у выбранных арматур.
@@ -37,6 +39,8 @@
 
 `All Bones` - изменять все кости.
 
+<br><br/>
+<br><br/>
 <br><br/>
 
 ## Create Connected Bones
