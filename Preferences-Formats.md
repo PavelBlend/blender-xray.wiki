@@ -10,12 +10,16 @@
 `*.object`, `*.skl`, `*.skls`, `*.ogf`, `*.omf`, `*.anm`.
 
 ### Панель X-Ray Engine: Armature
+`*.object`, `*.skl`, `*.skls`, `*.ogf`, `*.omf`, `*.bones`.
 
 ### Панель X-Ray Engine: Bone
+`*.object`, `*.skl`, `*.skls`, `*.ogf`, `*.omf`, `*.bones`.
 
 ### Панель X-Ray Engine: Material
 
+
 ### Панель X-Ray Engine: Mesh
+`*.object`, `*.level`, `*.part`, `*.group`.
 
 ### Панель X-Ray Engine: Object
 
