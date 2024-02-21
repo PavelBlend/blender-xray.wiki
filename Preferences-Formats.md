@@ -6,23 +6,35 @@
 
 Для скрытия панелей, нужно отключить такие форматы:
 
+<br><br/>
+
 ### Панель X-Ray Engine: Action
 `*.object`, `*.skl`, `*.skls`, `*.ogf`, `*.omf`, `*.anm`.
+
+<br><br/>
 
 ### Панель X-Ray Engine: Armature
 `*.object`, `*.skl`, `*.skls`, `*.ogf`, `*.omf`, `*.bones`.
 
+<br><br/>
+
 ### Панель X-Ray Engine: Bone
 `*.object`, `*.skl`, `*.skls`, `*.ogf`, `*.omf`, `*.bones`.
 
+<br><br/>
+
 ### Панель X-Ray Engine: Material
 
+<br><br/>
 
 ### Панель X-Ray Engine: Mesh
 `*.object`, `*.level`, `*.part`, `*.group`.
 
+<br><br/>
+
 ### Панель X-Ray Engine: Object
 
+<br><br/>
 <br><br/>
 <br><br/>
 <br><br/>
