@@ -9,7 +9,12 @@
 <br><br/>
 
 ### *.object
+[Paths > Textures Folder]()
+
+[Paths > Objects Folder]()
+
 [Others > Custom Owner Name]()
+
 [Others > Use *.object Split Normals]()
 
 <br><br/>
