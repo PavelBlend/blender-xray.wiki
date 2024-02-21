@@ -19,32 +19,12 @@
 
 <br><br/>
 
-### *.skl / *.skls
-TODO
-
-<br><br/>
-
 ### *.ogf
 [Paths > Textures Folder]()
 
 [Paths > Meshes Folder]()
 
 [Others > Custom Owner Name]()
-
-<br><br/>
-
-### *.omf
-TODO
-
-<br><br/>
-
-### *.anm
-TODO
-
-<br><br/>
-
-### *.bones
-TODO
 
 <br><br/>
 
@@ -90,11 +70,12 @@ TODO
 
 <br><br/>
 
-### *.err
-TODO
-
 <br><br/>
-
+<br><br/>
+<br><br/>
+<br><br/>
+<br><br/>
+<br><br/>
 <br><br/>
 <br><br/>
 <br><br/>
