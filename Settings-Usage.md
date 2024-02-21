@@ -25,6 +25,7 @@ TODO
 <br><br/>
 
 ### *.ogf
+[Paths > Textures Folder]()
 [Others > Custom Owner Name]()
 
 <br><br/>
@@ -45,32 +46,33 @@ TODO
 <br><br/>
 
 ### *.dm
-TODO
+[Paths > Textures Folder]()
 
 <br><br/>
 
 ### *.details
-TODO
+[Paths > Textures Folder]()
 
 <br><br/>
 
 ### *.level
-TODO
+[Paths > Textures Folder]()
 
 <br><br/>
 
 ### level
-TODO
+[Paths > Textures Folder]()
 
 <br><br/>
 
 ### *.part
+[Paths > Textures Folder]()
 [Others > Custom Owner Name]()
 
 <br><br/>
 
 ### *.group
-TODO
+[Paths > Textures Folder]()
 
 <br><br/>
 
