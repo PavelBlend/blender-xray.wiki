@@ -56,6 +56,8 @@ TODO
 ### *.details
 [Paths > Textures Folder]()
 
+[Paths > Levels Folder]()
+
 <br><br/>
 
 ### *.level
@@ -67,6 +69,8 @@ TODO
 
 ### level
 [Paths > Textures Folder]()
+
+[Paths > Levels Folder]()
 
 <br><br/>
 
