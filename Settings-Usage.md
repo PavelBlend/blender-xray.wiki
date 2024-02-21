@@ -26,6 +26,7 @@ TODO
 
 ### *.ogf
 [Paths > Textures Folder]()
+[Paths > Meshes Folder]()
 [Others > Custom Owner Name]()
 
 <br><br/>
