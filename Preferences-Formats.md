@@ -7,6 +7,7 @@
 Для скрытия панелей, нужно отключить такие форматы:
 
 ### Панель X-Ray Engine: Action
+`*.object`, `*.skl`, `*.skls`, `*.ogf`, `*.omf`, `*.anm`.
 
 ### Панель X-Ray Engine: Armature
 
