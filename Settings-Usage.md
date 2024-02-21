@@ -9,7 +9,8 @@
 <br><br/>
 
 ### *.object
-TODO
+[Others > Custom Owner Name]()
+[Others > Use *.object Split Normals]()
 
 <br><br/>
 
@@ -19,12 +20,17 @@ TODO
 <br><br/>
 
 ### *.ogf
-TODO
+[Others > Custom Owner Name]()
 
 <br><br/>
 
 ### *.omf
 TODO
+
+### *.part
+[Others > Custom Owner Name]()
+
+<br><br/>
 
 <br><br/>
 <br><br/>
