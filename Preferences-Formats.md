@@ -36,6 +36,9 @@
 <br><br/>
 
 ### Панель X-Ray Engine: Object
+Чтобы скрыть параметры из блока `Object`, нужно отключить такие форматы:
+
+`*.object`, `*.skl`, `*.skls`, `*.ogf`, `*.omf`, `*.level`, `*.part`, `*.group`.
 
 <br><br/>
 <br><br/>
