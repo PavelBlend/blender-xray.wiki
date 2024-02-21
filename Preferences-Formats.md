@@ -24,6 +24,9 @@
 <br><br/>
 
 ### Панель X-Ray Engine: Material
+Параметры `Shader`, `Compile`, `Material`, `Two Sided` отображаются всегда и их нельзя отключить. Чтобы скрыть параметры из блоков `Level Visual` и `Level CForm`, нужно отключить такие форматы:
+
+`level`.
 
 <br><br/>
 
