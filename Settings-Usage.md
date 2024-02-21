@@ -61,6 +61,8 @@ TODO
 ### *.level
 [Paths > Textures Folder]()
 
+[Paths > Objects Folder]()
+
 <br><br/>
 
 ### level
@@ -71,12 +73,16 @@ TODO
 ### *.part
 [Paths > Textures Folder]()
 
+[Paths > Objects Folder]()
+
 [Others > Custom Owner Name]()
 
 <br><br/>
 
 ### *.group
 [Paths > Textures Folder]()
+
+[Paths > Objects Folder]()
 
 <br><br/>
 
