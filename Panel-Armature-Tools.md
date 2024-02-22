@@ -157,8 +157,25 @@ TODO
 <br><br/>
 
 ## Remove Limits Constraints
-TODO
+Удаляет констрейнты, созданные с помощью оператора [Convert Limits to Constraints](Convert-Limits-to-Constraints). Чтобы констрейнт удалился, нужно чтобы его имя оставалось неизменным и было `!-XRAY-JOINT-LIMITS`.
 
+<br><br/>
+
+### Параметры
+
+<br><br/>
+
+#### Mode
+Указывает, у каких костей удалять констрейнты.
+
+`Active Bone` - у активной кости.
+
+`Selected Bones` - у выбранных костей.
+
+`All Bones` - у всех костей арматуры.
+
+<br><br/>
+<br><br/>
 <br><br/>
 
 ## Convert IK Limits to X-Ray Limits
