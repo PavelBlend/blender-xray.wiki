@@ -157,7 +157,7 @@ TODO
 <br><br/>
 
 ## Remove Limits Constraints
-Удаляет констрейнты, созданные с помощью оператора [Convert Limits to Constraints](Convert-Limits-to-Constraints). Чтобы констрейнт удалился, нужно чтобы его имя оставалось неизменным и было `!-XRAY-JOINT-LIMITS`.
+Удаляет констрейнты, созданные с помощью оператора [Convert Limits to Constraints](#Convert-Limits-to-Constraints). Чтобы констрейнт удалился, нужно чтобы его имя оставалось неизменным и было `!-XRAY-JOINT-LIMITS`.
 
 <br><br/>
 
