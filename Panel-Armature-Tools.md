@@ -138,6 +138,21 @@ TODO
 Если у арматуры параметр [Use Limits]() установлен на `IK`, то значения лимитов будут взяты из стандартной панели [Properties > Bone > Inverse Kinematics](https://docs.blender.org/manual/en/3.6/animation/armatures/bones/properties/inverse_kinematics.html), которая доступна в `Pose Mode`. Будут использованы параметры `Limit X: Min`, `Limit X: Max`, `Limit Y: Min`, `Limit Y: Max`, `Limit Z: Min`, `Limit Z: Max`.
 
 <br><br/>
+
+### Параметры
+
+<br><br/>
+
+#### Mode
+Указывает, каким костям создавать констрейнты.
+
+`Active Bone` - активной кости.
+
+`Selected Bones` - выбранным костям.
+
+`All Bones` - всем костям арматуры.
+
+<br><br/>
 <br><br/>
 <br><br/>
 
