@@ -139,7 +139,7 @@
 | [v2.35.0](https://github.com/PavelBlend/blender-xray/releases/tag/v2.35.0)       | 2023-12-12 | Group Format                   |
 | [v2.36.0](https://github.com/PavelBlend/blender-xray/releases/tag/v2.36.0)       | 2024-01-01 | CoP Part Export                |
 | [v2.37.0](https://github.com/PavelBlend/blender-xray/releases/tag/v2.37.0)       | 2024-01-31 | OGF 3-4 Links                  |
-| [v2.37.0](https://github.com/PavelBlend/blender-xray/releases/tag/v2.38.0)       | 2024-02-23 | Auto Check Update              |
+| [v2.38.0](https://github.com/PavelBlend/blender-xray/releases/tag/v2.38.0)       | 2024-02-23 | Auto Check Update              |
 
 <br><br>
 <br><br>
