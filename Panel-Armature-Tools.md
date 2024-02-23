@@ -208,7 +208,7 @@
 <br><br/>
 
 ## Clear IK Limits
-TODO
+Отключает `IK`-лимиты из стандартной панели [Properties > Bone > Inverse Kinematics](https://docs.blender.org/manual/en/3.6/animation/armatures/bones/properties/inverse_kinematics.html). Значения лимитов будут `-180` или `180` градусов. Так же использование лимитов будет деактивировано (галочки `Limit X`, `Limit Y`, `Limit Z`).
 
 <br><br/>
 <br><br/>
