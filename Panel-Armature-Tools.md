@@ -203,7 +203,7 @@
 <br><br/>
 
 ## Convert X-Ray Limits to IK Limits
-TODO
+Аналогичен оператору [Convert IK Limits to X-Ray Limits](#Convert-IK-Limits-to-X-Ray-Limits), но конвертирует `X-Ray`-лимиты в `IK`-лимиты.
 
 <br><br/>
 
