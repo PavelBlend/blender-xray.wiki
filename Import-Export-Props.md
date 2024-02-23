@@ -24,6 +24,7 @@
     * [Export Bone Parts](#export-bone-parts)
     * [Export Bone Properties](#export-bone-properties)
     * [Export Mode](#export-mode)
+    * [Use Export Paths](#use-export-paths)
 <br><br/>
 * [Общие параметры](#common-props)
     * [Operator Presets](#operator-presets)
@@ -90,7 +91,10 @@
 <br><br/>
 #### <a name="export-mode">**Export Mode**</a>  
 Режим экспорта анимаций. Если установлено на `Owerwrite`, то весь файл перезапишется. Если `Add` - то при экспорте поверх существующего файла, анимации будут добавлены в него. Если имя анимации совпадает с тем, что в файле, то анимация не будет записана. Будут сохранены только те анимации, которых нет в существующем файле. `Replace` - режим замены. Все анимации будут записаны/добавлены в файл. Если анимации с таким же именем уже есть, то они будут заменены.
-
+<br><br/>
+#### <a name="export-mode">**Use Export Paths**</a>  
+TODO
+<br><br/>
 <br><br/>
 
 ### <a name="common-props">**Общие параметры**</a>  
