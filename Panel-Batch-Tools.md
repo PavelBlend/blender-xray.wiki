@@ -13,52 +13,78 @@
 
 <br><br/>
 
-#### Colorize Materials
+### Colorize Materials
+Изменяет цвет материалов на рандомные цвета. Цвет устанавливается для параметра `Viewport Display` > `Color`, который указывает цвет материала во вьюпорте.
+
+<br><br/>
+
+#### Параметры
+
+<br><br/>
+
+##### Mode
+Режим работы оператора, который указывает, каким материалам изменять цвет.
+
+- `Active Material` - активный материал активного  объекта.
+- `Active Object` - все материалы активного объекта.
+- `Selected Objects` - все материалы выбранных объектов.
+- `All Objects` - все материалы всех объектов blend-файла.
+- `All Materials` - все материалы blend-файла.
+
+<br><br/>
+
+##### Color Mode
+Режим цвета, который указывает, как генерировать цвета материалам. Рандомное число для генерации цвета генерируется из имени блока данных. Это может быть имя материала, меша, объекта, root-объекта.
+
+- `Random by Material` - каждому материалу назначается свой уникальный цвет, который генерируется по имени материала.
+- `Random by Mesh` - всем материалам меша указывается один уникальный цвет, который генерируется по имени меша.
+- `Random by Object` - всем материалам объекта указывается один уникальный цвет, который генерируется по имени объекта.
+- `Random by Root` - всем материалам всех потомков root-объекта указывается один уникальный цвет, который генерируется по имени root-объекта.
+- `Single Color` - материалам указывается единый цвет, который указан в параметре `Color` ниже.
+
+<br><br/>
+
+### Colorize Objects
 TODO
 
 <br><br/>
 
-#### Colorize Objects
+### Change Action Bake Settings
 TODO
 
 <br><br/>
 
-#### Change Action Bake Settings
+### Place Selected Objects
 TODO
 
 <br><br/>
 
-#### Place Selected Objects
+### Change Shader Parameters
 TODO
 
 <br><br/>
 
-#### Change Shader Parameters
+### Create Level Shader Nodes
 TODO
 
 <br><br/>
 
-#### Create Level Shader Nodes
+### Remove Level Shader Nodes
 TODO
 
 <br><br/>
 
-#### Remove Level Shader Nodes
+### Change Fake User
 TODO
 
 <br><br/>
 
-#### Change Fake User
+### Rename Actions
 TODO
 
 <br><br/>
 
-#### Rename Actions
-TODO
-
-<br><br/>
-
-#### Set Object Asset Author
+### Set Object Asset Author
 TODO
 
 <br><br/>
