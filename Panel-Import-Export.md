@@ -20,7 +20,7 @@
 <br><br/>
 
 ## Операторы
-В панелях `Import` и `Export` отображаются операторы импорта/экспорта. Операторы можно скрыть с помощью настроек аддона из категории `Formats`. Подробнее: [Preferences Formats](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Formats).
+В панелях `Import` и `Export` отображаются операторы импорта/экспорта. Возле операторов отображается сочетание клавиш, которое используется для его вызова. Сочетание клавиш можно изменить в настройках аддона, в категории [Hotkeys](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Hotkeys). Операторы можно скрыть с помощью настроек аддона из категории [Formats](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Formats).
 
 <br><br/>
 <br><br/>
