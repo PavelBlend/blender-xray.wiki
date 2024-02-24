@@ -72,8 +72,6 @@
 Если включён, то у материала изменяется цвет шейдера в нодах (сокет `Color` или `Base Color` у шейдерной ноды).
 
 <br><br/>
-
-<br><br/>
 <br><br/>
 <br><br/>
 
@@ -81,45 +79,67 @@
 TODO
 
 <br><br/>
+<br><br/>
+<br><br/>
 
 ### Change Action Bake Settings
 TODO
 
+<br><br/>
+<br><br/>
 <br><br/>
 
 ### Place Selected Objects
 TODO
 
 <br><br/>
+<br><br/>
+<br><br/>
 
 ### Change Shader Parameters
 TODO
 
+<br><br/>
+<br><br/>
 <br><br/>
 
 ### Create Level Shader Nodes
 TODO
 
 <br><br/>
+<br><br/>
+<br><br/>
 
 ### Remove Level Shader Nodes
 TODO
 
+<br><br/>
+<br><br/>
 <br><br/>
 
 ### Change Fake User
 TODO
 
 <br><br/>
+<br><br/>
+<br><br/>
 
 ### Rename Actions
 TODO
 
 <br><br/>
+<br><br/>
+<br><br/>
 
 ### Set Object Asset Author
 TODO
 
+<br><br/>
+<br><br/>
+<br><br/>
+<br><br/>
+<br><br/>
+<br><br/>
 <br><br/>
 <br><br/>
 <br><br/>
