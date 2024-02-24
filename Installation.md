@@ -65,7 +65,7 @@
 <br><br>
 
 ### **Обновление аддона**
-Чтобы обновить аддон, нужно запустить оператор [Check for Update](https://github.com/PavelBlend/blender-xray/wiki/Panel-Update#check-for-update), который находится в `N`-панели окна `3D Vieport`, во вкладке `X-Ray`, панель `Update`. Если доступна новая версия, то нужно подтвердить установку, нажав кнопку `Download Update?`. Если новой версии нет, то будет предупреждение. Так же аддон может оповестить о новой версии с помощью сообщения в `Status Bar`. Это происходит во время запуска `blender`, если в настройках аддона активирован параметр `Others` > `Check for Updates after Staring Blender`.
+Чтобы обновить аддон, нужно запустить оператор [Check for Update](https://github.com/PavelBlend/blender-xray/wiki/Panel-Update#check-for-update), который находится в `N`-панели окна `3D Viewport`, во вкладке `X-Ray`, панель `Update`. Если доступна новая версия, то нужно подтвердить установку, нажав кнопку `Download Update?`. Если новой версии нет, то будет предупреждение. Так же аддон может оповестить о новой версии с помощью сообщения в `Status Bar`. Это происходит во время запуска `blender`, если в настройках аддона активирован параметр `Others` > `Check for Updates after Staring Blender`.
 
 <br><br>
 <br><br>
