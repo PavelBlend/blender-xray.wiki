@@ -121,7 +121,7 @@
 <br><br/>
 
 ### Change Action Bake Settings
-Данный оператор нужен для изменения параметров запекания сразу у большого количества анимаций за раз. Облегчает настроку параметров запекания, которые расположены в панели [X-Ray Engine: Action](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D1%8B-%D0%B0%D0%B4%D0%B4%D0%BE%D0%BD%D0%B0).
+Данный оператор нужен для изменения параметров запекания сразу у большого количества анимаций за раз. Облегчает настройку параметров запекания, которые расположены в панели [X-Ray Engine: Action](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D1%8B-%D0%B0%D0%B4%D0%B4%D0%BE%D0%BD%D0%B0).
 
 <br><br/>
 
