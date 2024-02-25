@@ -148,6 +148,36 @@
 Указывает режим запекания (значения `Auto`, `On`, `Off`). Имеет влияние, если активирован параметр `Change Bake Mode` выше.
 
 <br><br/>
+
+##### Change Use Custom Thresholds
+Если включён, то у анимаций изменяется параметр `Use Custom Thresholds`.
+
+<br><br/>
+
+##### Use Custom Thresholds
+Значение для параметра `Use Custom Thresholds`. Имеет влияние, если активирован параметр `Change Use Custom Thresholds` выше.
+
+<br><br/>
+
+##### Change Location Thresholds
+Если включён, то у анимаций изменяется параметр `Location Thresholds`.
+
+<br><br/>
+
+##### Location Thresholds
+Значение для параметра `Location Thresholds`. Имеет влияние, если активирован параметр `Change Location Thresholds` выше.
+
+<br><br/>
+
+##### Change Rotation Thresholds
+Если включён, то у анимаций изменяется параметр `Rotation Thresholds`.
+
+<br><br/>
+
+##### Rotation Thresholds
+Значение для параметра `Rotation Thresholds`. Имеет влияние, если активирован параметр `Change Rotation Thresholds` выше.
+
+<br><br/>
 <br><br/>
 <br><br/>
 
