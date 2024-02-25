@@ -18,7 +18,7 @@
 <br><br/>
 
 ### Colorize Materials
-Изменяет цвет материалов на рандомные цвета. Цвет устанавливается для параметра `Viewport Display` > `Color`, который указывает цвет материала во вьюпорте. Так же есть возможность указать цвет шейдера.
+Изменяет цвет материалов на рандомные цвета. Цвет устанавливается для параметра `Viewport Display` > `Color` во вкладке `Material` окна `Properties`, который указывает цвет материала во вьюпорте в `Material` режиме отображения (параметр [Color](https://docs.blender.org/manual/en/3.6/editors/3dview/display/shading.html#solid)). Так же есть возможность указать цвет шейдера.
 
 <br><br/>
 
@@ -76,7 +76,7 @@
 <br><br/>
 
 ### Colorize Objects
-TODO
+Изменяет цвет объектов на рандомные цвета. Цвет устанавливается для параметра `Viewport Display` > `Color` во вкладке `Object` окна `Properties`, который указывает цвет объекта во вьюпорте в `Object` режиме отображения (параметр [Color](https://docs.blender.org/manual/en/3.6/editors/3dview/display/shading.html#solid)).
 
 <br><br/>
 <br><br/>
