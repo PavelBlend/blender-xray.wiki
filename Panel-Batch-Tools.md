@@ -79,6 +79,17 @@
 Изменяет цвет объектов на рандомные цвета. Цвет устанавливается для параметра `Viewport Display` > `Color` во вкладке `Object` окна `Properties`, который указывает цвет объекта во вьюпорте в `Object` режиме отображения (параметр [Color](https://docs.blender.org/manual/en/3.6/editors/3dview/display/shading.html#solid)).
 
 <br><br/>
+
+##### Mode
+Режим работы оператора, который указывает, каким объектам изменять цвет.
+
+- `Active Object` - активный объект.
+- `Selected Objects` - выбранные объекты.
+- `All Objects` - все объекты blend-файла.
+
+<br><br/>
+
+<br><br/>
 <br><br/>
 <br><br/>
 
