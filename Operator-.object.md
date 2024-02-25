@@ -6,27 +6,6 @@ TODO
 
 <br><br>
 
-
-<a name="import-object">**Импорт .object**</a>  
-В этом разделе описан импорт `*.object` файлов.  
-
-* <a name="import-object-call-operator">**Вызов оператора импорта .object**</a>  
-Импорт `*.object` файлов осуществляется с помощью оператора, который можно вызвать из меню (подробнее о режимах меню см. [compact-import-and-export-menus](https://github.com/PavelBlend/blender-xray/wiki/Preferences#compact-import-and-export-menus)):  
-  * `File` > `Import` > `X-Ray` > `Source Object (*.object)` (для компактного режима)  
-  * `File` > `Import` > `X-Ray object (.object)` (для стандартного режима)
-
-  Оператор так же можно вызвать с помощью горячих клавиш. По умолчанию клавиша `F8`. Подробнее о горячих клавишах см. [keymap](https://github.com/PavelBlend/blender-xray/wiki/Preferences#keymap).  
-
-* <a name="import-object-used-addon-preferences">**Какие настройки аддона использует оператор импорта .object**</a>  
-Список используемых настроек аддона:  
-  * [Textures Folder](https://github.com/PavelBlend/blender-xray/wiki/Preferences#textures-folder)  
-  * [Objects Folder](https://github.com/PavelBlend/blender-xray/wiki/Preferences#objects-folder)  
-
-  **Замечания:** параметры [GameMtl File](https://github.com/PavelBlend/blender-xray/wiki/Preferences#gamemtl-file), [EShader File](https://github.com/PavelBlend/blender-xray/wiki/Preferences#eshader-file), [CShader File](https://github.com/PavelBlend/blender-xray/wiki/Preferences#cshader-file) не влияют на импорт `.object`.  
-
-* <a name="import-object-used-properties">**Какие свойства аддона заполняет оператор импорта .object**</a>  
-TODO: добавить список, после их описания в разделе Документация > Параметры > Object, Material, Mesh...  
-
 * <a name="import-object-errors">**Возможные ошибки при импорте .object**</a>  
 Если возникает ошибка при импорте, то импорт был приостановлен и `*.object` файл не удаётся импортировать.  
   * <a name="import-object-errors-no-files-selected">**No files selected**</a>  
