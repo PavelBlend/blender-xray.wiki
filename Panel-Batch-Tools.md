@@ -121,7 +121,21 @@
 <br><br/>
 
 ### Change Action Bake Settings
-TODO
+Данный оператор нужен для изменения параметров запекания сразу у большого количества анимаций за раз. Облегчает настроку параметров запекания, которые расположены в панели [X-Ray Engine: Action](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D1%8B-%D0%B0%D0%B4%D0%B4%D0%BE%D0%BD%D0%B0).
+
+<br><br/>
+
+#### Параметры
+
+<br><br/>
+
+##### Mode
+Режим работы оператора. Указывает, какие анимации изменять.
+- `Active Action` - активная анимация, которая установлена активному объекту.
+- `Active Object` - все анимации из списка `Motions` активного объекта.
+- `Selected Objects` - все анимации из списка `Motions` выбранных объектов.
+- `All Objects` - все анимации из списка `Motions` всех объектов blend-файла.
+- `All Actions` - все анимации blend-файла.
 
 <br><br/>
 <br><br/>
