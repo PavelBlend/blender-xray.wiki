@@ -216,7 +216,43 @@
 <br><br/>
 
 ### Change Shader Parameters
-TODO
+Изменяет настройки материалов. Облегчает изменение параметров у большого количества материалов. Например, можно за раз изменить все материалы, которые созданы после импорта игровых уровней.
+
+<br><br/>
+
+#### Параметры
+
+<br><br/>
+
+##### Mode
+
+<br><br/>
+
+##### Specular
+
+<br><br/>
+
+##### Roughness
+
+<br><br/>
+
+##### Viewport Roughness
+
+<br><br/>
+
+##### Use Alpha
+
+<br><br/>
+
+##### Shader Type
+
+<br><br/>
+
+##### Blend Mode
+
+<br><br/>
+
+##### Shadow Mode
 
 <br><br/>
 <br><br/>
