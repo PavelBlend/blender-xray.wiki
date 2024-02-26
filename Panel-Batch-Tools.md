@@ -265,7 +265,7 @@
 <br><br/>
 
 ##### Shadow Mode
-Указывает значение для параметра `Properties` > `Material` > `Viewport Display` > `Shadow Mode` у материала.
+Указывает значение для параметра `Properties` > `Material` > `Viewport Display` > `Shadow Mode` у материала. Параметр доступен только в блендере `2.80` и новее.
 
 <br><br/>
 <br><br/>
