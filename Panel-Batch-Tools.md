@@ -235,30 +235,37 @@
 <br><br/>
 
 ##### Specular
+Значение для интенсивности бликов (параметр `Specular` у шейдерной ноды `Principled BSDF`).
 
 <br><br/>
 
 ##### Roughness
+Значение для шероховатости (параметр `Roughness` у шейдерной ноды `Principled BSDF`).
 
 <br><br/>
 
 ##### Viewport Roughness
+Значение шероховатости во вьюпорте (параметр `Properties` > `Material` > `Viewport Display` > `Roughness` у материала).
 
 <br><br/>
 
 ##### Use Alpha
+Значение для альфа-канала. Если включено, то к сокету `Alpha` ноды `Principled BSDF` будет подключён сокет `Alpha` ноды `Image Texture`. Если выключен, то эта связь будет удалена.
 
 <br><br/>
 
 ##### Shader Type
+Указывает тип шейдера. Есть возможность указать `Principled BSDF`, `Diffuse BSDF`, `Emission`.
 
 <br><br/>
 
 ##### Blend Mode
+Указывает значение для параметра `Properties` > `Material` > `Viewport Display` > `Blend Mode` у материала.
 
 <br><br/>
 
 ##### Shadow Mode
+Указывает значение для параметра `Properties` > `Material` > `Viewport Display` > `Shadow Mode` у материала.
 
 <br><br/>
 <br><br/>
