@@ -268,6 +268,35 @@
 Указывает значение для параметра `Properties` > `Material` > `Viewport Display` > `Shadow Mode` у материала. Параметр доступен только в блендере `2.80` и новее.
 
 <br><br/>
+
+##### Diffuse Intensity
+
+<br><br/>
+
+##### Specular Intensity
+TODO
+
+<br><br/>
+
+##### Transparency Alpha
+TODO
+
+<br><br/>
+
+##### Specular Hardness
+TODO
+
+<br><br/>
+
+##### Transparency
+TODO
+
+<br><br/>
+
+##### Shadeless
+TODO
+
+<br><br/>
 <br><br/>
 <br><br/>
 
