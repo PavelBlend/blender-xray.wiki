@@ -20,7 +20,7 @@
 <br><br/>
 
 #### Surface Presets
-Пресеты материалов. В пресет сохраняются параметры `Shader`, `Compile`, `Material`, `Two Sided`. Пресеты работают так же, как и [стандартные пресеты](https://docs.blender.org/manual/en/3.6/interface/window_system/tabs_panels.html#presets).
+Пресеты материалов. В пресет сохраняются параметры [Shader](#shader), [Compile](#compile), [Material](#material), [Two Sided](#two-sided). Пресеты работают так же, как и [стандартные пресеты](https://docs.blender.org/manual/en/3.6/interface/window_system/tabs_panels.html#presets).
 
 <br><br/>
 
