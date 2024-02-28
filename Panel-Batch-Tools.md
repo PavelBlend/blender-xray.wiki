@@ -280,32 +280,32 @@
 <br><br/>
 
 ##### Diffuse Intensity
-TODO
+Указывает параметр `Properties` > `Material` > `Diffuse` > `Intensity` у материала.
 
 <br><br/>
 
 ##### Specular Intensity
-TODO
+Указывает параметр `Properties` > `Material` > `Specular` > `Intensity` у материала.
 
 <br><br/>
 
 ##### Transparency Alpha
-TODO
+Указывает параметр `Properties` > `Material` > `Transparency` > `Alpha` у материала.
 
 <br><br/>
 
 ##### Specular Hardness
-TODO
+Указывает параметр `Properties` > `Material` > `Specular` > `Hardness` у материала.
 
 <br><br/>
 
 ##### Transparency
-TODO
+Указывает параметр `Properties` > `Material` > `Transparency` у материала.
 
 <br><br/>
 
 ##### Shadeless
-TODO
+Указывает параметр `Properties` > `Material` > `Shading` > `Shadeless` у материала.
 
 <br><br/>
 <br><br/>
