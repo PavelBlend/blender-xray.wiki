@@ -349,7 +349,16 @@
 ---
 
 ### Remove Level Shader Nodes
-TODO
+Удаляет ноды освещения, которые были созданы с помощью оператора [Create Level Shader Nodes](#Create-Level-Shader-Nodes).
+
+<br><br/>
+
+#### Параметры
+
+<br><br/>
+
+##### Mode
+Режим работы. Этот параметр указывает у каких материалов удалять ноды. Режимы аналогичны параметру `Mode` оператора [Create Level Shader Nodes](#Create-Level-Shader-Nodes).
 
 <br><br/>
 <br><br/>
