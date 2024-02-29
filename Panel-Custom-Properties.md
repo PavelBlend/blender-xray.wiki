@@ -2,11 +2,16 @@
 <br><br/>
 
 # Операторы
-Все операторы имеют общие параметры:
+Операторы из этой панели добавляют, удаляют, изменяют [пользовательские свойства](https://docs.blender.org/manual/en/latest/files/custom_properties.html#files-data-blocks-custom-properties) из стандартной панели `Custom Properties`. Данные операторы позволяют создать свойства, значения которых будут совпадать со значениями `X-Ray`-свойств. `X-Ray`-свойства читаются/сохраняются в разные форматы во время импорта/экспорта и находятся в панелях [X-Ray Engine: Action](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action), [X-Ray Engine: Armature](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Armature), [X-Ray Engine: Bone](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Bone), [X-Ray Engine: Material](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Material), [X-Ray Engine: Mesh](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Mesh), [X-Ray Engine: Object](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object). Созданные `Custom Properties` можно будет экспортировать в другие `3D`-редакторы (`3ds Max` и `Maya`, например). Экспортировать нужно в те форматы, которые поддерживают сохранение пользовательских свойств. В блендере `Import-Export: FBX Format` аддон поддерживает импорт/экспорт таких свойств.
 
 <br><br/>
 
-## Mode
+## Параметры
+Все операторы из этой панели имеют общие параметры:
+
+<br><br/>
+
+### Mode
 Режим работы оператора. Указывает у каких блоков дынных использовать (копировать, удалять или изменять) параметры:
 
 - `Active Object` - .
@@ -15,8 +20,8 @@
 
 <br><br/>
 
-## Properties
-Этот параметр указывает, какие `x-ray`-свойства использовать (копировать, удалять или изменять) во время работы оператора.
+### Properties
+Этот параметр указывает, какие `X-Ray`-свойства использовать (копировать, удалять или изменять) во время работы оператора.
 
 - `All` - .
 - `Object` - .
