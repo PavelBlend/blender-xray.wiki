@@ -23,12 +23,12 @@
 ### Properties
 Этот параметр указывает, какие `X-Ray`-свойства использовать (копировать, удалять или изменять) во время работы оператора.
 
-- `All` - .
-- `Object` - .
-- `Mesh` - .
-- `Material` - .
-- `Bone` - .
-- `Action` - .
+- `All` - все свойства.
+- `Object` - свойства объектов из панели `X-Ray Engine: Object`.
+- `Mesh` - свойства мешей из панели `X-Ray Engine: Mesh`.
+- `Material` - свойства материалов из панели `X-Ray Engine: Material`.
+- `Bone` - свойства костей из панели `X-Ray Engine: Bone`.
+- `Action` - свойства анимаций из панели `X-Ray Engine: Action`.
 
 <br><br/>
 <br><br/>
