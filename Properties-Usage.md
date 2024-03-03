@@ -7,7 +7,23 @@
 <br><br/>
 
 ## *.object
-TODO
+Параметры объекта из панели [X-Ray Engine: Object]():  
+- [Type]()  
+- [HQ Export]()  
+- [LOD Reference]()  
+- [User Data]()  
+- [Анимации из списка Motions]()  
+- [Ссылки на анимации из списка Motion References]()  
+- [Revision > Owner Name]()  
+- [Revision > Create Time]()  
+- [Revision > Moder Name]()  
+- [Revision > Modified Time]()  
+
+
+[]()
+[]()
+[]()
+[]()
 
 <br><br/>
 
