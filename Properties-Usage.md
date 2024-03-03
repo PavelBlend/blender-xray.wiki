@@ -7,7 +7,7 @@
 <br><br/>
 
 ## *.object
-Параметры объекта из панели [X-Ray Engine: Object]():  
+Параметры объекта из панели [X-Ray Engine: Object]()  блок `Object`:  
 - [Type]()  
     - [Static]()
     - [Dynamic]()
@@ -101,7 +101,7 @@
 <br><br/>
 
 ## *.ogf
-Параметры объекта из панели [X-Ray Engine: Object]():  
+Параметры объекта из панели [X-Ray Engine: Object]()  блок `Object`:  
 - [LOD Reference]()  
 - [User Data]()  
 - [Анимации из списка Motions]()  
@@ -209,7 +209,7 @@
 <br><br/>
 
 ## *.dm
-Параметры объекта из панели [X-Ray Engine: Object]():  
+Параметры объекта из панели [X-Ray Engine: Object]()  блок `Details`:  
 - [No Waving]()
 - [Min Scale]()
 - [Max Scale]()
@@ -220,7 +220,7 @@
 <br><br/>
 
 ## *.details
-Параметры объекта из панели [X-Ray Engine: Object]():  
+Параметры объекта из панели [X-Ray Engine: Object]() блок `Details`:  
 - [No Waving]()
 - [Min Scale]()
 - [Max Scale]()
@@ -231,30 +231,28 @@
 
 <br><br/>
 
-## *.level
-TODO
-
-<br><br/>
-
 ## level
-TODO
-
-<br><br/>
-
-## *.part
-TODO
-
-<br><br/>
-
-## *.group
-TODO
-
-<br><br/>
-
-## *.err
-TODO
-
-<br><br/>
+Параметры объекта из панели [X-Ray Engine: Object]() блок `Level`:  
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
 
 <br><br/>
 <br><br/>
