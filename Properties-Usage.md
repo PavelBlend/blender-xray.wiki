@@ -220,7 +220,14 @@
 <br><br/>
 
 ## *.details
-TODO
+Параметры объекта из панели [X-Ray Engine: Object]():  
+- [No Waving]()
+- [Min Scale]()
+- [Max Scale]()
+- [Detail Index]()
+
+Параметры материала из панели [X-Ray Engine: Material](): 
+- [Shader]()
 
 <br><br/>
 
