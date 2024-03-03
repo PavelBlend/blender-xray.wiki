@@ -1,5 +1,15 @@
+
+<br><br/>
+
+# Описание
+На этой странице описаны возможные ошибки при работе аддона.
+
+<br><br/>
+<br><br/>
+<br><br/>
+
 #### No files selected
-TODO
+Возникает, если при импорте в файловом браузере `blender` не было выделено ни одного файла.  
 
 <br><br/>
 
@@ -499,27 +509,27 @@ TODO
 <br><br/>
 
 #### Unsupported bone format version
-TODO
+Возникает при импорте `*.object`, которые хранят не поддерживаемую версию формата костей. На данный момент поддерживается только версия `2`.
 
 <br><br/>
 
 #### Unsupported OBJECT format version
-TODO
+Возникает при импорте `*.object` не поддерживаемой версии. На данный момент поддерживается только версия `16`.
 
 <br><br/>
 
 #### Unsupported mesh format version
-TODO
+Возникает при импорте `*.object`, которые хранят не поддерживаемую версию формата мешей. На данный момент поддерживается только версия `17`.
 
 <br><br/>
 
 #### Unsupported vertex map type
-TODO
+Возникает при импорте `*.object`, если меш хранит неизвестный тип вершинных карт. На данный момент поддерживаются только `uv` и `weight` карты.
 
 <br><br/>
 
 #### Too many duplicated polygons
-TODO
+Возникает, если меш хранит слишком большое количество дубликатов треугольников (более 100). Подробнее см. [Split Mesh By Materials](https://github.com/PavelBlend/blender-xray/wiki/Import-Export-Props#split-mesh-by-materials)
 
 <br><br/>
 
