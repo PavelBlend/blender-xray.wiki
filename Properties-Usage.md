@@ -177,12 +177,34 @@
 <br><br/>
 
 ## *.anm
-TODO
+Параметры анимаций из панели [X-Ray Engine: Action](): 
+- [FPS]()
 
 <br><br/>
 
 ## *.bones
-TODO
+Параметры костей из панели [X-Ray Engine: Bone](): 
+- [Material]()
+- [Shape Type]()
+- [No Pickable]()
+- [No Physics]()
+- [Remove After Break]()
+- [No Fog Collider]()
+- [Joint Type]()
+- [Joint ID]() (если `Joint Type` установлен на `Custom`)
+- [Breakable]()
+- [Force]()
+- [Torque]()
+- [Friction]()
+- [Spring]()
+- [Damping]()
+- [Limit X/Y/Z: Min/Max]()
+- [Limit X/Y/Z: Spring/Damping]()
+- [Steer: Min/Max]()
+- [Slide Z: Min/Max]()
+- [Rotate Z: Min/Max]()
+- [Mass]()
+- [Center of Mass]()
 
 <br><br/>
 
