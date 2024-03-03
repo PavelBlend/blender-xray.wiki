@@ -129,7 +129,7 @@
 <br><br/>
 
 ## Change LOD Reference
-TODO
+Изменяет объектам значение параметра [LOD Reference]() из панели `X-Ray Engine: Object`.
 
 <br><br/>
 
@@ -160,7 +160,7 @@ TODO
 <br><br/>
 
 ## Change Motion References
-TODO
+Изменяет объектам элементы из списка [Motion Refs]() из панели `X-Ray Engine: Object`. Чтобы указать несколько элементов, нужно использовать режим `Text` и указать текстовый блок данных, в котором каждый `Motion Reference` будет напечатан на отдельной строке.
 
 <br><br/>
 
