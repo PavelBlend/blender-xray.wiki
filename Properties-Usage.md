@@ -209,7 +209,13 @@
 <br><br/>
 
 ## *.dm
-TODO
+Параметры объекта из панели [X-Ray Engine: Object]():  
+- [No Waving]()
+- [Min Scale]()
+- [Max Scale]()
+
+Параметры материала из панели [X-Ray Engine: Material](): 
+- [Shader]()
 
 <br><br/>
 
