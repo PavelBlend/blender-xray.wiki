@@ -63,13 +63,21 @@
 - [Center of Mass]()
 
 Параметры анимаций из панели [X-Ray Engine: Action](): 
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
+- [FPS]()
+- [Speed]()
+- [Accrue]()
+- [Falloff]()
+- [Type FX]()
+- [Start Bone]()
+- [Power]()
+- [Bone Part]()
+- [Stop]()
+- [No Mix]()
+- [Sync]()
+- [Foot Steps]()
+- [Move XForm]()
+- [Idle]()
+- [Weapon Bone]()
 
 <br><br/>
 
