@@ -46,6 +46,7 @@
 - [Remove After Break]()
 - [No Fog Collider]()
 - [Joint Type]()
+- Трансформации шейпов
 - [Joint ID]() (если `Joint Type` установлен на `Custom`)
 - [Breakable]()
 - [Force]()
