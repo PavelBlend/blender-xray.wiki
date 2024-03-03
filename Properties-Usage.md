@@ -6,7 +6,7 @@
 
 <br><br/>
 
-## Импорт *.object
+## *.object
 Параметры объекта из панели [X-Ray Engine: Object]():  
 - [Type]()  
     - [Static]()
@@ -29,7 +29,7 @@
 Параметры меша из панели [X-Ray Engine: Mesh]():  
 - [Visible]()
 - [Locked]()
-- [SGMask]()
+- [SGMask]() (используется только во время импорта. Во время экспорта не используется)
 
 Параметры материала из панели [X-Ray Engine: Material](): 
 - [Shader]()
@@ -82,7 +82,22 @@
 <br><br/>
 
 ## *.skl / *.skls
-TODO
+Параметры анимаций из панели [X-Ray Engine: Action](): 
+- [FPS]()
+- [Speed]()
+- [Accrue]()
+- [Falloff]()
+- [Type FX]()
+- [Start Bone]()
+- [Power]()
+- [Bone Part]()
+- [Stop]()
+- [No Mix]()
+- [Sync]()
+- [Foot Steps]()
+- [Move XForm]()
+- [Idle]()
+- [Weapon Bone]()
 
 <br><br/>
 
