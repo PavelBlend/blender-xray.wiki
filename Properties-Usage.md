@@ -31,10 +31,11 @@
 - [Locked]()
 - [SGMask]()
 
-[]()
-[]()
-[]()
-[]()
+Параметры материала из панели [X-Ray Engine: Material](): 
+- [Shader]()
+- [Compile]()
+- [Material]()
+- [Two Sided]()
 
 <br><br/>
 
