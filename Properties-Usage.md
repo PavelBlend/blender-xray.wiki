@@ -251,6 +251,19 @@
 - [Inner Angle Theta]()
 - [Outer Angle Phi]()
 
+Параметры материала из панели [X-Ray Engine: Material](): 
+- [Shader]()
+- [Material]()
+- [Texture UV]()
+- [Light Map UV]()
+- [Light Map 1]()
+- [Light Map 2]()
+- [Light]()
+- [Sun]()
+- [Hemi]()
+- [Suppress Shadows]()
+- [Suppress Wallmarks]()
+
 <br><br/>
 <br><br/>
 <br><br/>
