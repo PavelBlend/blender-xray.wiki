@@ -52,7 +52,21 @@
 <br><br/>
 
 ## Change HQ Export
-TODO
+Изменяет значение параметра `HQ Export` из панели `X-Ray Engine: Object`.
+
+<br><br/>
+
+### Параметры
+
+<br><br/>
+
+#### Mode
+Общий параметр. См. выше.
+
+<br><br/>
+
+#### HQ Export
+Значение для параметра [HQ Export]() из панели `X-Ray Engine: Object`.
 
 <br><br/>
 <br><br/>
