@@ -1,29 +1,3 @@
-
-
-<br><br/>
-
-
-* <a name="import-object-errors">**Возможные ошибки при импорте .object**</a>  
-Если возникает ошибка при импорте, то импорт был приостановлен и `*.object` файл не удаётся импортировать.  
-  * <a name="import-object-errors-no-files-selected">**No files selected**</a>  
-Данная ошибка возникает, если при импорте в файловом проводнике `blender` не было выделено ни одного `*.object` файла.  
-  * <a name="import-object-errors-format-not-recognised">**Format of "FILE" not recognised**</a>  
-Данная ошибка возникает, если расширение импортируемого файла отличается от `.object`. Может возникнуть, если в проводнике `blender` отключить фильтрацию файлов по расширению, выбрать и импортировать файл с недопустимым расширением.  
-  * <a name="import-object-errors-unssuported-object-format-version">**unsupported OBJECT format version**</a>  
-Возникает при импорте формата `*.object` не поддерживаемой версии. На данный момент поддерживается только версия 16.  
-  * <a name="import-object-errors-unssuported-mesh-format-version">**unsupported MESH format version**</a>  
-Возникает при импорте файлов `*.object`, которые хранят не поддерживаемую версию формата мешей. На данный момент поддерживается только версия 17.  
-  * <a name="import-object-errors-unssuported-bone-format-version">**unsupported BONE format version**</a>  
-Возникает при импорте файлов `*.object`, которые хранят не поддерживаемую версию формата костей. На данный момент поддерживается только версия 2.  
-  * <a name="import-object-errors-unknown-vmap-type">**unknown vmap type**</a>  
-Эта ошибка возникает, если меш хранит неизвестный тип вершинных карт. На данный момент поддерживаются только uv и weights карты.  
-  * <a name="import-object-errors-too-many-duplicated-polygons">**too many duplicated polygons**</a>  
-Эта ошибка возникает, если меш хранит слишком большое количество дубликатов треугольников (более 100). Подробнее см. [Split Mesh By Materials](import-object-parametrs-split-mesh-by-materials).
-
-
-<br><br/>
-
-
 * <a name="import-object-warrnings">**Возможные предупреждения при импорте .object**</a>  
 Если возникает предупреждение, то аддон импортирует `*.object` файл либо без изменений, либо видоизменяя его данные для более корректной загрузки. Предупреждения не являются критичными и оповещают пользователя об изменении импортированных данных или о возможных проблемах.  
   * <a name="import-object-warrnings-no-such-file-or-directory">**Error: Cannot read '<FILE_PATH>.dds': No such file or directory**</a>  
