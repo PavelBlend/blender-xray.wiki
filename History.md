@@ -140,6 +140,7 @@
 | [v2.36.0](https://github.com/PavelBlend/blender-xray/releases/tag/v2.36.0)       | 2024-01-01 | CoP Part Export                |
 | [v2.37.0](https://github.com/PavelBlend/blender-xray/releases/tag/v2.37.0)       | 2024-01-31 | OGF 3-4 Links                  |
 | [v2.38.0](https://github.com/PavelBlend/blender-xray/releases/tag/v2.38.0)       | 2024-02-23 | Auto Check Update              |
+| [v2.38.1](https://github.com/PavelBlend/blender-xray/releases/tag/v2.38.1)       | 2024-03-03 | -                              |
 
 <br><br>
 <br><br>
