@@ -45,7 +45,7 @@
 
 <br><br/>
 
-#### Use Limits: IK / X-Ray
+#### Use Limits
 Этот параметр указывает, какие значения лимитов костей использовать.
 
 - `X-Ray` - значения лимитов будут взяты из панели [X-Ray Engine: Bone](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Bone). Для `Joint` костей будут использованы параметры [Limit X: Min](), [Limit X: Max](), [Limit Y: Min](), [Limit Y: Max](), [Limit Z: Min](), [Limit Z: Max](). Для костей `Wheel` будут параметры [Steer: Min](), [Steer: Max](). Для `Slider` - [Slide Z: Min](), [Slide Z: Max](), [Rotate Z: Min](), [Rotate Z: Max]().
