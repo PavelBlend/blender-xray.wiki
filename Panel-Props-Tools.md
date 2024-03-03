@@ -77,7 +77,7 @@
 <br><br/>
 
 ## Change HQ Export
-Изменяет объектам значение параметра `HQ Export` из панели `X-Ray Engine: Object`.
+Изменяет объектам значение параметра [HQ Export]() из панели `X-Ray Engine: Object`.
 
 <br><br/>
 
