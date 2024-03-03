@@ -46,7 +46,6 @@
 - [Remove After Break]()
 - [No Fog Collider]()
 - [Joint Type]()
-- Трансформации шейпов
 - [Joint ID]() (если `Joint Type` установлен на `Custom`)
 - [Breakable]()
 - [Force]()
@@ -102,12 +101,78 @@
 <br><br/>
 
 ## *.ogf
-TODO
+Параметры объекта из панели [X-Ray Engine: Object]():  
+- [LOD Reference]()  
+- [User Data]()  
+- [Анимации из списка Motions]()  
+- [Ссылки на анимации из списка Motion Refs]()  
+- [Revision > Owner Name]()  
+- [Revision > Create Time]()  
+- [Revision > Moder Name]()  
+- [Revision > Modified Time]()  
+
+Параметры материала из панели [X-Ray Engine: Material](): 
+- [Shader]()
+
+Параметры костей из панели [X-Ray Engine: Bone](): 
+- [Material]()
+- [Shape Type]()
+- [No Pickable]()
+- [No Physics]()
+- [Remove After Break]()
+- [No Fog Collider]()
+- [Joint Type]()
+- [Joint ID]() (если `Joint Type` установлен на `Custom`)
+- [Breakable]()
+- [Force]()
+- [Torque]()
+- [Friction]()
+- [Spring]()
+- [Damping]()
+- [Limit X/Y/Z: Min/Max]()
+- [Limit X/Y/Z: Spring/Damping]()
+- [Steer: Min/Max]()
+- [Slide Z: Min/Max]()
+- [Rotate Z: Min/Max]()
+- [Mass]()
+- [Center of Mass]()
+
+Параметры анимаций из панели [X-Ray Engine: Action](): 
+- [FPS]()
+- [Speed]()
+- [Accrue]()
+- [Falloff]()
+- [Type FX]()
+- [Start Bone]()
+- [Power]()
+- [Bone Part]()
+- [Stop]()
+- [No Mix]()
+- [Sync]()
+- [Foot Steps]()
+- [Move XForm]()
+- [Idle]()
+- [Weapon Bone]()
 
 <br><br/>
 
 ## *.omf
-TODO
+Параметры анимаций из панели [X-Ray Engine: Action](): 
+- [FPS]()
+- [Speed]()
+- [Accrue]()
+- [Falloff]()
+- [Type FX]()
+- [Start Bone]()
+- [Power]()
+- [Bone Part]()
+- [Stop]()
+- [No Mix]()
+- [Sync]()
+- [Foot Steps]()
+- [Move XForm]()
+- [Idle]()
+- [Weapon Bone]()
 
 <br><br/>
 
