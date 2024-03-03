@@ -48,9 +48,9 @@
 #### Use Limits: IK / X-Ray
 Этот параметр указывает, какие значения лимитов костей использовать.
 
-`X-Ray` - значения лимитов будут взяты из панели [X-Ray Engine: Bone](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Bone). Для `Joint` костей будут использованы параметры [Limit X: Min](), [Limit X: Max](), [Limit Y: Min](), [Limit Y: Max](), [Limit Z: Min](), [Limit Z: Max](). Для костей `Wheel` будут параметры [Steer: Min](), [Steer: Max](). Для `Slider` - [Slide Z: Min](), [Slide Z: Max](), [Rotate Z: Min](), [Rotate Z: Max]().
+- `X-Ray` - значения лимитов будут взяты из панели [X-Ray Engine: Bone](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Bone). Для `Joint` костей будут использованы параметры [Limit X: Min](), [Limit X: Max](), [Limit Y: Min](), [Limit Y: Max](), [Limit Z: Min](), [Limit Z: Max](). Для костей `Wheel` будут параметры [Steer: Min](), [Steer: Max](). Для `Slider` - [Slide Z: Min](), [Slide Z: Max](), [Rotate Z: Min](), [Rotate Z: Max]().
 
-`IK` - значения лимитов будут взяты из стандартной панели [Properties > Bone > Inverse Kinematics](https://docs.blender.org/manual/en/3.6/animation/armatures/bones/properties/inverse_kinematics.html), которая доступна в `Pose Mode`. Будут использованы параметры `Limit X: Min`, `Limit X: Max`, `Limit Y: Min`, `Limit Y: Max`, `Limit Z: Min`, `Limit Z: Max`. Используется для устаревших `blend`-файлов, которые сохранены с использованием версии аддона ранее [v0.7.0](https://github.com/PavelBlend/blender-xray/releases/tag/v0.7.0).
+- `IK` - значения лимитов будут взяты из стандартной панели [Properties > Bone > Inverse Kinematics](https://docs.blender.org/manual/en/3.6/animation/armatures/bones/properties/inverse_kinematics.html), которая доступна в `Pose Mode`. Будут использованы параметры `Limit X: Min`, `Limit X: Max`, `Limit Y: Min`, `Limit Y: Max`, `Limit Z: Min`, `Limit Z: Max`. Используется для устаревших `blend`-файлов, которые сохранены с использованием версии аддона ранее [v0.7.0](https://github.com/PavelBlend/blender-xray/releases/tag/v0.7.0).
 
 <br><br/>
 
