@@ -20,7 +20,7 @@
 - [LOD Reference]()  
 - [User Data]()  
 - [Анимации из списка Motions]()  
-- [Ссылки на анимации из списка Motion References]()  
+- [Ссылки на анимации из списка Motion Refs]()  
 - [Revision > Owner Name]()  
 - [Revision > Create Time]()  
 - [Revision > Moder Name]()  
