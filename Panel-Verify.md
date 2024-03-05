@@ -1,18 +1,25 @@
-## Операторы
 
 <br><br/>
 
-#### Verify UV
+# Описание
+
+<br><br/>
+
+# Операторы
+
+<br><br/>
+
+## Verify UV
 TODO
 
 <br><br/>
 
-#### Check Invalid Faces
+## Check Invalid Faces
 TODO
 
 <br><br/>
 
-#### Check Invalid Smooth Groups
+## Check Invalid Smooth Groups
 TODO
 
 <br><br/>
