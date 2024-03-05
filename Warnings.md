@@ -279,7 +279,7 @@ TODO
 <br><br/>
 
 #### Unsupported bone shape type using Custom
-TODO
+Возникает, если кость имеет неподдерживаемый тип формы. Тип формы будет установлен в `Custom`, который имеет произвольный `ID`.
 
 <br><br/>
 
