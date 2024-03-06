@@ -105,6 +105,10 @@ TODO
 ## Sort
 TODO
 
+- `Name` - TODO.
+- `Size` - TODO.
+- `Date` - TODO.
+
 <br><br/>
 <br><br/>
 <br><br/>
