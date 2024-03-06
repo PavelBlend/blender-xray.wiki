@@ -67,11 +67,6 @@ TODO
 
 <br><br/>
 
-## Список файлов и папок
-TODO
-
-<br><br/>
-
 ## Use Formats
 TODO
 
