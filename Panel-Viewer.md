@@ -10,6 +10,13 @@ TODO
 <br><br/>
 <br><br/>
 
+# Расположение
+TODO
+
+<br><br/>
+<br><br/>
+<br><br/>
+
 # Операторы
 TODO
 
