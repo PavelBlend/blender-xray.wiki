@@ -37,12 +37,6 @@
 
 <br><br>
 
-* <a name="fs-ltx-file">**fs.ltx File**</a>  
-Путь к `fs.ltx` файлу. Данный файл находится в `X-Ray SDK` и хранит пути к директориям. Аддон использует `fs.ltx` файл только для того, чтобы автоматически установить следующие пути: `Gamedata Folder`, `Textures Folder`, `GameMtl File`, `EShader File`, `CShader File`, `Objects Folder`. Используются только эти переменные из файла: `$game_data$`, `$game_textures$`, `$objects$`. Поиск файлов `gamemtl.xr`, `shaders.xr`, `shaders_xrlc.xr` производится в директории, которая указана в `$game_data$`. Если параметры `Gamedata Folder`, `Textures Folder`, `GameMtl File`, `EShader File`, `CShader File`, `Objects Folder` уже настроены, то указывать `fs.ltx File` не обязательно.  
-**Примеры использования**: данный параметр нужен для корректной автоматической установки путей, если `fs.ltx` файл был отредактирован и `X-Ray SDK` использует пути, которые отличаются от `gamedata`, `gamedata\textures`, `rawdata\objects`.
-
-<br><br>
-
 * <a name="gamedata-folder">**Gamedata Folder**</a>  
 Путь, который должен ссылаться на `gamedata` папку (или на папку, которая указана в `$game_data$`, если `fs.ltx` был изменён). Данный путь используется только для автоматической установки следующих параметров: `Textures Folder`, `GameMtl File`, `EShader File`, `CShader File`, `Objects Folder`. Пути автоматически устанавливаются, путём прибавления `Gamedata Folder` и заранее установленных значений. Значения устанавливаются следующим образом: `Textures Folder` - `textures`, `GameMtl File` - `gamemtl.xr`, `EShader File` - `shaders.xr`, `CShader File` - `shaders_xrlc.xr`, `Objects Folder` - `..rawdata\objects`, где `..` вначале `Objects Folder` означают перейти в пути на одну папку назад. То есть путь к `Objects Folder` будет выглядеть так: `c:\programs\xray_sdk\rawdata\objects\`, если `Gamedata Folder` имеет следующее значение: `c:\programs\xray_sdk\gamedata\`.
 
