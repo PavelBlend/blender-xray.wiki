@@ -11,22 +11,22 @@
 <br><br/>
 
 ## Object
-Указывает имена для параметров (X-Ray Engine: Object)[https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object] панели из блока `Object`.
+Указывает имена для параметров [X-Ray Engine: Object](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object) панели из блока `Object`.
 
 <br><br/>
 
 ## Mesh
-Указывает имена для параметров (X-Ray Engine: Mesh)[https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Mesh] панели.
+Указывает имена для параметров [X-Ray Engine: Mesh](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Mesh) панели.
 
 <br><br/>
 
 ## Material
-Указывает имена для параметров (X-Ray Engine: Material)[https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Material] панели из блока `Surface`.
+Указывает имена для параметров [X-Ray Engine: Material](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Material) панели из блока `Surface`.
 
 <br><br/>
 
 ## Bone
-Указывает имена для параметров (X-Ray Engine: Material)[https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Bone] панели. Данная категория имеет подкатегории:
+Указывает имена для параметров [X-Ray Engine: Material](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Bone) панели. Данная категория имеет подкатегории:
 
 <br><br/>
 
@@ -42,7 +42,7 @@
 <br><br/>
 
 # Action
-Указывает имена для параметров (X-Ray Engine: Action)[https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action] панели.
+Указывает имена для параметров [X-Ray Engine: Action](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action) панели.
 
 <br><br/>
 <br><br/>
