@@ -26,7 +26,7 @@
 <br><br/>
 
 ## Bone
-Указывает имена для параметров [X-Ray Engine: Material](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Bone) панели. Данная категория имеет подкатегории:
+Указывает имена для параметров [X-Ray Engine: Bone](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Bone) панели. Данная категория имеет подкатегории:
 
 <br><br/>
 
