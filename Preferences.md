@@ -20,6 +20,17 @@
 <br><br>
 <br><br>
 <br><br>
+
+# Общие операторы
+
+<br><br>
+
+## Reset All Settings
+Сбрасывает все настройки на значения по-умолчанию.
+
+<br><br>
+<br><br>
+<br><br>
 <br><br>
 <br><br>
 <br><br>
