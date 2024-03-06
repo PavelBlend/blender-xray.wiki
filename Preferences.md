@@ -31,6 +31,19 @@
 <br><br>
 <br><br>
 <br><br>
+
+# Категории
+Настройки имеют параметры в следующих категориях:
+- [Paths](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Paths)
+- [Defaults](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Defaults)
+- [Formats](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Formats)
+- [Keymap](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Keymap)
+- [Custom Props](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Custom-Properties)
+- [Others](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Others)
+
+<br><br>
+<br><br>
+<br><br>
 <br><br>
 <br><br>
 <br><br>
