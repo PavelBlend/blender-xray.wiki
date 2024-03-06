@@ -37,11 +37,6 @@
 
 <br><br>
 
-* <a name="gamedata-folder">**Gamedata Folder**</a>  
-Путь, который должен ссылаться на `gamedata` папку (или на папку, которая указана в `$game_data$`, если `fs.ltx` был изменён). Данный путь используется только для автоматической установки следующих параметров: `Textures Folder`, `GameMtl File`, `EShader File`, `CShader File`, `Objects Folder`. Пути автоматически устанавливаются, путём прибавления `Gamedata Folder` и заранее установленных значений. Значения устанавливаются следующим образом: `Textures Folder` - `textures`, `GameMtl File` - `gamemtl.xr`, `EShader File` - `shaders.xr`, `CShader File` - `shaders_xrlc.xr`, `Objects Folder` - `..rawdata\objects`, где `..` вначале `Objects Folder` означают перейти в пути на одну папку назад. То есть путь к `Objects Folder` будет выглядеть так: `c:\programs\xray_sdk\rawdata\objects\`, если `Gamedata Folder` имеет следующее значение: `c:\programs\xray_sdk\gamedata\`.
-
-<br><br>
-
 * <a name="textures-folder">**Textures Folder**</a>  
 Путь, который должен ссылаться на `$game_textures$`. Обычно это папка `gamedata\textures`, которая содержит текстуры. Поддерживается загрузка только `dds` формата. Данный путь используется только теми плагинами, которые импортируют/экспортируют форматы, поддерживающие использование текстур (например, `*.object`, `*.dm`, `*.ogf`...). Некоторые плагины не используют данный путь (например, `*.err`, `*.skls`...). При импорте некоторых форматов, аддон ищет `dds` текстуры по этому пути и загружает их в blender.
 
