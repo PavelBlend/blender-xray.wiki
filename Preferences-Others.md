@@ -30,7 +30,7 @@ TODO
 <br><br/>
 
 ## Bone Shape Colors
-TODO
+Параметры из этого блока указывают цвета шейпов и центров масс костей в окне `3D Viewport`. Чтобы шейпы и центры масс отображались, нужно включить параметры [Display Bone Shapes]() и [Display Bone Mass Centers]() у арматуры.
 
 - `Active Shape` - TODO.
 - `Selected Shape` - TODO.
