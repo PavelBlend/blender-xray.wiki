@@ -59,6 +59,51 @@ TODO
 TODO
 
 <br><br/>
+
+## Список файлов и папок
+TODO
+
+<br><br/>
+
+## Use Formats
+TODO
+
+<br><br/>
+
+## Import Motions
+TODO
+
+<br><br/>
+
+## Reverse Sort
+TODO
+
+<br><br/>
+
+## Ignore Extension
+TODO
+
+<br><br/>
+
+## Show Size
+TODO
+
+<br><br/>
+
+## Show Date
+TODO
+
+<br><br/>
+
+## Group by Extension
+TODO
+
+<br><br/>
+
+## Sort
+TODO
+
+<br><br/>
 <br><br/>
 <br><br/>
 <br><br/>
