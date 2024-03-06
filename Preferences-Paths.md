@@ -56,12 +56,12 @@
 <br><br/>
 
 ### Meshes Folder
-TODO
+Путь к папке с игровыми 3D объектами и анимациями. Обычно находится в `X-Ray SDK` в папке `gamedata\meshes`.
 
 <br><br/>
 
 ### Levels Folder
-TODO
+Путь к папке с игровыми уровнями. Обычно находится в `X-Ray SDK` в папке `gamedata\levels`.
 
 <br><br/>
 
