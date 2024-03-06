@@ -7,42 +7,43 @@
 <br><br/>
 
 # Категории
+Параметры в каждой категории указывают имена свойств из разных панелей:
 
 <br><br/>
 
 ## Object
-Указывает имена для параметров [X-Ray Engine: Object](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object) панели из блока `Object`.
+[X-Ray Engine: Object](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object) панель, блок `Object`.
 
 <br><br/>
 
 ## Mesh
-Указывает имена для параметров [X-Ray Engine: Mesh](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Mesh) панели.
+[X-Ray Engine: Mesh](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Mesh) панель.
 
 <br><br/>
 
 ## Material
-Указывает имена для параметров [X-Ray Engine: Material](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Material) панели из блока `Surface`.
+[X-Ray Engine: Material](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Material) панель, блок `Surface`.
 
 <br><br/>
 
 ## Bone
-Указывает имена для параметров [X-Ray Engine: Bone](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Bone) панели. Данная категория имеет подкатегории:
+[X-Ray Engine: Bone](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Bone) панель. Данная категория имеет подкатегории, которые указывают имена параметров разных свойств кости:
 
 <br><br/>
 
 ### Main
-Содержит имена параметров, которые указывают основные свойства кости.
+Основные свойства кости.
 
 ### Shape
-Содержит имена параметров, которые указывают свойства шейпов кости.
+Свойства шейпов кости.
 
 ### IK
-Содержит имена параметров, которые указывают свойства суставов и инверсной кинематики.
+Свойства суставов и инверсной кинематики.
 
 <br><br/>
 
 # Action
-Указывает имена для параметров [X-Ray Engine: Action](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action) панели.
+[X-Ray Engine: Action](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action) панель.
 
 <br><br/>
 <br><br/>
