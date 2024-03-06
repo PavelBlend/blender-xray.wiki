@@ -33,7 +33,7 @@ TODO
 <br><br/>
 
 ### Gamedata Folder
-TODO
+Путь, который должен ссылаться на `gamedata` папку (или на папку, которая указана в `$game_data$`, если `fs.ltx` был изменён). Данный путь используется только для автоматической установки параметров, которые расположены ниже. Пути автоматически устанавливаются, путём прибавления `Gamedata Folder` и заранее установленных значений. Значения устанавливаются следующим образом: `Textures Folder` - `textures`, `Meshes Folder` - `meshes`, `Levels Folder` - `levels`, `Game Materials File` - `gamemtl.xr`, `Engine Shaders File` - `shaders.xr`, `Compile Shaders File` - `shaders_xrlc.xr`, `Objects Folder` - `..rawdata\objects`, где `..` вначале `Objects Folder` означают перейти в пути на одну папку назад. То есть путь к `Objects Folder` будет выглядеть так: `c:\programs\xray_sdk\rawdata\objects\`, если `Gamedata Folder` имеет следующее значение: `c:\programs\xray_sdk\gamedata\`.
 
 <br><br/>
 
