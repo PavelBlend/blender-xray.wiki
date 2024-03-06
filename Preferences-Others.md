@@ -32,10 +32,10 @@ TODO
 ## Bone Shape Colors
 Параметры из этого блока указывают цвета шейпов и центров масс костей в окне `3D Viewport`. Чтобы шейпы и центры масс отображались, нужно включить параметры [Display Bone Shapes]() и [Display Bone Mass Centers]() у арматуры.
 
-- `Active Shape` - TODO.
-- `Selected Shape` - TODO.
-- `Unselected Shape` - TODO.
-- `Shape in Object Mode` - TODO.
+- `Active Shape` - цвет шейпа активной кости в `Pose Mode`.
+- `Selected Shape` - цвет шейпов выделенных костей в `Pose Mode`.
+- `Unselected Shape` - цвет шейпов не выделенных костей в `Pose Mode`.
+- `Shape in Object Mode` - цвет шейпов всех костей в `Object Mode`.
 
 <br><br/>
 <br><br/>
