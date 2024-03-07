@@ -68,46 +68,46 @@ TODO
 <br><br/>
 
 ## Use Formats
-TODO
+Указывает, какие форматы отображать в списке файлов: `*.object`, `*.ogf`, `*.dm`, `*details`.
 
 <br><br/>
 
 ## Import Motions
-TODO
+Импортировать анимации у `*.object` и `*.ogf` файлов.
 
 <br><br/>
 
 ## Reverse Sort
-TODO
+Изменить порядок сортировки файлов в списке.
 
 <br><br/>
 
 ## Ignore Extension
-TODO
+Игнорировать расширения файлов и отображать все файлы, а не только `*.object`, `*.ogf`, `*.dm`, `*.details`.
 
 <br><br/>
 
 ## Show Size
-TODO
+Отображать размер файлов в списке.
 
 <br><br/>
 
 ## Show Date
-TODO
+Отображать дату создания файлов в списке.
 
 <br><br/>
 
 ## Group by Extension
-TODO
+Если включён, то файлы в списке будут сгруппированы по расширению.
 
 <br><br/>
 
 ## Sort
-TODO
+Указывает тип сортировки.
 
-- `Name` - TODO.
-- `Size` - TODO.
-- `Date` - TODO.
+- `Name` - по имени в алфавитном порядке.
+- `Size` - по размеру файла.
+- `Date` - по дате создания файла.
 
 <br><br/>
 <br><br/>
