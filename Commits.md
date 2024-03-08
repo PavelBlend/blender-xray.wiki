@@ -6,8 +6,6 @@
 
 <br><br/>
 
-
-D:\mod\script\blender-xray-git-utils>generate_commits_list.py
 | Номер | Хэш | Дата | Время | Сообщение |
 |------:|-----|:----:|:-----:|-----------|
 |2695 | [fb58917](https://github.com/PavelBlend/blender-xray/commit/fb58917981b3154a802d8147f518e94291f9c60a) | 2024-03-04 | 20:54:51 | update readme: change release label color |
@@ -2687,46 +2685,4 @@ D:\mod\script\blender-xray-git-utils>generate_commits_list.py
 |  21 | [7dda248](https://github.com/PavelBlend/blender-xray/commit/7dda248b592a48a793e365d585edb4425c3afaed) | 2014-06-09 | 22:55:05 | fix [#6](https://github.com/PavelBlend/blender-xray/issues/6): import 'partitions' chunk |
 |  20 | [3b2f6ed](https://github.com/PavelBlend/blender-xray/commit/3b2f6ed072fc0726d0a833afe1627f60311b6d6f) | 2014-06-09 | 22:04:48 | fix [#5](https://github.com/PavelBlend/blender-xray/issues/5): import 'transform' chunk |
 |  19 | [c3b73a6](https://github.com/PavelBlend/blender-xray/commit/c3b73a62a825f330a07e492b5ce19b0d90e06449) | 2014-06-09 | 20:41:21 | add more 'unknown chunk' warnings |
-|  18 | [777a9fc](https://github.com/PavelBlend/blender-xray/commit/777a9fc8405c8e86996d15f82272f2f50e970f3e) | 2014-06-09 | 20:35:31 | fix [#4](https://github.com/PavelBlend/blender-xray/issues/4): import 'unsupported' properties |
-|  17 | [6e9debf](https://github.com/PavelBlend/blender-xray/commit/6e9debfa0cf1e3e4a185abcba705c09f936029ed) | 2014-06-09 | 20:34:33 | import 'motion_refs' properties |
-|  16 | [42a7e19](https://github.com/PavelBlend/blender-xray/commit/42a7e19f89453f38233c10a5d2832d6ee2e729ac) | 2014-06-08 | 23:12:08 | import 'bone' properties |
-|  15 | [4c92af4](https://github.com/PavelBlend/blender-xray/commit/4c92af4b11946ad863ef1b24763e4feeeceac9e9) | 2014-06-08 | 01:23:03 | import 'revision' properties |
-|  14 | [98afe23](https://github.com/PavelBlend/blender-xray/commit/98afe23ef34d0ebd35c525356e79640ce18f23e6) | 2014-06-08 | 01:13:25 | import 'surface' and 'mesh' properties |
-|  13 | [d9b390c](https://github.com/PavelBlend/blender-xray/commit/d9b390c1b12c43931cbaf012834a73e469c5e542) | 2014-06-07 | 23:47:41 | import 'flags', 'userdata' and 'lodref' properties |
-|  12 | [c5c6c58](https://github.com/PavelBlend/blender-xray/commit/c5c6c58b4b9a1450e99c299197ae8f487f6d2294) | 2014-06-07 | 21:59:27 | fix [#1](https://github.com/PavelBlend/blender-xray/issues/1): add bones support |
-|  11 | [59d83df](https://github.com/PavelBlend/blender-xray/commit/59d83df19c694182b1c2ee8be6bca9b4f5de1f5d) | 2014-06-07 | 21:56:44 | connect mesh to armature (using ARMATURE modifier) |
-|  10 | [526ba25](https://github.com/PavelBlend/blender-xray/commit/526ba25cec7f4f69df77ab7b5a8f564ba05a133c) | 2014-06-07 | 21:31:52 | import armature |
-|   9 | [1ab6692](https://github.com/PavelBlend/blender-xray/commit/1ab6692f8ccad40149fd07fcf0fca8d9fe9360ac) | 2014-06-07 | 16:09:15 | import vertex weights |
-|   8 | [3408a64](https://github.com/PavelBlend/blender-xray/commit/3408a647a106798172909f2e54d4ce9f9b893db2) | 2014-06-04 | 01:11:25 | add README and LICENSE |
-|   7 | [25d2329](https://github.com/PavelBlend/blender-xray/commit/25d2329d736a7a430e1b44511fc4b7107c040d11) | 2014-06-03 | 23:48:59 | add plugin preferences panel |
-|   6 | [c0561c5](https://github.com/PavelBlend/blender-xray/commit/c0561c5b61491d9d0b37d36bd94ef0fa281a82b5) | 2014-06-03 | 00:06:40 | fix mirrored models |
-|   5 | [450b976](https://github.com/PavelBlend/blender-xray/commit/450b976ee59c23de80d7fffa369bc2278d156414) | 2014-06-02 | 22:18:18 | import textures |
-|   4 | [67c1eb1](https://github.com/PavelBlend/blender-xray/commit/67c1eb19900a0c7c1b49ed1b29afc77213bad95c) | 2014-06-01 | 23:12:39 | smoothing groups support |
-|   3 | [cf21308](https://github.com/PavelBlend/blender-xray/commit/cf2130832c53641fd4bc82a77860aa31aaffb212) | 2014-05-31 | 22:38:39 | import meshes as separate surfaces |
-|   2 | [a48b600](https://github.com/PavelBlend/blender-xray/commit/a48b600b121c8cbba218885d573f07e28ac23330) | 2014-05-31 | 22:31:29 | added ImportContext |
-|   1 | [21b79fa](https://github.com/PavelBlend/blender-xray/commit/21b79fa7dc447059ba1b244b3ac23efc3aca6b81) | 2014-05-29 | 23:06:13 | basic meshes import |
-
-<br><br/>
-<br><br/>
-<br><br/>
-<br><br/>
-<br><br/>
-<br><br/>
-<br><br/>
-<br><br/>
-<br><br/>
-<br><br/>
-<br><br/>
-<br><br/>
-<br><br/>
-<br><br/>
-<br><br/>
-<br><br/>
-<br><br/>
-<br><br/>
-<br><br/>
-<br><br/>
-<br><br/>
-<br><br/>
-<br><br/>
-<br><br/>
+|  18 | [777a9fc](https://github.com/PavelBlend/blender-xray/commit/777a9fc8405c8e86996d15f82272f2f50e970f3e) | 
