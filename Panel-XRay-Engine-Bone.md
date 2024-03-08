@@ -152,6 +152,16 @@ TODO
 TODO
 
 <br><br/>
+
+## Edit Shape
+TODO
+
+<br><br/>
+
+# Edit Center
+TODO
+
+<br><br/>
 <br><br/>
 <br><br/>
 <br><br/>
