@@ -1,14 +1,20 @@
 
 <br><br/>
+<br><br/>
+<br><br/>
 
 ## Описание
 На этой странице описана панель `X-Ray Engine: Bone`. TODO
 
 <br><br/>
+<br><br/>
+<br><br/>
 
 ## Расположение
 TODO
 
+<br><br/>
+<br><br/>
 <br><br/>
 
 ## Параметры
@@ -136,6 +142,13 @@ TODO
 <br><br/>
 
 ### Center of Mass
+TODO
+
+<br><br/>
+<br><br/>
+<br><br/>
+
+# Операторы
 TODO
 
 <br><br/>
