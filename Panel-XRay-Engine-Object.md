@@ -185,7 +185,6 @@ TODO
 <br><br/>
 
 # Операторы из блока `Details`
-TODO
 
 <br><br/>
 
@@ -197,7 +196,6 @@ TODO
 <br><br/>
 
 # Параметры из блока `Level`
-TODO
 
 <br><br/>
 
