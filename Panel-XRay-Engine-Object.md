@@ -105,6 +105,8 @@ TODO
 TODO
 
 <br><br/>
+<br><br/>
+<br><br/>
 
 # Параметры из блока `Details`
 
@@ -179,6 +181,8 @@ TODO
 TODO
 
 <br><br/>
+<br><br/>
+<br><br/>
 
 # Операторы из блока `Details`
 TODO
@@ -188,6 +192,8 @@ TODO
 ## Pack Details Images
 TODO
 
+<br><br/>
+<br><br/>
 <br><br/>
 
 # Параметры из блока `Level`
