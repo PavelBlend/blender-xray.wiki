@@ -34,7 +34,7 @@
 <br><br/>
 
 #### Material has incorrect image node type (Environment Texture)
-TODO
+Возникает при экспорте, если материал имеет ноду `Environment Texture`, вместо `Image Texture`. Экспорт завершится успешно. Данное предупреждение оповещает пользователя, если по ошибке была добавлена эта нода.
 
 <br><br/>
 
