@@ -78,26 +78,6 @@ TODO
 
 <br><br/>
 
-#### Info
-TODO
-
-<br><br/>
-
-#### Ready
-TODO
-
-<br><br/>
-
-#### Imported
-TODO
-
-<br><br/>
-
-#### Changed
-TODO
-
-<br><br/>
-
 #### File name contains more than one dot. The file has been renamed
 TODO
 
@@ -378,21 +358,6 @@ TODO
 
 <br><br/>
 
-#### Loading animations from .skls file
-TODO
-
-<br><br/>
-
-#### Done: animation(s)
-TODO
-
-<br><br/>
-
-#### Imported animation(s)
-TODO
-
-<br><br/>
-
 #### Active armature has no bones
 TODO
 
@@ -414,11 +379,6 @@ TODO
 <br><br/>
 
 #### Selected objects with invalid faces
-TODO
-
-<br><br/>
-
-#### Added animations
 TODO
 
 <br><br/>
