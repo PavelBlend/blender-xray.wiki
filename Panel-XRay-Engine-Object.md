@@ -117,7 +117,7 @@
 <br><br/>
 
 ## Load Active Motion Refs
-TODO
+Если включён, то выбранный `motion reference` добавится в [Motions Browser](https://github.com/PavelBlend/blender-xray/wiki/Panel-Motions-Browser). Параметр `Format` указывает какой формат анимаций использовать: `*.skls` или `*.omf`. Файл с анимациями должен находится в папке [Objects Folder](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Paths#objects-folder) или [Meshes Folder](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Paths#meshes-folder), которые задаются в настройках аддона.
 
 <br><br/>
 
