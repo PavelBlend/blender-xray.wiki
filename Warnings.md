@@ -24,12 +24,12 @@
 <br><br/>
 
 #### No objects folder specified in addon settings
-TODO
+Возникает, если папка `Objects Folder` в настройках аддона не указана и оператор использует её. Обычно эта папка используется для вычисления [Export Path](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#export-path).
 
 <br><br/>
 
 #### No meshes folder specified in addon settings
-TODO
+Возникает, если папка `Meshes Folder` в настройках аддона не указана и оператор использует её. Обычно эта папка используется для вычисления [Export Path](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#export-path).
 
 <br><br/>
 
