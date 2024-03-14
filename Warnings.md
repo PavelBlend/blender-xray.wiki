@@ -9,7 +9,7 @@
 <br><br/>
 
 #### The full log was stored in the Text Editor in a text file
-TODO
+Возникает, если во время импорта/экспорта появилась ошибка или предупреждение. Оповещает пользователя о создании файла лога с подробной информацией, который можно открыть в окне `Text Editor`. Подробнее о логе: [Log](https://github.com/PavelBlend/blender-xray/wiki/Log).
 
 <br><br/>
 
