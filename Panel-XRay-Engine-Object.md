@@ -338,7 +338,7 @@ TODO
 <br><br/>
 
 ## Falloff
-TODO
+Спад.
 
 <br><br/>
 
