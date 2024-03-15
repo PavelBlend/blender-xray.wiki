@@ -53,11 +53,6 @@
 
 <br><br/>
 
-#### Material has more than one texture
-TODO
-
-<br><br/>
-
 #### Material has more than one texture. Shader texture exported
 TODO
 
