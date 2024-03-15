@@ -54,17 +54,17 @@
 <br><br/>
 
 #### Material has more than one texture. Shader texture exported
-TODO
+Материал имеет больше одной ноды `Image Texture`. При экспорте будет использовано изображение, которое подключено к шейдерной ноде материала.
 
 <br><br/>
 
 #### Material has more than one texture. Active texture exported
-TODO
+Материал имеет больше одной ноды `Image Texture`. При экспорте будет использована активная нода `Image Texture`.
 
 <br><br/>
 
 #### Material has more than one texture. Selected texture exported
-TODO
+Материал имеет больше одной ноды `Image Texture`. При экспорте будет использована выделенная нода `Image Texture`.
 
 <br><br/>
 
