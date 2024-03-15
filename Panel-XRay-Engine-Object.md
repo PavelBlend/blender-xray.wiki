@@ -343,17 +343,17 @@ TODO
 <br><br/>
 
 ## Constant Attenuation
-TODO
+Константное затухание света.
 
 <br><br/>
 
 ## Linear Attenuation
-TODO
+Линейное затухание света.
 
 <br><br/>
 
 ## Quadratic Attenuation
-TODO
+Квадратичное затухание света.
 
 <br><br/>
 
