@@ -74,22 +74,7 @@
 <br><br/>
 
 #### Object has more than one UV-map. Active UV-map exported
-TODO
-
-<br><br/>
-
-#### More than one operator is assigned to
-TODO
-
-<br><br/>
-
-#### New update of blender-xray addon is available
-TODO
-
-<br><br/>
-
-#### No new updates for blender-xray addon
-TODO
+Меш объект имеет больше одной `UV`-карты. Будет экспортирована активная `UV`-карта.
 
 <br><br/>
 
@@ -139,11 +124,6 @@ TODO
 <br><br/>
 
 #### Bone name has been saved without uppercase characters
-TODO
-
-<br><br/>
-
-#### Bone edited with a different version of this addon
 TODO
 
 <br><br/>
