@@ -43,13 +43,8 @@
 
 <br><br/>
 
-#### Image has an invalid path
-TODO
-
-<br><br/>
-
 #### No file selected
-TODO
+Возникает, если при импорте в браузере файлов не было выделено ни одного файла.
 
 <br><br/>
 
