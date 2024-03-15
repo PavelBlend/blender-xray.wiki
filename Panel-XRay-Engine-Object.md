@@ -358,12 +358,12 @@ TODO
 <br><br/>
 
 ## Inner Angle Theta
-TODO
+Внутренний угол конуса прожектора.
 
 <br><br/>
 
 ## Outer Angle Phi
-TODO
+Внешний угол конуса прожектора.
 
 <br><br/>
 <br><br/>
