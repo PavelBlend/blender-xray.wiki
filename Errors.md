@@ -29,7 +29,7 @@ TODO
 <br><br/>
 
 #### Material has more the one image
-TODO
+Материал имеет больше одной ноды `Image Texture` и невозможно вычислить нужное изображение.
 
 <br><br/>
 
