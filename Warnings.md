@@ -88,11 +88,6 @@
 
 <br><br/>
 
-#### Unsupported shapes are found, and will be replaced
-TODO
-
-<br><br/>
-
 #### BONES file does not have boneparts
 TODO
 
