@@ -89,17 +89,17 @@
 <br><br/>
 
 #### BONES file does not have boneparts
-TODO
+Возникает при импорте `*.bones`, когда файл не содержит boneparts.
 
 <br><br/>
 
 #### Partition contains missing bone
-TODO
+Возникает при импорте `*.bones`, когда bonepart содержит кости, которых нет в арматуре, для которой производится импорт.
 
 <br><br/>
 
 #### Armature object has no bone
-TODO
+Возникает при импорте `*.bones`, когда импортированный файл имеет параметры кости, которой нет в арматуре, для которой производится импорт.
 
 <br><br/>
 
