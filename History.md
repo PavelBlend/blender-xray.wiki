@@ -141,6 +141,7 @@
 | [v2.37.0](https://github.com/PavelBlend/blender-xray/releases/tag/v2.37.0)       | 2024-01-31 | OGF 3-4 Links                  |
 | [v2.38.0](https://github.com/PavelBlend/blender-xray/releases/tag/v2.38.0)       | 2024-02-23 | Auto Check Update              |
 | [v2.38.1](https://github.com/PavelBlend/blender-xray/releases/tag/v2.38.1)       | 2024-03-03 | -                              |
+| [v2.38.2](https://github.com/PavelBlend/blender-xray/releases/tag/v2.38.2)       | 2024-03-19 | -                              |
 
 <br><br>
 <br><br>
