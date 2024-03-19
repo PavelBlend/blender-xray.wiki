@@ -11,7 +11,7 @@
 <br><br>
 
 ## О вики
-Данная вики описывает аддон версии [2.38.1](https://github.com/PavelBlend/blender-xray/releases/tag/v2.38.1).
+Данная вики описывает аддон версии [2.38.2](https://github.com/PavelBlend/blender-xray/releases/tag/v2.38.2).
 
 <br><br>
 
