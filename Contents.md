@@ -25,8 +25,7 @@
         - Batch Tools
         - Custom Properties
         - Edit Helper
-        - Import
-        - Export
+        - Import/Export
         - Motions Browser
         - OMF Editor
         - Props Tools
