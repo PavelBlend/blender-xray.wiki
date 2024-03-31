@@ -41,6 +41,7 @@
 - [Material]()
 - [Length]()
 - [Shape Type]()
+- [Shape ID]() (если `Shape Type` установлен на `Custom`)
 - [No Pickable]()
 - [No Physics]()
 - [Remove After Break]()
@@ -117,6 +118,7 @@
 Параметры костей из панели [X-Ray Engine: Bone](): 
 - [Material]()
 - [Shape Type]()
+- [Shape ID]() (если `Shape Type` установлен на `Custom`)
 - [No Pickable]()
 - [No Physics]()
 - [Remove After Break]()
