@@ -55,6 +55,10 @@
 
 ![scene_selection_objects_folder](https://github.com/PavelBlend/blender-xray/assets/7983249/2141f2b1-1884-479d-90b0-a041c538892a)
 
+<br><br>
+
+<a name="addon-settings">**Параметр Export Path**</a>  
+
 Если аддон настроен, то все импортированные в `blender` объекты будут иметь параметр `Export Path`:
 
 ![010](https://github.com/PavelBlend/blender-xray/assets/7983249/0ef4f6cd-37e0-4d69-aa7a-06979fddec05)
