@@ -120,16 +120,16 @@
 ## Поведение операторов импорта/экспорта
 Если запустить оператор импорта/экспорта, то в файловом браузере блендера, аддон откроет определённую папку, которая указана в настройках аддона (если пути к папкам настроены). Для разных форматов открываются разные папки:
 
-- `*.object` - [Objects Folder]().
+- `*.object` - [Objects Folder](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Paths#objects-folder).
 - `*.skl`/`*.skls` - не используется.
-- `*.ogf` - [Meshes Folder]().
-- `*.omf` - [Meshes Folder]().
-- `*.anm` - [Gamedata Folder]().
+- `*.ogf` - [Meshes Folder](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Paths#meshes-folder).
+- `*.omf` - [Meshes Folder](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Paths#meshes-folder).
+- `*.anm` - [Gamedata Folder](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Paths#gamedata-folder).
 - `*.bones` - не используется.
-- `*.dm` - [Meshes Folder]().
-- `*.details` - [Levels Folder]().
+- `*.dm` - [Meshes Folder](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Paths#meshes-folder).
+- `*.details` - [Levels Folder](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Paths#levels-folder).
 - `*.level` - не используется.
-- `level` - [Levels Folder]().
+- `level` - [Levels Folder](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Paths#levels-folder).
 - `*.part` - не используется.
 - `*.group` - не используется.
 - `*.err` - не используется.
