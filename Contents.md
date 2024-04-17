@@ -42,14 +42,14 @@
         - [X-Ray Engine: Material](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Material)
         - [X-Ray Engine: Mesh](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Mesh)
         - [X-Ray Engine: Object](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object)
-- Настройки
-    - Paths
-    - Defaults
-    - Formats
-    - Keymap
-    - Custom Props
-    - Others
-    - Предустановки
+- [Настройки](https://github.com/PavelBlend/blender-xray/wiki/Preferences)
+    - [Paths](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Paths)
+    - [Defaults](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Defaults)
+    - [Formats](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Formats)
+    - [Keymap](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Keymap)
+    - [Custom Props](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Custom-Props)
+    - [Others](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Others)
+    - [Предустановки](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Presets)
 - Редактирование Форм Костей
 - Редактирование Bone Parts
 - Импорт Scene Selection
