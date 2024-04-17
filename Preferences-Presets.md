@@ -2,9 +2,10 @@
 <br><br/>
 
 ## Описание
-Настройки аддона имеют пресеты, работа с которыми аналогична работе со [стандартными пресетами](https://docs.blender.org/manual/en/3.6/interface/window_system/tabs_panels.html#presets) блендера. Список пресетов находится вверху и по-умолчанию имеет текст `Settings Presets`. Файлы с настройками пресетов сохраняются в папку:
 
-`C:\Users\USER\AppData\Roaming\Blender Foundation\Blender\VERSION\scripts\presets\io_scene_xray\preferences`
+Предустановки настроек аддона. Предназначены для сохранения настроек, с возможностью переключения между ними. Работа с пресетами аддона аналогична работе со [стандартными пресетами](https://docs.blender.org/manual/en/3.6/interface/window_system/tabs_panels.html#presets) блендера. Список пресетов находится вверху и по-умолчанию имеет текст `Settings Presets`. Для создания новой предустановки, в первую очередь нужно настроить параметры аддона, после чего нажать на кнопку справа с изображённым плюсом. В появившемся окне указать имя предустановки и нажать кнопку `OK`. Для удаления предустановки, нужно её выбрать из списка и нажать на кнопку с изображённым минусом. Файлы предустановки сохраняются в следующую папку (для `windows`):
+
+`C:\Users\<USER_NAME>\AppData\Roaming\Blender Foundation\Blender\<BLENDER-VERSION>\scripts\presets\io_scene_xray\preferences\`.
 
 <br><br/>
 <br><br/>
