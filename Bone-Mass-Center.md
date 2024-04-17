@@ -16,7 +16,7 @@
 
 <br><br/>
 
-## Применить центра масс
+## Применить центр масс
 Чтобы подтвердить позицию центра масс, нужно в панели [X-Ray Engine: Edit Helper](https://github.com/PavelBlend/blender-xray/wiki/Panel-Edit-Helper), в окне `Properties`, во вкладке `Object` нажать кнопку [Apply Center](https://github.com/PavelBlend/blender-xray/wiki/Panel-Edit-Helper#apply-center).
 
 <br><br/>
