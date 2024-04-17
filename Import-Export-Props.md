@@ -102,7 +102,7 @@
 <br><br/>
 
 ### Use Export Paths 
-При экспорте использовать параметр [Export Path]() у экспортируемых объектов, прибавляя его к пути папки экспорта.
+При экспорте использовать параметр [Export Path](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#export-path) у экспортируемых объектов, прибавляя его к пути папки экспорта.
 
 <br><br/>
 <br><br/>
