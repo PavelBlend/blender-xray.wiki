@@ -42,6 +42,18 @@
 | igelbox      | [Настройка и экспорт объекта в ogf](https://youtu.be/dXaG51wC9Ts)  | [0.2.1](https://github.com/PavelBlend/blender-xray/releases/tag/v0.2.1)                 | [2.77](https://download.blender.org/release/Blender2.77/) |
 
 <br><br>
+
+## Похожие аддоны
+Для `blender` есть другие аддоны, для работы с `X-Ray Engine` форматами. Все они устарели и не поддерживаются. Ссылки для ознакомления:
+
+| Название                     | Автор       | Ссылка                                                                                     |
+|------------------------------|-------------|--------------------------------------------------------------------------------------------|
+| S.T.A.L.K.E.R. Tools (2019)  | Pavel_Blend | [blender_stalker_tools_addon](https://github.com/PavelBlend/blender_stalker_tools_addon)   |
+| S.T.A.L.K.E.R. Tools (2015)  | Pavel_Blend | [stalker_tools](https://github.com/PavelBlend/stalker_tools)                               |
+| Import S.T.A.L.K.E.R. Object | Pavel_Blend | [blender_stalker_object_addon](https://github.com/PavelBlend/blender_stalker_object_addon) |
+| OGF Tools                    | igelbox     | [blender-ogf](https://github.com/igelbox/blender-ogf)                                      |
+
+<br><br>
 <br><br>
 <br><br>
 <br><br>
