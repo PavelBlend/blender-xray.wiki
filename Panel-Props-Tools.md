@@ -70,14 +70,14 @@
 <br><br/>
 
 #### Type
-Значение для параметра [Type]() из панели `X-Ray Engine: Object`.
+Значение для параметра [Type](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#type) из панели `X-Ray Engine: Object`.
 
 <br><br/>
 <br><br/>
 <br><br/>
 
 ## Change HQ Export
-Изменяет объектам значение параметра [HQ Export]() из панели `X-Ray Engine: Object`.
+Изменяет объектам значение параметра [HQ Export](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#hq-export) из панели `X-Ray Engine: Object`.
 
 <br><br/>
 
@@ -91,14 +91,14 @@
 <br><br/>
 
 #### HQ Export
-Значение для параметра [HQ Export]() из панели `X-Ray Engine: Object`.
+Значение для параметра [HQ Export](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#hq-export) из панели `X-Ray Engine: Object`.
 
 <br><br/>
 <br><br/>
 <br><br/>
 
 ## Change Userdata
-Изменяет объектам значение параметра [User Data]() из панели `X-Ray Engine: Object`.
+Изменяет объектам значение параметра [User Data](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#user-data) из панели `X-Ray Engine: Object`.
 
 <br><br/>
 
@@ -129,7 +129,7 @@
 <br><br/>
 
 ## Change LOD Reference
-Изменяет объектам значение параметра [LOD Reference]() из панели `X-Ray Engine: Object`.
+Изменяет объектам значение параметра [LOD Reference](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#lod-reference) из панели `X-Ray Engine: Object`.
 
 <br><br/>
 
@@ -160,7 +160,7 @@
 <br><br/>
 
 ## Change Motion References
-Изменяет объектам элементы из списка [Motion Refs]() из панели `X-Ray Engine: Object`. Чтобы установить несколько элементов в список, нужно использовать режим `Text` и указать текстовый блок данных, в котором каждый `Motion Reference` будет напечатан на отдельной строке.
+Изменяет объектам элементы из списка [Motion Refs](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#motion-refs) из панели `X-Ray Engine: Object`. Чтобы установить несколько элементов в список, нужно использовать режим `Text` и указать текстовый блок данных, в котором каждый `Motion Reference` будет напечатан на отдельной строке.
 
 <br><br/>
 
