@@ -56,7 +56,7 @@
 <br><br/>
 
 ## Change Object Type
-Изменяет тип объекта. Тип устанавливается в параметре [Type]() из панели `X-Ray Engine: Object`.
+Изменяет тип объекта. Тип устанавливается в параметре [Type](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#type) из панели `X-Ray Engine: Object`.
 
 <br><br/>
 
