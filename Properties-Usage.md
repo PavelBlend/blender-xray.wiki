@@ -7,7 +7,7 @@
 <br><br/>
 
 ## *.object
-Параметры объекта из панели [X-Ray Engine: Object]()  блок `Object`:  
+Параметры объекта из панели [X-Ray Engine: Object](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object)  блок `Object`:  
 - [Type]()  
     - [Static]()
     - [Dynamic]()
@@ -26,18 +26,18 @@
 - [Revision > Moder Name]()  
 - [Revision > Modified Time]()  
 
-Параметры меша из панели [X-Ray Engine: Mesh]():  
-- [Visible]()
-- [Locked]()
-- [SGMask]() (Используется только во время импорта. Во время экспорта не используется)
+Параметры меша из панели [X-Ray Engine: Mesh](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Mesh):  
+- [Visible](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Mesh#visible)
+- [Locked](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Mesh#locked)
+- [Smoothing Groups Mask](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Mesh#smoothing-groups-mask) (Используется только во время импорта. Во время экспорта не используется)
 
-Параметры материала из панели [X-Ray Engine: Material](): 
-- [Shader]()
-- [Compile]()
-- [Material]()
-- [Two Sided]()
+Параметры материала из панели [X-Ray Engine: Material](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Material): 
+- [Shader](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Material#shader)
+- [Compile](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Material#compile)
+- [Material](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Material#material)
+- [Two Sided](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Material#two-sided)
 
-Параметры костей из панели [X-Ray Engine: Bone](): 
+Параметры костей из панели [X-Ray Engine: Bone](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Bone): 
 - [Material]()
 - [Length]()
 - [Shape Type]()
@@ -62,47 +62,47 @@
 - [Mass]()
 - [Center of Mass]()
 
-Параметры анимаций из панели [X-Ray Engine: Action](): 
-- [FPS]()
-- [Speed]()
-- [Accrue]()
-- [Falloff]()
-- [Type FX]()
-- [Start Bone]()
-- [Power]()
-- [Bone Part]()
-- [Stop]()
-- [No Mix]()
-- [Sync]()
-- [Foot Steps]()
-- [Move XForm]()
-- [Idle]()
-- [Weapon Bone]()
+Параметры анимаций из панели [X-Ray Engine: Action](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action): 
+- [FPS](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#fps)
+- [Speed](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#speed)
+- [Accrue](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#falloff)
+- [Falloff](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#falloff)
+- [Type FX](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#type-fx)
+- [Start Bone](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#start-bone)
+- [Power](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#power)
+- [Bone Part](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#bone-part)
+- [Stop](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#stop)
+- [No Mix](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#no-mix)
+- [Sync](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#sync)
+- [Foot Steps](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#foot-steps)
+- [Move XForm](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#move-xform)
+- [Idle](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#idle)
+- [Weapon Bone](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#weapon-bone)
 
 <br><br/>
 
 ## *.skl / *.skls
-Параметры анимаций из панели [X-Ray Engine: Action](): 
-- [FPS]()
-- [Speed]()
-- [Accrue]()
-- [Falloff]()
-- [Type FX]()
-- [Start Bone]()
-- [Power]()
-- [Bone Part]()
-- [Stop]()
-- [No Mix]()
-- [Sync]()
-- [Foot Steps]()
-- [Move XForm]()
-- [Idle]()
-- [Weapon Bone]()
+Параметры анимаций из панели [X-Ray Engine: Action](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action): 
+- [FPS](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#fps)
+- [Speed](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#speed)
+- [Accrue](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#falloff)
+- [Falloff](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#falloff)
+- [Type FX](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#type-fx)
+- [Start Bone](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#start-bone)
+- [Power](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#power)
+- [Bone Part](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#bone-part)
+- [Stop](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#stop)
+- [No Mix](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#no-mix)
+- [Sync](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#sync)
+- [Foot Steps](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#foot-steps)
+- [Move XForm](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#move-xform)
+- [Idle](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#idle)
+- [Weapon Bone](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#weapon-bone)
 
 <br><br/>
 
 ## *.ogf
-Параметры объекта из панели [X-Ray Engine: Object]()  блок `Object`:  
+Параметры объекта из панели [X-Ray Engine: Object](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object)  блок `Object`:  
 - [LOD Reference]()  
 - [User Data]()  
 - [Анимации из списка Motions]()  
@@ -112,10 +112,10 @@
 - [Revision > Moder Name]()  
 - [Revision > Modified Time]()  
 
-Параметры материала из панели [X-Ray Engine: Material](): 
-- [Shader]()
+Параметры материала из панели [X-Ray Engine: Material](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Material): 
+- [Shader](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Material#shader)
 
-Параметры костей из панели [X-Ray Engine: Bone](): 
+Параметры костей из панели [X-Ray Engine: Bone](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Bone): 
 - [Material]()
 - [Shape Type]()
 - [Shape ID]() (если `Shape Type` установлен на `Custom`)
@@ -139,53 +139,53 @@
 - [Mass]()
 - [Center of Mass]()
 
-Параметры анимаций из панели [X-Ray Engine: Action](): 
-- [FPS]()
-- [Speed]()
-- [Accrue]()
-- [Falloff]()
-- [Type FX]()
-- [Start Bone]()
-- [Power]()
-- [Bone Part]()
-- [Stop]()
-- [No Mix]()
-- [Sync]()
-- [Foot Steps]()
-- [Move XForm]()
-- [Idle]()
-- [Weapon Bone]()
+Параметры анимаций из панели [X-Ray Engine: Action](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action): 
+- [FPS](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#fps)
+- [Speed](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#speed)
+- [Accrue](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#falloff)
+- [Falloff](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#falloff)
+- [Type FX](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#type-fx)
+- [Start Bone](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#start-bone)
+- [Power](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#power)
+- [Bone Part](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#bone-part)
+- [Stop](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#stop)
+- [No Mix](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#no-mix)
+- [Sync](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#sync)
+- [Foot Steps](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#foot-steps)
+- [Move XForm](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#move-xform)
+- [Idle](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#idle)
+- [Weapon Bone](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#weapon-bone)
 
 <br><br/>
 
 ## *.omf
-Параметры анимаций из панели [X-Ray Engine: Action](): 
-- [FPS]()
-- [Speed]()
-- [Accrue]()
-- [Falloff]()
-- [Type FX]()
-- [Start Bone]()
-- [Power]()
-- [Bone Part]()
-- [Stop]()
-- [No Mix]()
-- [Sync]()
-- [Foot Steps]()
-- [Move XForm]()
-- [Idle]()
-- [Weapon Bone]()
+Параметры анимаций из панели [X-Ray Engine: Action](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action): 
+- [FPS](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#fps)
+- [Speed](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#speed)
+- [Accrue](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#falloff)
+- [Falloff](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#falloff)
+- [Type FX](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#type-fx)
+- [Start Bone](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#start-bone)
+- [Power](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#power)
+- [Bone Part](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#bone-part)
+- [Stop](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#stop)
+- [No Mix](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#no-mix)
+- [Sync](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#sync)
+- [Foot Steps](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#foot-steps)
+- [Move XForm](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#move-xform)
+- [Idle](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#idle)
+- [Weapon Bone](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#weapon-bone)
 
 <br><br/>
 
 ## *.anm
-Параметры анимаций из панели [X-Ray Engine: Action](): 
-- [FPS]()
+Параметры анимаций из панели [X-Ray Engine: Action](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action): 
+- [FPS](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#fps)
 
 <br><br/>
 
 ## *.bones
-Параметры костей из панели [X-Ray Engine: Bone](): 
+Параметры костей из панели [X-Ray Engine: Bone](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Bone): 
 - [Material]()
 - [Shape Type]()
 - [Shape ID]() (если `Shape Type` установлен на `Custom`)
@@ -212,60 +212,60 @@
 <br><br/>
 
 ## *.dm
-Параметры объекта из панели [X-Ray Engine: Object]()  блок `Details`:  
-- [No Waving]()
-- [Min Scale]()
-- [Max Scale]()
+Параметры объекта из панели [X-Ray Engine: Object](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object)  блок `Details`:  
+- [No Waving](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#no-waving)
+- [Min Scale](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#min-scale)
+- [Max Scale](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#max-scale)
 
-Параметры материала из панели [X-Ray Engine: Material](): 
-- [Shader]()
+Параметры материала из панели [X-Ray Engine: Material](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Material): 
+- [Shader](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Material#shader)
 
 <br><br/>
 
 ## *.details
-Параметры объекта из панели [X-Ray Engine: Object]() блок `Details`:  
-- [No Waving]()
-- [Min Scale]()
-- [Max Scale]()
-- [Detail Index]()
+Параметры объекта из панели [X-Ray Engine: Object](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object) блок `Details`:  
+- [No Waving](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#no-waving)
+- [Min Scale](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#min-scale)
+- [Max Scale](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#max-scale)
+- [Detail Index](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#detail-index)
 
-Параметры материала из панели [X-Ray Engine: Material](): 
-- [Shader]()
+Параметры материала из панели [X-Ray Engine: Material](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Material): 
+- [Shader](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Material#shader)
 
 <br><br/>
 
 ## level
-Параметры объекта из панели [X-Ray Engine: Object]() блок `Level`:  
-- [Visual Type]()
-- [Color Scale: Light/Hemi/Sun]()
-- [Color Bias: Light/Hemi/Sun]()
-- [Sector Front]()
-- [Sector Back]()
-- [Controller]()
-- [Light Type]()
-- [Diffuse]()
-- [Specular]()
-- [Ambient]()
-- [Cutoff Range]()
-- [Falloff]()
-- [Constant Attenuation]()
-- [Linear Attenuation]()
-- [Quadratic Attenuation]()
-- [Inner Angle Theta]()
-- [Outer Angle Phi]()
+Параметры объекта из панели [X-Ray Engine: Object](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object) блок `Level`:  
+- [Visual Type](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#type-1)
+- [Color Scale: Light/Hemi/Sun](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#color-scale-light-hemi-sun)
+- [Color Bias: Light/Hemi/Sun](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#color-bias-light-hemi-sun)
+- [Sector Front](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#sector-front)
+- [Sector Back](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#sector-back)
+- [Controller](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#controller)
+- [Light Type](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#light-type)
+- [Diffuse](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#diffuse)
+- [Specular](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#specular)
+- [Ambient](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#ambient)
+- [Cutoff Range](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#cutoff-range)
+- [Falloff](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#falloff)
+- [Constant Attenuation](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#constant-attenuation)
+- [Linear Attenuation](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#linear-attenuation)
+- [Quadratic Attenuation](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#quadratic-attenuation)
+- [Inner Angle Theta](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#inner-angle-theta)
+- [Outer Angle Phi](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#outer-angle-phi)
 
-Параметры материала из панели [X-Ray Engine: Material](): 
-- [Shader]()
-- [Material]()
-- [Texture UV]()
-- [Light Map UV]()
-- [Light Map 1]()
-- [Light Map 2]()
-- [Light]()
-- [Sun]()
-- [Hemi]()
-- [Suppress Shadows]()
-- [Suppress Wallmarks]()
+Параметры материала из панели [X-Ray Engine: Material](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Material): 
+- [Shader](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Material#shader)
+- [Material](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Material#material)
+- [Texture UV](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Material#texture-uv)
+- [Light Map UV](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Material#light-map-uv)
+- [Light Map 1](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Material#light-map-1)
+- [Light Map 2](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Material#light-map-2)
+- [Light](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Material#light)
+- [Sun](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Material#sun)
+- [Hemi](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Material#hemi)
+- [Suppress Shadows](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Material#suppress-shadows)
+- [Suppress Wallmarks](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Material#suppress-wallmarks)
 
 <br><br/>
 <br><br/>
