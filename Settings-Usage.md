@@ -17,64 +17,64 @@
 <br><br/>
 
 ### *.object
-[Paths > Textures Folder]()
+[Paths > Textures Folder](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Paths#textures-folder)
 
-[Paths > Objects Folder]()
+[Paths > Objects Folder](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Paths#objects-folder)
 
-[Others > Custom Owner Name]()
+[Others > Custom Owner Name](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Others#custom-owner-name)
 
-[Others > Use *.object Split Normals]()
+[Others > Use *.object Split Normals](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Others#use-object-split-normals)
 
 <br><br/>
 
 ### *.ogf
-[Paths > Textures Folder]()
+[Paths > Textures Folder](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Paths#textures-folder)
 
-[Paths > Meshes Folder]()
+[Paths > Meshes Folder](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Paths#meshes-folder)
 
-[Others > Custom Owner Name]()
+[Others > Custom Owner Name](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Others#custom-owner-name)
 
 <br><br/>
 
 ### *.dm
-[Paths > Textures Folder]()
+[Paths > Textures Folder](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Paths#textures-folder)
 
 <br><br/>
 
 ### *.details
-[Paths > Textures Folder]()
+[Paths > Textures Folder](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Paths#textures-folder)
 
-[Paths > Levels Folder]()
+[Paths > Levels Folder](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Paths#levels-folder)
 
 <br><br/>
 
 ### *.level
-[Paths > Textures Folder]()
+[Paths > Textures Folder](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Paths#textures-folder)
 
-[Paths > Objects Folder]()
+[Paths > Objects Folder](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Paths#objects-folder)
 
 <br><br/>
 
 ### level
-[Paths > Textures Folder]()
+[Paths > Textures Folder](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Paths#textures-folder)
 
-[Paths > Levels Folder]()
+[Paths > Levels Folder](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Paths#levels-folder)
 
 <br><br/>
 
 ### *.part
-[Paths > Textures Folder]()
+[Paths > Textures Folder](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Paths#textures-folder)
 
-[Paths > Objects Folder]()
+[Paths > Objects Folder](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Paths#objects-folder)
 
-[Others > Custom Owner Name]()
+[Others > Custom Owner Name](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Others#custom-owner-name)
 
 <br><br/>
 
 ### *.group
-[Paths > Textures Folder]()
+[Paths > Textures Folder](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Paths#textures-folder)
 
-[Paths > Objects Folder]()
+[Paths > Objects Folder](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Paths#objects-folder)
 
 <br><br/>
 
