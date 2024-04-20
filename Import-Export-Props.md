@@ -77,7 +77,7 @@
 <br><br/>
 
 ### Texture Names from Image Paths  
-Генерировать относительный путь текстуры по пути к изображению и папке `Textures Folder` из настроек аддона. Если выключен, то относительный путь текстуры будет совпадать с именем ноды `Image Texture` материала (для `Cycles Render`) или совпадать с именем текстуры (для `Internal Render` в `2.7x`).
+Генерировать относительный путь текстуры по пути к изображению и папке [Textures Folder](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Paths#textures-folder) из настроек аддона. Если выключен, то относительный путь текстуры будет совпадать с именем ноды `Image Texture` материала (для `Cycles Render`) или совпадать с именем текстуры (для `Internal Render` в `2.7x`).
 
 <br><br/>
 
