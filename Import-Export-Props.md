@@ -16,7 +16,7 @@
 <br><br/>
 
 ### Format Version
-Версия формата файла. Список всех версий форматов находится здесь: TODO
+Версия формата файла. Список всех версий форматов находится здесь: [Format Versions](https://github.com/PavelBlend/blender-xray/wiki/Format-Versions).
 
 <br><br/>
 
