@@ -4,37 +4,21 @@
 <br><br/>
 
 ## Содержание
-- Главная
-- Скачать
-- Установка
-- Поддерживаемые Форматы
-- Версии Форматов
-- Не Поддерживается
-- Параметры Импорта/Экспорта
-- Используемые Параметры
-- Используемые Настройки
-- Лог
-- Статистика
-- Ошибки
-- Предупреждения
-- Ограничения
-- Панели
-    - Панели с Инструментами
-        - Add
-        - Armature Tools
-        - Batch Tools
-        - Custom Properties
-        - Edit Helper
-        - Import/Export
-        - Motions Browser
-        - OMF Editor
-        - Props Tools
-        - Rig
-        - Shader
-        - Transforms
-        - Update
-        - Verify
-        - Viewer
+- [Главная](https://github.com/PavelBlend/blender-xray/wiki)
+- [Скачать](https://github.com/PavelBlend/blender-xray/wiki/Download)
+- [Установка](https://github.com/PavelBlend/blender-xray/wiki/Installation)
+- [Поддерживаемые Форматы](https://github.com/PavelBlend/blender-xray/wiki/Formats)
+- [Версии Форматов](https://github.com/PavelBlend/blender-xray/wiki/Format-Versions)
+- [Не Поддерживается](https://github.com/PavelBlend/blender-xray/wiki/Not-Supported)
+- [Параметры Импорта/Экспорта](https://github.com/PavelBlend/blender-xray/wiki/Panel-Import-Export)
+- [Используемые Параметры](https://github.com/PavelBlend/blender-xray/wiki/Properties-Usage)
+- [Используемые Настройки](https://github.com/PavelBlend/blender-xray/wiki/Settings-Usage)
+- [Лог](https://github.com/PavelBlend/blender-xray/wiki/Log)
+- [Статистика](https://github.com/PavelBlend/blender-xray/wiki/Statistics)
+- [Ошибки](https://github.com/PavelBlend/blender-xray/wiki/Errors)
+- [Предупреждения](https://github.com/PavelBlend/blender-xray/wiki/Warnings)
+- [Ограничения](https://github.com/PavelBlend/blender-xray/wiki/Limitation)
+- [Панели](https://github.com/PavelBlend/blender-xray/wiki/Panels)
     - [Панели с Параметрами](https://github.com/PavelBlend/blender-xray/wiki/Properties-Panels)
         - [X-Ray Engine: Action](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action)
         - [X-Ray Engine: Armature](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Armature)
@@ -42,6 +26,22 @@
         - [X-Ray Engine: Material](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Material)
         - [X-Ray Engine: Mesh](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Mesh)
         - [X-Ray Engine: Object](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object)
+    - [Панели с Инструментами](https://github.com/PavelBlend/blender-xray/wiki/Tools-Panels)
+        - [Add](https://github.com/PavelBlend/blender-xray/wiki/Panel-Add)
+        - [Armature Tools](https://github.com/PavelBlend/blender-xray/wiki/Panel-Armature-Tools)
+        - [Batch Tools](https://github.com/PavelBlend/blender-xray/wiki/Panel-Batch-Tools)
+        - [Custom Properties](https://github.com/PavelBlend/blender-xray/wiki/Panel-Custom-Properties)
+        - [Edit Helper](https://github.com/PavelBlend/blender-xray/wiki/Panel-Edit-Helper)
+        - [Import/Export](https://github.com/PavelBlend/blender-xray/wiki/Panel-Import-Export)
+        - [Motions Browser](https://github.com/PavelBlend/blender-xray/wiki/Panel-Motions-Browser)
+        - [OMF Editor](https://github.com/PavelBlend/blender-xray/wiki/Panel-OMF-Editor)
+        - [Props Tools](https://github.com/PavelBlend/blender-xray/wiki/Panel-Props-Tools)
+        - [Rig](https://github.com/PavelBlend/blender-xray/wiki/Panel-Rig)
+        - [Shader](https://github.com/PavelBlend/blender-xray/wiki/Panel-Shader)
+        - [Transforms](https://github.com/PavelBlend/blender-xray/wiki/Panel-Transforms)
+        - [Update](https://github.com/PavelBlend/blender-xray/wiki/Panel-Update)
+        - [Verify](https://github.com/PavelBlend/blender-xray/wiki/Panel-Verify)
+        - [Viewer](https://github.com/PavelBlend/blender-xray/wiki/Panel-Viewer)
 - [Настройки](https://github.com/PavelBlend/blender-xray/wiki/Preferences)
     - [Paths](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Paths)
     - [Defaults](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Defaults)
@@ -50,12 +50,11 @@
     - [Custom Props](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Custom-Props)
     - [Others](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Others)
     - [Предустановки](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Presets)
-- Редактирование Форм Костей
-- Редактирование Bone Parts
-- Импорт Scene Selection
-- Поддержка
-- Сообщество
-- История
+- [Редактирование Форм Костей](https://github.com/PavelBlend/blender-xray/wiki/Bone-Shapes)
+- [Редактирование Bone Parts](https://github.com/PavelBlend/blender-xray/wiki/Bone-Parts)
+- [Импорт Scene Selection](https://github.com/PavelBlend/blender-xray/wiki/Scene-Selection-Import)
+- [Сообщество](https://github.com/PavelBlend/blender-xray/wiki/Community)
+- [История](https://github.com/PavelBlend/blender-xray/wiki/History)
 
 <br><br/>
 <br><br/>
