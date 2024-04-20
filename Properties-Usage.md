@@ -8,23 +8,23 @@
 
 ## *.object
 Параметры объекта из панели [X-Ray Engine: Object](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object)  блок `Object`:  
-- [Type]()  
-    - [Static]()
-    - [Dynamic]()
-    - [Progressive]()
-    - [LOD]()
-    - [HOM]()
-    - [Multiple Usage]()
-    - [Sound Occluder]()
-- [HQ Export]()  
-- [LOD Reference]()  
-- [User Data]()  
-- [Анимации из списка Motions]()  
-- [Ссылки на анимации из списка Motion Refs]()  
-- [Revision > Owner Name]()  
-- [Revision > Create Time]()  
-- [Revision > Moder Name]()  
-- [Revision > Modified Time]()  
+- [Type](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#type)
+    - Static
+    - Dynamic
+    - Progressive
+    - LOD
+    - HOM
+    - Multiple Usage
+    - Sound Occluder
+- [HQ Export](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#hq-export)
+- [LOD Reference](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#lod-reference)
+- [User Data](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#user-data)
+- [Анимации из списка Motions](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#motions)
+- [Ссылки на анимации из списка Motion Refs](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#motion-refs)
+- [Revision > Owner Name](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#owner-name)
+- [Revision > Create Time](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#created-time)
+- [Revision > Moder Name](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#moder-name)
+- [Revision > Modified Time](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#modified-time)
 
 Параметры меша из панели [X-Ray Engine: Mesh](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Mesh):  
 - [Visible](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Mesh#visible)
@@ -102,15 +102,15 @@
 <br><br/>
 
 ## *.ogf
-Параметры объекта из панели [X-Ray Engine: Object](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object)  блок `Object`:  
-- [LOD Reference]()  
-- [User Data]()  
-- [Анимации из списка Motions]()  
-- [Ссылки на анимации из списка Motion Refs]()  
-- [Revision > Owner Name]()  
-- [Revision > Create Time]()  
-- [Revision > Moder Name]()  
-- [Revision > Modified Time]()  
+Параметры объекта из панели [X-Ray Engine: Object](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object) блок `Object`:  
+- [LOD Reference](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#lod-reference)
+- [User Data](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#user-data)
+- [Анимации из списка Motions](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#motions)
+- [Ссылки на анимации из списка Motion Refs](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#motion-refs)
+- [Revision > Owner Name](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#owner-name)
+- [Revision > Create Time](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#created-time)
+- [Revision > Moder Name](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#moder-name)
+- [Revision > Modified Time](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#modified-time)
 
 Параметры материала из панели [X-Ray Engine: Material](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Material): 
 - [Shader](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Material#shader)
