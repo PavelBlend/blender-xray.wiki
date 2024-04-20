@@ -10,7 +10,7 @@
 - [Поддерживаемые Форматы](https://github.com/PavelBlend/blender-xray/wiki/Formats)
 - [Версии Форматов](https://github.com/PavelBlend/blender-xray/wiki/Format-Versions)
 - [Не Поддерживается](https://github.com/PavelBlend/blender-xray/wiki/Not-Supported)
-- [Параметры Импорта/Экспорта](https://github.com/PavelBlend/blender-xray/wiki/Panel-Import-Export)
+- [Параметры Импорта/Экспорта](https://github.com/PavelBlend/blender-xray/wiki/Import-Export-Props)
 - [Используемые Параметры](https://github.com/PavelBlend/blender-xray/wiki/Properties-Usage)
 - [Используемые Настройки](https://github.com/PavelBlend/blender-xray/wiki/Settings-Usage)
 - [Лог](https://github.com/PavelBlend/blender-xray/wiki/Log)
