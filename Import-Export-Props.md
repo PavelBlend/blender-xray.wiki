@@ -26,7 +26,7 @@
 <br><br/>
 
 ### Add Actions to Motion List
-При импорте анимаций добавлять их в список `Motions` активной арматуры.
+При импорте анимаций добавлять их в список [Motions](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#motions) активной арматуры.
 
 <br><br/>
 
