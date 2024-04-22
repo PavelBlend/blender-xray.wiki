@@ -144,12 +144,12 @@
 <br><br/>
 
 #### Armature modifier is disabled in viewport
-TODO
+Возникает при экспорте скелетных моделей в `*.ogf` или `*.object`, если у меш-объекта есть модификатор `Armature`, который выключен во вьюпорте. Это означает, что меш в 3D окне не будет деформирован костями, когда включена анимация. Аддон оповещает о проблеме, но не изменяет никаких параметров и данных.
 
 <br><br/>
 
 #### No object specified in "Armature" modifier. Object from the hierarchy was used
-TODO
+Возникает при экспорте в `*.object`, когда скелетный меш-объект не имеет модификатора `Armature`, но root-объект имеет арматуру. Аддон будет использовать арматуру root-объекта, которая будет найдена в иеррархии root-объекта. Подробнее о root-объектах: [Root Object](https://github.com/PavelBlend/blender-xray/wiki/Root-Object).
 
 <br><br/>
 
