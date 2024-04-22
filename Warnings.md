@@ -129,17 +129,17 @@
 <br><br/>
 
 #### Cannot find action
-TODO
+Возникает во время экспорта, если в списке [Motions](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#motions) есть анимация, которая ссылается на несуществующий `action`. Такие анимации в списке Motions подсвечиваются красным цветом. Чтобы удалить такие анимации, можно воспользоваться оператором очистки списка (находится справа от списка анимаций и имеет иконку метлы). Этот оператор описан здесь: [Motions](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#motions).
 
 <br><br/>
 
 #### Skipped motion references legacy data
-TODO
+Возникает во время экспорта, если экспортируемый объект имеет устаревшие данные о `Motion References`. Устаревшие данные - это `Motion References`, которые были созданы с помощью аддона от первой версии [v0.0.1](https://github.com/PavelBlend/blender-xray/releases/tag/v0.0.1) до [v0.2.0](https://github.com/PavelBlend/blender-xray/releases/tag/v0.2.0) включительно. В этих версиях аддон хранил ссылки на анимации в виде одной строки, анимации в которых были разделены запятыми. В более новых версиях аддона, начиная от [v0.2.1](https://github.com/PavelBlend/blender-xray/releases/tag/v0.2.1) и выше, аддон хранит ссылки на анимации в виде списка `Motion Refs`, который может хранить много строк.
 
 <br><br/>
 
 #### Skeletal object has wrong type. Object type written as Dynamic
-TODO
+Возникает во время `*.object` экспорта скелетных объектов, если объект не является динамическим. Чтобы объект имел динамический тип, нужно изменить параметр [Type](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#type) у объекта, установив его на `Dynamic` или `Progressive Dynamic`. Аддон оповещает, что значение `Type` не корректное и во время экспорта будет сохранено модифицированное значение. Исходное значение типа у объекта при этом не изменится. Если скелетый объект не является динамическим, то при экспорте этого `*.object` в `*.ogf` с помощью `Actor Editor` будет ошибка. Аддон позволяет автоматически сохранить корректное значение типа и оповещает пользователя, если тип объекта некорректен.
 
 <br><br/>
 
