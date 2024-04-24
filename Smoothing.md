@@ -50,10 +50,10 @@
 - `Smooth Faces`/`Flat Faces` - если полигон помечен с помощью `Face` > `Shade Flat`, то он станет плоским. Если помечен с помощью `Face` > `Shade Smooth`, то будет сглаженным.
 
 - `Split Normals` - позволяет указать направление нормалей для сглаживания. Включить отображение нормалей можно здесь:
-TODO
+![01](https://github.com/PavelBlend/blender-xray/assets/7983249/a3851dd5-802d-408f-919f-d957ebe5c5bb)
 
 - `Smooth Angle` - позволяет автоматически рассчитать сглаживание для рёбер (`Sharp Edges`), по углу между полигонами. Угол задаётся здесь:
-TODO
+![02](https://github.com/PavelBlend/blender-xray/assets/7983249/7f4675c7-9f77-4ac9-a0f5-d1c4aaab75e1)
 
 <br><br>
 
