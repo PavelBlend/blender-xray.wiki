@@ -52,6 +52,7 @@
     - [Предустановки](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Presets)
 - [Редактирование Форм Костей](https://github.com/PavelBlend/blender-xray/wiki/Bone-Shapes)
 - [Редактирование Bone Parts](https://github.com/PavelBlend/blender-xray/wiki/Bone-Parts)
+- [Сглаживание](https://github.com/PavelBlend/blender-xray/wiki/Smoothing)
 - [Импорт Scene Selection](https://github.com/PavelBlend/blender-xray/wiki/Scene-Selection-Import)
 - [Сообщество](https://github.com/PavelBlend/blender-xray/wiki/Community)
 - [История](https://github.com/PavelBlend/blender-xray/wiki/History)
