@@ -13,6 +13,7 @@
 - [Параметры Импорта/Экспорта](https://github.com/PavelBlend/blender-xray/wiki/Import-Export-Props)
 - Импортёры/Экспортёры
     - [OGF Импорт/Экспорт](https://github.com/PavelBlend/blender-xray/wiki/Import-Export-Format-OGF)
+    - [Scene Selection Импорт/Экспорт](https://github.com/PavelBlend/blender-xray/wiki/Scene-Selection-Import)
 - [Используемые Параметры](https://github.com/PavelBlend/blender-xray/wiki/Properties-Usage)
 - [Используемые Настройки](https://github.com/PavelBlend/blender-xray/wiki/Settings-Usage)
 - [Лог](https://github.com/PavelBlend/blender-xray/wiki/Log)
@@ -55,7 +56,6 @@
 - [Редактирование Форм Костей](https://github.com/PavelBlend/blender-xray/wiki/Bone-Shapes)
 - [Редактирование Bone Parts](https://github.com/PavelBlend/blender-xray/wiki/Bone-Parts)
 - [Сглаживание](https://github.com/PavelBlend/blender-xray/wiki/Smoothing)
-- [Импорт Scene Selection](https://github.com/PavelBlend/blender-xray/wiki/Scene-Selection-Import)
 - [Сообщество](https://github.com/PavelBlend/blender-xray/wiki/Community)
 - [История](https://github.com/PavelBlend/blender-xray/wiki/History)
 
