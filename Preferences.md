@@ -34,7 +34,7 @@
 - [Defaults](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Defaults)
 - [Formats](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Formats)
 - [Keymap](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Keymap)
-- [Custom Props](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Custom-Properties)
+- [Custom Props](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Custom-Props)
 - [Others](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Others)
 
 <br><br>
