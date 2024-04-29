@@ -46,6 +46,8 @@
         - [Update](https://github.com/PavelBlend/blender-xray/wiki/Panel-Update)
         - [Verify](https://github.com/PavelBlend/blender-xray/wiki/Panel-Verify)
         - [Viewer](https://github.com/PavelBlend/blender-xray/wiki/Panel-Viewer)
+- Операторы
+    - [Create X-Ray Material](https://github.com/PavelBlend/blender-xray/wiki/Operator-Create-XRay-Material)
 - [Настройки](https://github.com/PavelBlend/blender-xray/wiki/Preferences)
     - [Paths](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Paths)
     - [Defaults](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Defaults)
