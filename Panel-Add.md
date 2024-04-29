@@ -12,7 +12,7 @@
 <br><br/>
 
 ## Операторы
-- [Add X-Ray Camera](https://github.com/PavelBlend/blender-xray/wiki/Add-XRay-Camera)
+- [Add X-Ray Camera](https://github.com/PavelBlend/blender-xray/wiki/Operator-Add-XRay-Camera)
 
 
 <br><br/>
