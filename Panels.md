@@ -6,8 +6,8 @@
 
 <br><br>
 
-- [Панели с Параметрами](https://github.com/PavelBlend/blender-xray/wiki/Properties-Panels)
-- [Панели с Инструментами](https://github.com/PavelBlend/blender-xray/wiki/Tools-Panels)
+- [Панели с Параметрами](https://github.com/PavelBlend/blender-xray/wiki/Panels-Properties)
+- [Панели с Инструментами](https://github.com/PavelBlend/blender-xray/wiki/Panels-Tools)
 
 <br><br>
 <br><br>
