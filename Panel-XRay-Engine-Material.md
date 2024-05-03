@@ -35,7 +35,9 @@
 <br><br/>
 
 #### Material
-Игровой материал. Меню выбора игрового материала работает аналогично движковому шейдеру, но указывается файл `gamemtl.xr` в параметре [Game Materials File](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Paths#game-materials-file). Если навести курсор мыши на материал из списка, то во всплывающей подсказке будет отображаться описание материала, которое задано в `gamemtl.xr` файле.
+Игровой материал. Меню выбора игрового материала работает аналогично движковому шейдеру, но указывается файл `gamemtl.xr` в параметре [Game Materials File](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Paths#game-materials-file). Если навести курсор мыши на материал из списка, то во всплывающей подсказке будет отображаться описание материала, которое задано в `gamemtl.xr` файле:
+
+![01](https://github.com/PavelBlend/blender-xray/assets/7983249/87628245-b25d-42bb-8d0f-d63fa0524541)
 
 <br><br/>
 
