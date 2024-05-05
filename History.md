@@ -142,6 +142,7 @@
 | [v2.38.0](https://github.com/PavelBlend/blender-xray/releases/tag/v2.38.0)       | 2024-02-23 | Auto Check Update              |
 | [v2.38.1](https://github.com/PavelBlend/blender-xray/releases/tag/v2.38.1)       | 2024-03-03 | -                              |
 | [v2.38.2](https://github.com/PavelBlend/blender-xray/releases/tag/v2.38.2)       | 2024-03-19 | -                              |
+| [v2.39.0](https://github.com/PavelBlend/blender-xray/releases/tag/v2.39.0)       | 2024-05-05 | Import/Export Status           |
 
 <br><br>
 <br><br>

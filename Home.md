@@ -16,7 +16,7 @@
 <br><br>
 
 ## О вики
-Данная вики описывает аддон версии [2.38.2](https://github.com/PavelBlend/blender-xray/releases/tag/v2.38.2). Для навигации по wiki есть страница с [оглавлением](https://github.com/PavelBlend/blender-xray/wiki/Contents). Справа в блоке `Pages` отображается список всех страниц.
+Данная вики описывает аддон версии [2.39.0](https://github.com/PavelBlend/blender-xray/releases/tag/v2.39.0). Для навигации по wiki есть страница с [оглавлением](https://github.com/PavelBlend/blender-xray/wiki/Contents). Справа в блоке `Pages` отображается список всех страниц.
 
 <br><br>
 

@@ -59,8 +59,8 @@
 Чтобы прочитать эту информацию, нужно открыть `*.ogf` файл в любом текстовом редакторе и в начале файла будет примерно такой текст:  
 `*.blend file: "D:\test\test.blend"`  
 `object: "test_object"`  
-`program: blender v3.6.9`  
-`addon: blender-xray-v2.38.2`  
+`program: blender vX.X.X`  
+`addon: blender-xray-vX.X.X`  
 
 <br><br>
 
