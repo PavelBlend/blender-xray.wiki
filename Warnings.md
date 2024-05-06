@@ -159,7 +159,7 @@
 <br><br/>
 
 #### Skipping geometry from vertex groups
-TODO
+При экспорте в `*.object` будет пропущена геометрия, которая назначена на `.xr-bad!` группу вершин. Эта группа вершин создаётся во время импорта, если меш имеет дублирующиеся полигоны. Подробнее о дублирующихся полигонах: [Split Mesh by Materials](https://github.com/PavelBlend/blender-xray/wiki/Import-Export-Props#Split-Mesh-by-Materials).
 
 <br><br/>
 
