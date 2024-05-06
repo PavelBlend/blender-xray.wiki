@@ -153,13 +153,8 @@
 
 <br><br/>
 
-#### Maya-SG incompatible: smooth edge adjacents has different smoothing group
-TODO
-
-<br><br/>
-
 #### Maya-SG incompatible: sharp edge adjacents has same smoothing group
-TODO
+Несовместимость `Maya`-групп сглаживания. Возникает при экспорте в `*.object`, если контуры сглаживания не замкнуты. Не сглаженные рёбра будут сохранены как сглаженные, так как их сглаживание невозможно будет сохранить в группах сглаживания, реализованных на уровне полигонов. Подробнее: [Сглаживание](https://github.com/PavelBlend/blender-xray/wiki/Smoothing)
 
 <br><br/>
 
