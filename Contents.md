@@ -50,6 +50,7 @@
 - Операторы
     - [Create X-Ray Material](https://github.com/PavelBlend/blender-xray/wiki/Operator-Create-XRay-Material)
     - [Add X-Ray Camera](https://github.com/PavelBlend/blender-xray/wiki/Operator-Add-XRay-Camera)
+    - [Resize Bones](https://github.com/PavelBlend/blender-xray/wiki/Operator-Resize-Bones)
 - [Настройки](https://github.com/PavelBlend/blender-xray/wiki/Preferences)
     - [Paths](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Paths)
     - [Defaults](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Defaults)
