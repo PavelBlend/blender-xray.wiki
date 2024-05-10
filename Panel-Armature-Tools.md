@@ -14,6 +14,7 @@
 
 ## Операторы
 - [Resize Bones](https://github.com/PavelBlend/blender-xray/wiki/Operator-Resize-Bones)
+- [Create Connected Bones](https://github.com/PavelBlend/blender-xray/wiki/Operator-Create-Connected-Bones)
 
 <br><br/>
 <br><br/>
