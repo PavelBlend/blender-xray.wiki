@@ -12,6 +12,15 @@
 
 ![02](https://user-images.githubusercontent.com/7983249/232226500-cb9f5028-edc3-4072-8f87-9e61ab0aa358.jpg)
 
+Изменение масштаба поддерживают такие экспортёры:
+- `*.object`
+- `*.skl`/`*.skls`
+- `*.ogf`
+- `*.omf`
+- `*.bones`
+- `*.dm`
+- `*.details`
+
 <br><br>
 <br><br>
 <br><br>
