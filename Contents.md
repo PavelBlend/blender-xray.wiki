@@ -20,6 +20,7 @@
 - [Редактирование Форм Костей](https://github.com/PavelBlend/blender-xray/wiki/Bone-Shapes)
 - [Редактирование Bone Parts](https://github.com/PavelBlend/blender-xray/wiki/Bone-Parts)
 - [Сглаживание](https://github.com/PavelBlend/blender-xray/wiki/Smoothing)
+- [Ключи Формы](https://github.com/PavelBlend/blender-xray/wiki/Shape-Keys)
 - [Перевод](https://github.com/PavelBlend/blender-xray/wiki/Translate)
 - [Используемые Параметры](https://github.com/PavelBlend/blender-xray/wiki/Properties-Usage)
 - [Используемые Настройки](https://github.com/PavelBlend/blender-xray/wiki/Settings-Usage)
