@@ -53,9 +53,10 @@
         - [Update](https://github.com/PavelBlend/blender-xray/wiki/Panel-Update)
         - [Verify](https://github.com/PavelBlend/blender-xray/wiki/Panel-Verify)
         - [Viewer](https://github.com/PavelBlend/blender-xray/wiki/Panel-Viewer)
-- Операторы
-    - [Create X-Ray Material](https://github.com/PavelBlend/blender-xray/wiki/Operator-Create-XRay-Material)
+- [Операторы](https://github.com/PavelBlend/blender-xray/wiki/Operators)
     - [Add X-Ray Camera](https://github.com/PavelBlend/blender-xray/wiki/Operator-Add-XRay-Camera)
+    - [Create Connected Bones](https://github.com/PavelBlend/blender-xray/wiki/Operator-Create-Connected-Bones)
+    - [Create X-Ray Material](https://github.com/PavelBlend/blender-xray/wiki/Operator-Create-XRay-Material)
     - [Resize Bones](https://github.com/PavelBlend/blender-xray/wiki/Operator-Resize-Bones)
 - [Настройки](https://github.com/PavelBlend/blender-xray/wiki/Preferences)
     - [Paths](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Paths)
