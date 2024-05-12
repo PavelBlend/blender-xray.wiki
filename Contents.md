@@ -13,7 +13,7 @@
 - [Параметры Импорта/Экспорта](https://github.com/PavelBlend/blender-xray/wiki/Import-Export-Props)
 - [Импортёры/Экспортёры](https://github.com/PavelBlend/blender-xray/wiki/Import-Export)
     - [OGF Импорт/Экспорт](https://github.com/PavelBlend/blender-xray/wiki/Import-Export-Format-OGF)
-    - [Scene Selection Импорт/Экспорт](https://github.com/PavelBlend/blender-xray/wiki/Scene-Selection-Import)
+    - [Scene Selection Импорт/Экспорт](https://github.com/PavelBlend/blender-xray/wiki/Import-Export-Format-Scene-Selection)
 - [Массовый Импорт/Экспорт](https://github.com/PavelBlend/blender-xray/wiki/Batch-Import-Export)
 - [Работа с Анимациями](https://github.com/PavelBlend/blender-xray/wiki/Animations)
 - [Масштабирование](https://github.com/PavelBlend/blender-xray/wiki/Scaling)
