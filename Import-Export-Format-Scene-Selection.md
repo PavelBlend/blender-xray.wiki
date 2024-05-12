@@ -6,6 +6,17 @@
 
 <br><br>
 
+## Параметры импорта
+- [Format Version](https://github.com/PavelBlend/blender-xray/wiki/Import-Export-Props#format-version)
+- [Split Mesh by Materials](https://github.com/PavelBlend/blender-xray/wiki/Import-Export-Props#split-mesh-by-materials)
+
+<br><br>
+
+## Параметры экспорта
+Отсутствуют
+
+<br><br>
+
 ## Об импортёре `Scene Selection`
 Импортёр `Scene Selection` импортирует выделение из `X-Ray SDK`. Выделение - это список выделенных объектов, который сохранён в отдельный `*.level` файл. Поддерживается импорт объектов только из режима `Object`. Объекты из режимов `Light`, `Glow`, `Spawn Element` и т. д. не поддерживаются.
 
