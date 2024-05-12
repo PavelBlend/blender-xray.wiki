@@ -16,7 +16,7 @@
 - [Resize Bones](https://github.com/PavelBlend/blender-xray/wiki/Operator-Resize-Bones)
 - [Create Connected Bones](https://github.com/PavelBlend/blender-xray/wiki/Operator-Create-Connected-Bones)
 - [Link Bones](https://github.com/PavelBlend/blender-xray/wiki/Operator-Link-Unlink-Bones#Оператор-link-bones)
-- [Unlink Bones](https://github.com/PavelBlend/blender-xray/wiki/Оператор-Unlink-Bones)
+- [Unlink Bones](https://github.com/PavelBlend/blender-xray/wiki/Operator-Link-Unlink-Bones#оператор-unlink-bones)
 
 <br><br/>
 <br><br/>
