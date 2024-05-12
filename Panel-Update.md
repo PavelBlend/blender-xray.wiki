@@ -15,7 +15,7 @@
 
 <br><br/>
 
-#### Check for Update
+### Check for Update
 Оператор нужен для обновления аддона до последней версии. Подробнее об обновлении: [Обновление аддона](https://github.com/PavelBlend/blender-xray/wiki/Installation#обновление-аддона).
 
 
