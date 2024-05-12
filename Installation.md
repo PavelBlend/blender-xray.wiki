@@ -54,7 +54,7 @@
 
 2. Распаковываем архив с исходным кодом аддона.
 
-3. Копируем папку `io_scene_xray` в папку аддонов `blender`. В `windows` путь к аддонам выглядит примерно так: `C:\Users\<USER_NAME>\AppData\Roaming\Blender Foundation\Blender\<BLENDER_VERSION>\scripts\addons\`, где `<BLENDER_VERSION>` является версией `blender` (например, `2.83`), а `<USER_NAME>` - имя пользователя `windows` (например, `Admin`). В итоге путь к аддону будет таким (если имя пользователя `Admin`, а версия blender `2.83`): `C:\Users\Admin\AppData\Roaming\Blender Foundation\Blender\2.83\scripts\addons\io_scene_xray\`.
+3. Копируем папку `io_scene_xray` в папку аддонов `blender`. В `windows` путь к аддонам выглядит примерно так: `C:\Users\<USER_NAME>\AppData\Roaming\Blender Foundation\Blender\<BLENDER_VERSION>\scripts\addons\`, где `<BLENDER_VERSION>` является версией `blender` (например, `2.83`), а `<USER_NAME>` - имя пользователя `windows` (например, `Admin`). В итоге путь к аддону будет таким (если имя пользователя `Admin`, а версия `blender` `2.83`): `C:\Users\Admin\AppData\Roaming\Blender Foundation\Blender\2.83\scripts\addons\io_scene_xray\`.
 
 4. Далее выполняем 3, 7, 8, 9 пункты раздела [Полное руководство](https://github.com/PavelBlend/blender-xray/wiki/Installation#%D0%BF%D0%BE%D0%BB%D0%BD%D0%BE%D0%B5-%D1%80%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE)
 

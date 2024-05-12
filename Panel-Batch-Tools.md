@@ -389,7 +389,7 @@
 - `Objects` - объекты.
 - `Meshes` - меши.
 - `Materials` - материалы.
-- `Textures` - текстуры для `Internal Render` в blender `2.7x`.
+- `Textures` - текстуры для `Internal Render` в `blender` `2.7x`.
 - `Images` - изображения.
 - `Armatures` - арматуры.
 - `Actions` - анимации.
