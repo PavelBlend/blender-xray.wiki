@@ -1,28 +1,19 @@
 
 <br><br>
 
-## Как импортировать `*.level` файлы?
+## Описание
+Данная страница описывает импорт/экспорт файлов `*.level` (`Scene Selection`).
 
 <br><br>
 
-**Оглавление**
-* [Об импортёре `Scene Selection`](#about-scene-selection)
-* [Как создать файл `*.level`](#create-level)
-* [О форматах `*.level`](#level-formats)
-* [Настройка аддона](#addon-settings)
-
-<br><br>
-
-<a name="about-scene-selection">**Об импортёре `Scene Selection`**</a>  
-
+## Об импортёре `Scene Selection`
 Импортёр `Scene Selection` импортирует выделение из `X-Ray SDK`. Выделение - это список выделенных объектов, который сохранён в отдельный `*.level` файл. Поддерживается импорт объектов только из режима `Object`. Объекты из режимов `Light`, `Glow`, `Spawn Element` и т. д. не поддерживаются.
 
 ![scene_selection_modes](https://github.com/PavelBlend/blender-xray/assets/7983249/d951e516-ec4d-466a-85b8-24645186a6f5)
 
 <br><br>
 
-<a name="create-level">**Как создать файл `*.level`**</a>  
-
+## Как создать файл `*.level`
 Чтобы создать файл `*.level`, нужно сделать следующее:
 
 - Открыть `LevelEditor`
@@ -37,8 +28,7 @@
 
 <br><br>
 
-<a name="level-formats">**О форматах `*.level`**</a>  
-
+## О форматах `*.level` 
 В `X-Ray SDK` два формата `.level`:
 - основной файл локации (хранится в `rawdata\levels` или в `rawdata\maps`)
 - список выделенных объектов `Scene Selection`
@@ -49,16 +39,14 @@
 
 <br><br>
 
-<a name="addon-settings">**Настройка аддона**</a>  
-
+## Настройка аддона
 Файлы `*.level` - это список объектов, а не сами объекты. Объекты хранятся в `*.object` файлах в папке `rawdata\objects`. Для того, чтобы корректно импортировать `*.level`, нужно обязательно указать папку `Objects Folder` в настройках аддона, чтобы импортёр знал, где искать объекты:
 
 ![scene_selection_objects_folder](https://github.com/PavelBlend/blender-xray/assets/7983249/2141f2b1-1884-479d-90b0-a041c538892a)
 
 <br><br>
 
-<a name="addon-settings">**Параметр Export Path**</a>  
-
+## Параметр Export Path
 Если аддон настроен, то все импортированные в `blender` объекты будут иметь параметр `Export Path`:
 
 ![010](https://github.com/PavelBlend/blender-xray/assets/7983249/0ef4f6cd-37e0-4d69-aa7a-06979fddec05)
@@ -71,7 +59,7 @@
 
 <br><br>
 
-<a name="addon-settings">**Экспорт**</a>  
+## Экспорт
 При экспорте в `Scene Selection`, аддон будет экспортировать выделенные объекты. При импорте `Scene Selection`, аддон создаёт коллекцию, в которую добавляет все объекты файла. Имя коллекции совпадает с именем `*.level` файла. Чтобы сделать экспорт импортированных объектов, нужно выделить все объекты коллекции и сделать экспорт. Для этого нужно в окне `Outliner` вызвать контекстное меню с помощью `ПКМ` по имени коллекции и выбрать пункт `Select Objects`.
 
 ![select-objects](https://github.com/PavelBlend/blender-xray/assets/7983249/a2b72a85-dad6-46b4-8616-876a9f7f325a)
