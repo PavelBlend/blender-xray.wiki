@@ -12,7 +12,7 @@
 <br><br/>
 
 ## Параметр Paths Config
-Если в настройках аддона режим путей установлен на `Advanced` (категория `Paths` параметр [Mode](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Paths#mode)), то будет отображаться данный параметр. Этот параметр является `Used Config` параметром из настроек аддона (категория `Paths`, отображается, когда параметр `Mode` установлен на `Advanced`). Параметр вынесен из настроек аддона в окно `3D Viewport` для удобства и для быстрого переключения конфигов путей перед импортом/экспортом.
+Если в настройках аддона режим путей установлен на `Advanced` (категория `Paths` параметр [Mode](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Paths#mode)), то будет отображаться данный параметр. Этот параметр является [Used Config](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Paths#used-config) параметром из настроек аддона (категория `Paths`, отображается, когда параметр `Mode` установлен на `Advanced`). Параметр вынесен из настроек аддона в окно `3D Viewport` для удобства и для быстрого переключения конфигов путей перед импортом/экспортом.
 
 <br><br/>
 
