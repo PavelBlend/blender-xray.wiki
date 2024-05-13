@@ -17,14 +17,7 @@
 - [Create Connected Bones](https://github.com/PavelBlend/blender-xray/wiki/Operator-Create-Connected-Bones)
 - [Link Bones](https://github.com/PavelBlend/blender-xray/wiki/Operator-Link-Unlink-Bones#Оператор-link-bones)
 - [Unlink Bones](https://github.com/PavelBlend/blender-xray/wiki/Operator-Link-Unlink-Bones#оператор-unlink-bones)
-
-<br><br/>
-<br><br/>
-<br><br/>
-
-
-### Remove Rig
-У активной арматуры удаляет все риговые кости, не экспортируемые кости, констрейнты, изменяет родительские связи костей, чтобы арматура имела только то, что будет использовано для экспорта. Этот оператор может пригодиться для очистки арматур, чтобы легче было их изучать и понять, какие данные будут записаны в файл при экспорте. Лишние кости и констрейнты, которые используются только в блендере, не будут мешать изучению игровых параметров.
+- [Remove Rig](https://github.com/PavelBlend/blender-xray/wiki/Operator-Link-Unlink-Bones#оператор-remove-rig)
 
 <br><br/>
 <br><br/>

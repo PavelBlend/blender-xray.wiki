@@ -60,6 +60,7 @@
     - [Resize Bones](https://github.com/PavelBlend/blender-xray/wiki/Operator-Resize-Bones)
     - [Link Bones](https://github.com/PavelBlend/blender-xray/wiki/Operator-Link-Unlink-Bones#Оператор-link-bones)
     - [Unlink Bones](https://github.com/PavelBlend/blender-xray/wiki/Operator-Link-Unlink-Bones#оператор-unlink-bones)
+    - [Remove Rig](https://github.com/PavelBlend/blender-xray/wiki/Operator-Link-Unlink-Bones#оператор-remove-rig)
 - [Настройки](https://github.com/PavelBlend/blender-xray/wiki/Preferences)
     - [Paths](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Paths)
     - [Defaults](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Defaults)
