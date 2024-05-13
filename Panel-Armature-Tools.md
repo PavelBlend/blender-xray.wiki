@@ -17,7 +17,7 @@
 - [Create Connected Bones](https://github.com/PavelBlend/blender-xray/wiki/Operator-Create-Connected-Bones)
 - [Link Bones](https://github.com/PavelBlend/blender-xray/wiki/Operator-Link-Unlink-Bones#Оператор-link-bones)
 - [Unlink Bones](https://github.com/PavelBlend/blender-xray/wiki/Operator-Link-Unlink-Bones#оператор-unlink-bones)
-- [Remove Rig](https://github.com/PavelBlend/blender-xray/wiki/Operator-Link-Unlink-Bones#оператор-remove-rig)
+- [Remove Rig](https://github.com/PavelBlend/blender-xray/wiki/Operator-Remove-Rig#оператор-remove-rig)
 
 <br><br/>
 <br><br/>
