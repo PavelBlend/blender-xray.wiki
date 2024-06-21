@@ -21,6 +21,11 @@
 - [Texture Names from Image Paths](https://github.com/PavelBlend/blender-xray/wiki/Import-Export-Props#texture-names-from-image-paths)
 
 <br><br>
+
+## Трансформации
+Формат `*.object` поддерживает хранение позиции и вращения объекта. В `Actor Editor` эти параметры находятся в `Toolbar` > `Item Properties` > `Object` > `Transform` > `Position`/`Rotation`.
+
+<br><br>
 <br><br>
 <br><br>
 <br><br>
