@@ -6,6 +6,17 @@
 
 <br><br>
 
+## Параметры импорта
+- [Add Actions to Motion List](https://github.com/PavelBlend/blender-xray/wiki/Import-Export-Props#add-actions-to-motion-list)
+- [Filter Motions](https://github.com/PavelBlend/blender-xray/wiki/Import-Export-Props#filter-motions)
+
+<br><br>
+
+## Параметры экспорта
+Отсутствуют
+
+<br><br>
+
 ## Экспорт одной *.skl анимации
 Чтобы экспортировать в `*.skl` одну анимацию, нужно в окне `Dope Sheet` в режиме `Action` выбрать нужную анимацию и воспользоваться оператором [Export .skl](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Action#export-skl).
 
