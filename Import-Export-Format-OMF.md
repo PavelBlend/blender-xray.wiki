@@ -15,7 +15,10 @@
 <br><br>
 
 ## Параметры экспорта
-
+- [Export Mode](https://github.com/PavelBlend/blender-xray/wiki/Import-Export-Props#export-mode)
+- [High Quality Motions](https://github.com/PavelBlend/blender-xray/wiki/Import-Export-Props#high-quality-motions)
+- [Export Motions](https://github.com/PavelBlend/blender-xray/wiki/Import-Export-Props#export-motions)
+- [Export Boneparts](https://github.com/PavelBlend/blender-xray/wiki/Import-Export-Props#export-bone-parts)
 
 <br><br>
 
