@@ -29,7 +29,7 @@
 <br><br/>
 
 ## Относительные пути к текстурам
-При экспорте аддон генерирует относительные пути к текстурам на основе папке [Textures Folder](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Paths#textures-folder). Для корректной генерации, нужно чтобы начало пути к изображению было идентично пути к `Textures Folder`. Если начало пути не идентично, то аддон попытается сгенерировать относительный путь и выдаст предупреждение [Image is not in the textures folder](https://github.com/PavelBlend/blender-xray/wiki/Warnings#image-is-not-in-the-textures-folder). Если имя изображения начинается так же, как и имя папки, в которой оно находится и имеет после начала нижнее подчёркивание, то относительный путь будет включать имя папки. Если начало не совпадает, то относительный путь будет идентичен имени изображения. Например:
+При экспорте аддон генерирует относительные пути к текстурам на основе папки [Textures Folder](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Paths#textures-folder). Для корректной генерации, нужно чтобы начало пути к изображению было идентично пути к `Textures Folder`. Если начало пути не идентично, то аддон попытается сгенерировать относительный путь и выдаст предупреждение [Image is not in the textures folder](https://github.com/PavelBlend/blender-xray/wiki/Warnings#image-is-not-in-the-textures-folder). Если имя изображения начинается так же, как и имя папки, в которой оно находится и имеет после начала нижнее подчёркивание, то относительный путь будет включать имя папки. Если начало не совпадает, то относительный путь будет идентичен имени изображения. Например:
 
 - `X:\sdk\gamedata\textures\act\act_stalker.dds` станет `act\act_stalker`
 - `X:\sdk\gamedata\textures\act\stalker.dds` станет `stalker`
