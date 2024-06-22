@@ -17,6 +17,11 @@
 
 <br><br/>
 
+## Ключи Формы
+При экспорте аддон учитывает ключи формы ([Shape Keys](https://docs.blender.org/manual/en/3.6/animation/shape_keys/index.html)). Можно создавать и смешивать более одного ключа формы. Во время экспорта ключи формы у исходного объекта не удаляются.
+
+<br><br>
+
 ## Точки в имени файла
 Нельзя сохранять файлы, в имени которых есть более одной точки. Если точек более одной, то аддон заменит лишние на нижнее подчёркивание и выдаст предупреждение [File name contains more than one dot. The file has been renamed](https://github.com/PavelBlend/blender-xray/wiki/Warnings#file-name-contains-more-than-one-dot-the-file-has-been-renamed). Это нужно из-за того, что `X-Ray SDK` не правильно обрабатывает файлы, у которых в имени больше одной точки.
 
