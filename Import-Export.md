@@ -2,8 +2,11 @@
 <br><br>
 
 ## Импортёры/Экспортёры
-- [Object импорт/экспорт](https://github.com/PavelBlend/blender-xray/wiki/Import-Export-Format-OBJECT)
+- [Object Импорт/Экспорт](https://github.com/PavelBlend/blender-xray/wiki/Import-Export-Format-OBJECT)
+- [Skl/Skls Импорт/Экспорт](https://github.com/PavelBlend/blender-xray/wiki/Import-Export-Format-Skl-Skls)
 - [OGF Импорт/Экспорт](https://github.com/PavelBlend/blender-xray/wiki/Import-Export-Format-OGF)
+- [OMF Импорт/Экспорт](https://github.com/PavelBlend/blender-xray/wiki/Import-Export-Format-OMF)
+- [Details Импорт/Экспорт](https://github.com/PavelBlend/blender-xray/wiki/Import-Export-Format-Details)
 - [Anm Импорт/Экспорт](https://github.com/PavelBlend/blender-xray/wiki/Import-Export-Format-Anm)
 - [Scene Selection Импорт/Экспорт](https://github.com/PavelBlend/blender-xray/wiki/Import-Export-Format-Scene-Selection)
 
