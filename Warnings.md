@@ -164,7 +164,7 @@
 <br><br/>
 
 #### Vertices have missing groups
-TODO
+Возникает при экспорте в `*.object`, когда вершины экспортируемого меш-объекта привязаны к несуществующим группам вершин
 
 <br><br/>
 
@@ -229,37 +229,37 @@ TODO
 <br><br/>
 
 #### Description isn't properly read
-TODO
+Возникает при импорте `*.ogf`, когда есть ошибки в описании файла (например, при импорте `*.ogf` из `GUNSLINGER mod`).
 
 <br><br/>
 
 #### Object action not found
-TODO
+Возникает при экспорте в `*.ogf`/`*.omf`, когда объект имеет в списке [Motions](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#motions) несуществующие анимации. Их можно очистить с помощью оператора с иконкой "метлы" в правой части списка анимаций.
 
 <br><br/>
 
 #### Bonepart names are not identical
-TODO
+Возникает при использовании оператора [Merge OMF](https://github.com/PavelBlend/blender-xray/wiki/Panel-OMF-Editor#оператор-merge-omf), когда разные имена boneparts у объединяемых `*.omf` файлов. При объединении файлов будет использоваться bonepart первого файла.
 
 <br><br/>
 
 #### Bonepart bones names are not identical
-TODO
+Возникает при использовании оператора [Merge OMF](https://github.com/PavelBlend/blender-xray/wiki/Panel-OMF-Editor#оператор-merge-omf), когда bonepart имеют разные имена костей. При объединении будет использован набор имён из первого файла.
 
 <br><br/>
 
 #### Animation was not saved because an animation with the same name already exists
-TODO
+Возникает при использовании оператора [Merge OMF](https://github.com/PavelBlend/blender-xray/wiki/Panel-OMF-Editor#оператор-merge-omf), когда объединяемые `*.omf` файлы имеют анимации с одинаковыми именами. Сохраняется только одна анимация с таким именем. Если анимация с таким именем уже есть, то она не будет сохранена.
 
 <br><br/>
 
 #### "Levels Folder" parameter is not specified in the addon settings. Some textures may not be loaded
-TODO
+Возникает при импорте игровых уровней, когда не указана папка `Levels Folder` в настройках аддона. Из-за этого некоторые текстуры могут быть не загружены (например, текстуры карт освещения).
 
 <br><br/>
 
 #### Cannot find file
-TODO
+Возникает при импорте `.level`, `.part`, `.group`, когда они ссылаются на `*.object` файл, которого нет в `Objects Folder`.
 
 <br><br/>
 
