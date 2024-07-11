@@ -15,6 +15,7 @@
 - `X-Ray Engine: Bone`
 - `X-Ray Engine: Material`
 - `X-Ray Engine: Mesh`
+- `X-Ray Engine: Object`
 - `X-Ray Engine: Edit Helper`
 
 <br><br>
