@@ -16,6 +16,7 @@
     - [Scene Selection Импорт/Экспорт](https://github.com/PavelBlend/blender-xray/wiki/Import-Export-Format-Scene-Selection)
 - [Массовый Импорт/Экспорт](https://github.com/PavelBlend/blender-xray/wiki/Batch-Import-Export)
 - [Работа с Анимациями](https://github.com/PavelBlend/blender-xray/wiki/Animations)
+- [Root-Объекты](https://github.com/PavelBlend/blender-xray/wiki/Root-Object)
 - [Масштабирование](https://github.com/PavelBlend/blender-xray/wiki/Scaling)
 - [Редактирование Форм Костей](https://github.com/PavelBlend/blender-xray/wiki/Bone-Shapes)
 - [Редактирование Bone Parts](https://github.com/PavelBlend/blender-xray/wiki/Bone-Parts)
