@@ -1,5 +1,5 @@
 ## Содержание
-- [Главная](https://github.com/PavelBlend/blender-xray/wiki)
+- [Главная](https://github.com/PavelBlend/blender-xray/wiki/Home)
 - [Скачать](https://github.com/PavelBlend/blender-xray/wiki/Download)
 - [Установка](https://github.com/PavelBlend/blender-xray/wiki/Installation)
 - [Поддерживаемые Форматы](https://github.com/PavelBlend/blender-xray/wiki/Formats)
@@ -7,7 +7,7 @@
 - [Не Поддерживается](https://github.com/PavelBlend/blender-xray/wiki/Not-Supported)
 - [Параметры Импорта/Экспорта](https://github.com/PavelBlend/blender-xray/wiki/Import-Export-Props)
 - [Импортёры/Экспортёры](https://github.com/PavelBlend/blender-xray/wiki/Import-Export)
-    - [Object Импорт/Экспорт](https://github.com/PavelBlend/blender-xray/wiki/Import-Export-Format-OBJECT)
+    - [Object Импорт/Экспорт](https://github.com/PavelBlend/blender-xray/wiki/Import-Export-Format-Object)
     - [Skl/Skls Импорт/Экспорт](https://github.com/PavelBlend/blender-xray/wiki/Import-Export-Format-Skl-Skls)
     - [OGF Импорт/Экспорт](https://github.com/PavelBlend/blender-xray/wiki/Import-Export-Format-OGF)
     - [OMF Импорт/Экспорт](https://github.com/PavelBlend/blender-xray/wiki/Import-Export-Format-OMF)
@@ -19,6 +19,7 @@
 - [Root-Объекты](https://github.com/PavelBlend/blender-xray/wiki/Root-Object)
 - [Масштабирование](https://github.com/PavelBlend/blender-xray/wiki/Scaling)
 - [Редактирование Форм Костей](https://github.com/PavelBlend/blender-xray/wiki/Bone-Shapes)
+- [Редактирование Центров Масс Костей](https://github.com/PavelBlend/blender-xray/wiki/Bone-Mass-Center)
 - [Редактирование Bone Parts](https://github.com/PavelBlend/blender-xray/wiki/Bone-Parts)
 - [Сглаживание](https://github.com/PavelBlend/blender-xray/wiki/Smoothing)
 - [Перевод](https://github.com/PavelBlend/blender-xray/wiki/Translate)
