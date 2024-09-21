@@ -144,6 +144,7 @@
 | [v2.38.2](https://github.com/PavelBlend/blender-xray/releases/tag/v2.38.2)       | 2024-03-19 | -                              |
 | [v2.39.0](https://github.com/PavelBlend/blender-xray/releases/tag/v2.39.0)       | 2024-05-05 | Import/Export Status           |
 | [v2.40.0](https://github.com/PavelBlend/blender-xray/releases/tag/v2.40.0)       | 2024-07-03 | Bump Nodes                     |
+| [v2.41.0](https://github.com/PavelBlend/blender-xray/releases/tag/v2.41.0)       | 2024-09-21 | Solid Shapes                   |
 
 <br><br>
 <br><br>
