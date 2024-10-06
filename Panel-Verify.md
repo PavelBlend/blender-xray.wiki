@@ -95,6 +95,22 @@
 <br><br/>
 <br><br/>
 <br><br/>
+
+## Check Smoothing Groups Incompatibility
+Ищет рёбра, которые вызывают предупреждение [Maya-SG incompatible: sharp edge adjacents has same smoothing group](https://github.com/PavelBlend/blender-xray/wiki/Warnings#maya-sg-incompatible-sharp-edge-adjacents-has-same-smoothing-group) при экспорте. Такие рёбра несовместимы для групп сглаживания в формате [X-Ray SDK 0.4](https://github.com/PavelBlend/blender-xray/wiki/Smoothing#Форматы-сглаживания). После работы оператора, будут выделены проблемные объекты. У каждого проблемного объекта будут выделены проблемные рёбра. Чтобы убрать предупреждение `Maya-SG incompatible`, нужно снять остроту с этих проблемных рёбер (`Ctrl+E` > `Clear Sharp`). Предупреждение `Maya-SG incompatible` появляется в том случае, если острые рёбра (`Ctrl+E` > `Mark Sharp`) имеют незамкнутые контуры. Примером незамкнутого контура может быть сфера, у которой одно несглаженное ребро.
+
+<br><br/>
+
+### Параметры
+
+<br><br/>
+
+#### Mode
+Общий параметр. См. выше.
+
+<br><br/>
+<br><br/>
+<br><br/>
 <br><br/>
 <br><br/>
 <br><br/>
