@@ -147,6 +147,7 @@
 | [v2.41.0](https://github.com/PavelBlend/blender-xray/releases/tag/v2.41.0)       | 2024-09-21 | Solid Shapes                   |
 | [v2.42.0](https://github.com/PavelBlend/blender-xray/releases/tag/v2.42.0)       | 2024-10-23 | SG Checker                     |
 | [v2.42.1](https://github.com/PavelBlend/blender-xray/releases/tag/v2.42.1)       | 2025-02-03 | -                              |
+| [v2.43.0](https://github.com/PavelBlend/blender-xray/releases/tag/v2.43.0)       | 2025-03-10 | Support Blender 4.x            |
 
 <br><br>
 <br><br>
