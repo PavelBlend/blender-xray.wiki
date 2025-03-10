@@ -25,7 +25,7 @@
 <br><br>
 
 ## Поддерживаемые версии Blender
-Аддон поддерживается в `blender`-е от версии `2.77` до `3.6`. Ниже указаны ссылки для скачивания версий `blender`-а, в которых поддерживается аддон. В других версиях `blender` аддон не тестируется.
+Аддон поддерживается в `blender`-е от версии `2.77` до `4.3`. Ниже указаны ссылки для скачивания версий `blender`-а, в которых поддерживается аддон. В других версиях `blender` аддон не тестируется.
 | Скачать      |
 |-------------|
 | [2.77](https://download.blender.org/release/Blender2.77/)     | 
@@ -46,6 +46,10 @@
 | [3.4](https://download.blender.org/release/Blender3.4/)       |
 | [3.5](https://download.blender.org/release/Blender3.5/)       |
 | [3.6 LTS](https://download.blender.org/release/Blender3.6/)   |
+| [4.0](https://download.blender.org/release/Blender4.0/)       |
+| [4.1](https://download.blender.org/release/Blender4.1/)       |
+| [4.2 LTS](https://download.blender.org/release/Blender4.2/)   |
+| [4.3](https://download.blender.org/release/Blender4.3/)       |
 
 <br><br>
 <br><br>
