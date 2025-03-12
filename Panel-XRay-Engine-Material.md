@@ -25,12 +25,12 @@
 <br><br/>
 
 #### Shader
-Движковый шейдер. Если в настройках аддона указан файл `shader.xr` в параметре [Engine Shaders File](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Paths#engine-shader-file), то в меню выбора шейдера (расположено в той же строке и имеет иконку стрелки вниз) можно будет указать любой шейдер из файла. Так же есть возможность указать произвольное значение, напечатав его в поле ввода. Если [тип](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#type) объекта установлен на `Dynamic` или `Progressive Dynamic`, то при создании материала значение шейдера будет `models\model`. Для всех остальных типов значение по-умолчанию будет `default`.
+Движковый шейдер. Если в настройках аддона указан файл `shaders.xr` в параметре [Engine Shaders File](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Paths#engine-shader-file), то в меню выбора шейдера (расположено в той же строке и имеет иконку стрелки вниз) можно будет указать любой шейдер из файла. Так же есть возможность указать произвольное значение, напечатав его в поле ввода. Если [тип](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#type) объекта установлен на `Dynamic` или `Progressive Dynamic`, то при создании материала значение шейдера будет `models\model`. Для всех остальных типов значение по-умолчанию будет `default`.
 
 <br><br/>
 
 #### Compile
-Шейдер компилятора. Меню выбора компиляторного шейдера работает аналогично движковому шейдеру, но указывается файл `shader_xrlc.xr` в параметре [Compile Shaders File](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Paths#compile-shader-file).
+Шейдер компилятора. Меню выбора компиляторного шейдера работает аналогично движковому шейдеру, но указывается файл `shaders_xrlc.xr` в параметре [Compile Shaders File](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Paths#compile-shader-file).
 
 <br><br/>
 
