@@ -13,7 +13,7 @@
 <br><br>
 
 ## Параметры экспорта
-Отсутствуют
+- [Format Version](https://github.com/PavelBlend/blender-xray/wiki/Import-Export-Props#format-version)
 
 <br><br>
 
