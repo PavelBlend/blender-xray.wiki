@@ -18,6 +18,7 @@
 <br><br/>
 
 # Операторы
+- [Select Vertices by Weights Count](https://github.com/PavelBlend/blender-xray/wiki/Operator-Select-Vertices-by-Weights-Count)
 
 <br><br/>
 <br><br/>
