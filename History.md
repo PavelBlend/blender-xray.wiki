@@ -149,6 +149,7 @@
 | [v2.42.1](https://github.com/PavelBlend/blender-xray/releases/tag/v2.42.1)       | 2025-02-03 | -                              |
 | [v2.43.0](https://github.com/PavelBlend/blender-xray/releases/tag/v2.43.0)       | 2025-03-10 | Support Blender 4.x            |
 | [v2.43.1](https://github.com/PavelBlend/blender-xray/releases/tag/v2.43.1)       | 2025-03-12 | -                              |
+| [v2.44.0](https://github.com/PavelBlend/blender-xray/releases/tag/v2.44.0)       | 2025-04-11 | Support Motion Marks           |
 
 <br><br>
 <br><br>
