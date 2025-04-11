@@ -70,6 +70,7 @@
     - [Convert X-Ray Limits to IK Limits](https://github.com/PavelBlend/blender-xray/wiki/Operator-IK-Limits#Оператор-Convert-X-Ray-Limits-to-IK-Limits)
     - [Clear IK Limits](https://github.com/PavelBlend/blender-xray/wiki/Operator-IK-Limits#Оператор-Clear-IK-Limits)
     - [Select Vertices by Weights Count](https://github.com/PavelBlend/blender-xray/wiki/Operator-Select-Vertices-by-Weights-Count)
+    - [Check Material Parameters](https://github.com/PavelBlend/blender-xray/wiki/Operator-Check-Material-Parameters)
 - [Настройки](https://github.com/PavelBlend/blender-xray/wiki/Preferences)
     - [Paths](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Paths)
     - [Defaults](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Defaults)
