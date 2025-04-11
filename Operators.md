@@ -14,6 +14,7 @@
 - [Convert IK Limits to X-Ray Limits](https://github.com/PavelBlend/blender-xray/wiki/Operator-IK-Limits)
 - [Convert X-Ray Limits to IK Limits](https://github.com/PavelBlend/blender-xray/wiki/Operator-IK-Limits)
 - [Clear IK Limits](https://github.com/PavelBlend/blender-xray/wiki/Operator-IK-Limits)
+- [Select Vertices by Weights Count](https://github.com/PavelBlend/blender-xray/wiki/Operator-Select-Vertices-by-Weights-Count)
 
 <br><br>
 <br><br>
