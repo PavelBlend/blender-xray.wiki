@@ -39,13 +39,18 @@
 
 <br><br/>
 
-## Bone Shape Colors
-Параметры из этого блока указывают цвета шейпов и центров масс костей в окне `3D Viewport`. Чтобы шейпы и центры масс отображались, нужно включить параметры [Display Bone Shapes](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Armature#display-bone-shapes) и [Display Bone Mass Centers](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Armature#display-bone-mass-centers) у арматуры.
+## Bone Shape Wireframe Colors
+Параметры из этого блока указывают цвета рёбер шейпов и центров масс костей в окне `3D Viewport`. Чтобы шейпы и центры масс отображались, нужно включить параметры [Display Bone Shapes](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Armature#display-bone-shapes) и [Display Bone Mass Centers](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Armature#display-bone-mass-centers) у арматуры. Можно задать такие цвета:
 
 - `Active Shape` - цвет шейпа активной кости в `Pose Mode`.
 - `Selected Shape` - цвет шейпов выделенных костей в `Pose Mode`.
 - `Unselected Shape` - цвет шейпов не выделенных костей в `Pose Mode`.
 - `Shape in Object Mode` - цвет шейпов всех костей в `Object Mode`.
+
+<br><br/>
+
+## Bone Shape Solid Colors
+Параметры из этого блока указывают цвета полигонов шейпов костей в окне `3D Viewport`. Цвета задаются аналогично `Bone Shape Wireframe Colors`.
 
 <br><br/>
 <br><br/>
