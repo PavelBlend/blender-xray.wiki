@@ -159,6 +159,37 @@
 <br><br/>
 <br><br/>
 
+## Change Motions
+Изменяет объектам элементы из списка [Motions](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#motions) из панели `X-Ray Engine: Object`. Чтобы установить несколько элементов в список, нужно использовать режим `Text` и указать текстовый блок данных, в котором каждый `Motion` будет напечатан на отдельной строке.
+
+<br><br/>
+
+### Параметры
+
+<br><br/>
+
+#### Mode
+Общий параметр. См. выше.
+
+<br><br/>
+
+#### Value
+Общий параметр. См. выше.
+
+<br><br/>
+
+#### Object
+Общий параметр. См. выше.
+
+<br><br/>
+
+#### Text
+Общий параметр. См. выше.
+
+<br><br/>
+<br><br/>
+<br><br/>
+
 ## Change Motion References
 Изменяет объектам элементы из списка [Motion Refs](https://github.com/PavelBlend/blender-xray/wiki/Panel-XRay-Engine-Object#motion-refs) из панели `X-Ray Engine: Object`. Чтобы установить несколько элементов в список, нужно использовать режим `Text` и указать текстовый блок данных, в котором каждый `Motion Reference` будет напечатан на отдельной строке.
 
