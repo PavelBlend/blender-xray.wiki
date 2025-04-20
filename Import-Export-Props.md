@@ -121,29 +121,6 @@
 Метка `items` указывает количество выделенных файлов в файловом браузере.
 
 <br><br/>
-
-## Поведение операторов импорта/экспорта
-Если запустить оператор импорта/экспорта, то в файловом браузере блендера, аддон откроет определённую папку, которая указана в настройках аддона (если пути к папкам настроены). Для разных форматов открываются разные папки:
-
-- `*.object` - [Objects Folder](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Paths#objects-folder).
-- `*.skl`/`*.skls` - [Objects Folder](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Paths#objects-folder).
-- `*.ogf` - [Meshes Folder](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Paths#meshes-folder).
-- `*.omf` - [Meshes Folder](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Paths#meshes-folder).
-- `*.anm` - [Gamedata Folder](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Paths#gamedata-folder).
-- `*.bones` - [Objects Folder](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Paths#objects-folder).
-- `*.dm` - [Meshes Folder](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Paths#meshes-folder).
-- `*.details` - [Levels Folder](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Paths#levels-folder).
-- `*.level` - `Rawdata Folder`.
-- `level` - [Levels Folder](https://github.com/PavelBlend/blender-xray/wiki/Preferences-Paths#levels-folder).
-- `*.part` - `Maps Folder`.
-- `*.group` - `Groups Folder`.
-- `*.err` - `Rawdata Folder`.
-
-По-умолчанию операторы импорта/экспорта в файловом браузере отображают файлы определённого расширения (например, `.object`). Если выключить фильтрацию файлов по расширению (с помощью кнопки с иконкой лейки), то можно будет импортировать файлы, даже если у них некорректное расширение. Расширение файла будет игнорироваться, будет учитываться только содержимое файла. Это может пригодиться для импорта файлов бекапа, которые имеют расширение `.~object` вместо `.object`. Либо при импорте исходных `*.object` файлов из слива исходников от `GSC` ([Gameinator](https://www.gameru.net/forum/index.php?showtopic=45394)). Файлы из слива в папке `backup` имеют некорректное расширение (например, `stalker_novice~object.termit_02-21-06_17-35-59`).
-
-![01](https://github.com/PavelBlend/blender-xray/assets/7983249/b2fa27a1-6c58-45c1-a655-123f7b92596b)
-
-<br><br/>
 <br><br/>
 <br><br/>
 <br><br/>
