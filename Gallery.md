@@ -17,7 +17,7 @@
 
 <br></br>
 
-Скелетная анимация:
+Скелетные анимации:
 
 ![3](https://github.com/user-attachments/assets/36676491-7238-4425-8ee3-5322a50dc53a)
 
@@ -29,7 +29,7 @@
 
 <br></br>
 
-Анимация камеры:
+Анимации камеры:
 
 ![5](https://github.com/user-attachments/assets/e730e707-2f06-452c-ab1b-111f22a584b8)
 
@@ -53,7 +53,7 @@
 
 <br></br>
 
-Игровой уровень:
+Игровые уровни:
 
 ![9](https://github.com/user-attachments/assets/b10a94d8-7104-4072-b8f6-e035f6033db0)
 
