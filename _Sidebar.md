@@ -1,8 +1,8 @@
 ## Содержание
 - [Главная](https://github.com/PavelBlend/blender-xray/wiki/Home)
 - [Скачать](https://github.com/PavelBlend/blender-xray/wiki/Download)
-- [Галерея](https://github.com/PavelBlend/blender-xray/wiki/Gallery)
 - [Установка](https://github.com/PavelBlend/blender-xray/wiki/Installation)
+- [Галерея](https://github.com/PavelBlend/blender-xray/wiki/Gallery)
 - [Поддерживаемые Форматы](https://github.com/PavelBlend/blender-xray/wiki/Formats)
 - [Версии Форматов](https://github.com/PavelBlend/blender-xray/wiki/Format-Versions)
 - [Не Поддерживается](https://github.com/PavelBlend/blender-xray/wiki/Not-Supported)
