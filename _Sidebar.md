@@ -72,6 +72,7 @@
     - [Clear IK Limits](https://github.com/PavelBlend/blender-xray/wiki/Operator-IK-Limits#Оператор-Clear-IK-Limits)
     - [Select Vertices by Weights Count](https://github.com/PavelBlend/blender-xray/wiki/Operator-Select-Vertices-by-Weights-Count)
     - [Check Material Parameters](https://github.com/PavelBlend/blender-xray/wiki/Operator-Check-Material-Parameters)
+    - [Colorize Materials](https://github.com/PavelBlend/blender-xray/wiki/Operator-Colorize-Materials)
     - [Colorize Objects](https://github.com/PavelBlend/blender-xray/wiki/Operator-Colorize-Objects)
     - [Change Action Bake Settings](https://github.com/PavelBlend/blender-xray/wiki/Operator-Change-Action-Bake-Settings)
     - [Place Selected Objects](https://github.com/PavelBlend/blender-xray/wiki/Operator-Place-Selected-Objects)
