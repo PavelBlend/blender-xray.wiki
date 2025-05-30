@@ -2,7 +2,7 @@
 <br><br/>
 
 ## Оператор Create Bump Nodes
-Создаёт шейдерные ноды для карт бампа и бликов (текстуры `bump` и `bump#`). Ноды создаются так же, как с помощью оператора [Create Level Shader Nodes](https://github.com/PavelBlend/blender-xray/wiki/Panel-Batch-Tools#create-level-shader-nodes).
+Создаёт шейдерные ноды для карт бампа и бликов (текстуры `bump` и `bump#`). Ноды создаются так же, как с помощью оператора [Create Level Shader Nodes](https://github.com/PavelBlend/blender-xray/wiki/Operator-Create-Level-Shader-Nodes).
 
 <br><br/>
 
