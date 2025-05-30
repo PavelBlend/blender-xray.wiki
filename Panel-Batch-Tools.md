@@ -10,8 +10,6 @@
 Окно `3D Viewport`, в `N`-панели, вкладка `X-Ray`.
 
 <br><br/>
-<br><br/>
-<br><br/>
 
 ## Операторы
 - [Colorize Materials](https://github.com/PavelBlend/blender-xray/wiki/Operator-Colorize-Materials)
