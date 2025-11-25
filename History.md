@@ -152,6 +152,7 @@
 | [v2.44.0](https://github.com/PavelBlend/blender-xray/releases/tag/v2.44.0)       | 2025-04-11 | Support Motion Marks           |
 | [v2.44.1](https://github.com/PavelBlend/blender-xray/releases/tag/v2.44.1)       | 2025-05-01 | -                              |
 | [v2.45.0](https://github.com/PavelBlend/blender-xray/releases/tag/v2.45.0)       | 2025-05-27 | Static OGF Export              |
+| [v2.45.1](https://github.com/PavelBlend/blender-xray/releases/tag/v2.45.1)       | 2025-11-25 | -                              |
 
 <br><br>
 <br><br>
