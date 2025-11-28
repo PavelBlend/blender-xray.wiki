@@ -153,6 +153,7 @@
 | [v2.44.1](https://github.com/PavelBlend/blender-xray/releases/tag/v2.44.1)       | 2025-05-01 | -                              |
 | [v2.45.0](https://github.com/PavelBlend/blender-xray/releases/tag/v2.45.0)       | 2025-05-27 | Static OGF Export              |
 | [v2.45.1](https://github.com/PavelBlend/blender-xray/releases/tag/v2.45.1)       | 2025-11-25 | -                              |
+| [v2.45.2](https://github.com/PavelBlend/blender-xray/releases/tag/v2.45.2)       | 2025-11-28 | -                              |
 
 <br><br>
 <br><br>
