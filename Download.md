@@ -50,6 +50,8 @@
 | [4.1](https://download.blender.org/release/Blender4.1/)       |
 | [4.2 LTS](https://download.blender.org/release/Blender4.2/)   |
 | [4.3](https://download.blender.org/release/Blender4.3/)       |
+| [4.4](https://download.blender.org/release/Blender4.4/)       |
+| [4.5](https://download.blender.org/release/Blender4.5/)       |
 
 <br><br>
 <br><br>
