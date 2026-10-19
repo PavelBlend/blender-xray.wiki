@@ -156,6 +156,7 @@
 | [v2.45.2](https://github.com/PavelBlend/blender-xray/releases/tag/v2.45.2)       | 2025-11-28 | -                              |
 | [v2.46.0](https://github.com/PavelBlend/blender-xray/releases/tag/v2.46.0)       | 2026-01-06 | Import Metro OGF               |
 | [v2.46.1](https://github.com/PavelBlend/blender-xray/releases/tag/v2.46.1)       | 2026-01-29 | -                              |
+| [v2.47.0](https://github.com/PavelBlend/blender-xray/releases/tag/v2.47.0)       | 2026-10-19 | Support Blender 5.x            |
 
 <br><br>
 <br><br>
